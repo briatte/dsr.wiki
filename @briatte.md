@@ -23,3 +23,24 @@ Recommended:
 
 * Nick J. Tierney, "[Getting your head around numbers and stats](http://www.njtierney.com/statistics/teaching/2013/11/01/statistics-for-journalists/)" (for basic stats)
 * Edward R. Tufte (for all dataviz rules)
+
+# Claims
+
+* __Epistemic__: selected w/r/t rules of interpretation.
+  * Fairness, transparency
+  * Organised skepticism, __detachment__
+  * Openness (universalism)
+* __Technical__: selected w/r/t method of production.
+   * Effectiveness (efficiency)
+   * __Experience__ (local knowledge)
+   * Expertise (sophistication)
+* __Aesthetic__: selected w/r/t elegance.
+   * "Authenticity"
+   * __Introspective__, "resonates with inner stuff"
+   * Fame
+* __Normative__: selected w/r/t desirable goals.
+   * _Sollen_: value-laden, moral
+   * Justice, rightness
+   * __Engagement__
+
+Inspiration: [Patrick Thaddeus Jackson](http://kittenboo.com/blog/2015/10/15/finland-phd-presentation/)
