@@ -1,12 +1,32 @@
 - [References](#references)
+- [Courses](#courses)
 - [Axioms](#axioms)
 - [Claims](#claims)
 
 # References
 
-- Hardin, Johanna _et al._ 2015. "[Data Science in Statistics Curricula: Preparing Students to `Think with Data’.](http://www.tandfonline.com/doi/full/10.1080/00031305.2015.1077729)" _The American Statistician_.
-- Imai, Kosuke. 2015. "[How to Teach Quantitative Methods to Social Science Students: The Princeton Experience.](http://imai.princeton.edu/talk/files/Q-Step15.pdf)" Q-Step Programme Symposium, Warwick.
-- Schindler, Marc. 2014. "[In Defense of Imprecision: Why Traditional Approaches to Data Visualization are Changing.](http://www.slideshare.net/freshdatabos/14-1105-markschindlerdatavizbostondatafest)" Boston Data Festival.
+Not listed in the syllabus:
+
+- Hardin, J. _et al._ 2015. [Data Science in Statistics Curricula: Preparing Students to `Think with Data’.](http://www.tandfonline.com/doi/full/10.1080/00031305.2015.1077729) _The American Statistician_.
+- Imai, K. 2015. [How to Teach Quantitative Methods to Social Science Students: The Princeton Experience.](http://imai.princeton.edu/talk/files/Q-Step15.pdf) Q-Step Programme Symposium, Warwick.
+- Schindler, M. 2014. [In Defense of Imprecision: Why Traditional Approaches to Data Visualization are Changing.](http://www.slideshare.net/freshdatabos/14-1105-markschindlerdatavizbostondatafest) Boston Data Festival.
+
+# Courses
+
+Listed in the syllabus:
+
+- Irizarry, R. and Hicks, S. [Introduction to Data Science.](https://datasciencelabs.github.io/)
+- Freeman, M. [INFO-201, Technical Foundations of Informatics](https://github.com/info-201)
+- Leek, J.T. [Advanced Data Science](http://jtleek.com/advdatasci/)
+
+Additional courses of interest:
+
+- Lassen, D.D. and Barfort, S. [Social Data Science 2015](https://sebastianbarfort.github.io/sds/)
+- Lassen, D.D. and Barfort, S. [Social Data Science 2016](https://sebastianbarfort.github.io/sds_summer/) (summer school, no slides)
+- Berens, P. [R for Biostatistics](https://github.com/philippberens/R_for_biostatistics) (in one week)
+- Freeman, M. [INFO-343, Client-Side Web Development](https://github.com/info343c-a16/)
+- Imai, K. [QSS](https://github.com/kosukeimai/qss) and [QSS-swirl exercises](https://github.com/kosukeimai/qss-swirl)
+- Shalizi, C. [uADA 2016](http://www.stat.cmu.edu/~cshalizi/uADA/16/)
 
 # Axioms
 
