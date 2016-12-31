@@ -1,3 +1,13 @@
+- [References](#references)
+- [Axioms](#axioms)
+- [Claims](#claims)
+
+# References
+
+- Hardin, Johanna _et al._ 2015. "[Data Science in Statistics Curricula: Preparing Students to `Think with Data’.](http://www.tandfonline.com/doi/full/10.1080/00031305.2015.1077729)" _The American Statistician_.
+- Imai, Kosuke. 2015. "[How to Teach Quantitative Methods to Social Science Students: The Princeton Experience.](http://imai.princeton.edu/talk/files/Q-Step15.pdf)" Q-Step Programme Symposium, Warwick.
+- Schindler, Marc. 2014. "[In Defense of Imprecision: Why Traditional Approaches to Data Visualization are Changing.](http://www.slideshare.net/freshdatabos/14-1105-markschindlerdatavizbostondatafest)" Boston Data Festival.
+
 # Axioms
 
 1. Most people understand the difference between **percentages and percentage points**, but cannot explain it.
