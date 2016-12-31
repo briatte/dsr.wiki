@@ -7,3 +7,7 @@ Use this wiki for draft notes.
 # Member pages
 
 * [[@briatte]]
+
+# Other stuff
+
+* [[Oblique data strategies]] (experimental)
