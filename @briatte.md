@@ -1,7 +1,12 @@
+- [Principles](#principles)
 - [References](#references)
 - [Courses](#courses)
 - [Axioms](#axioms)
 - [Claims](#claims)
+
+# Principles
+
+- __No synthetic data, no toy data__ ([e.g. Iris](http://notstatschat.tumblr.com/post/155194690691/the-iris-data)). 100% real-world data with either one (counts, timelines) or _many_ dimensions (text, surveys).
 
 # References
 
