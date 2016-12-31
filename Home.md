@@ -17,14 +17,14 @@ Listed in the syllabus:
 
 Additional courses of interest:
 
-- Lassen, D.D. and Barfort, S. [Social Data Science 2015](https://sebastianbarfort.github.io/sds/)
-- Lassen, D.D. and Barfort, S. [Social Data Science 2016](https://sebastianbarfort.github.io/sds_summer/) (summer school, no slides)
 - Berens, P. [R for Biostatistics](https://github.com/philippberens/R_for_biostatistics) (in one week)
 - Freeman, M. [INFO-343, Client-Side Web Development](https://github.com/info343c-a16/)
 - Similar to INFO-201 (syllabus):
   - Freeman, M. [INFO-370, Introduction to Data Science](https://github.com/info-370)
   - Freeman, M. [INFO-498c, Population Health Metrics](https://github.com/info-498c)
 - Imai, K. [QSS](https://github.com/kosukeimai/qss) and [QSS-swirl exercises](https://github.com/kosukeimai/qss-swirl)
+- Lassen, D.D. and Barfort, S. [Social Data Science 2015](https://sebastianbarfort.github.io/sds/)
+- Lassen, D.D. and Barfort, S. [Social Data Science 2016](https://sebastianbarfort.github.io/sds_summer/) (summer school, no slides)
 - Shalizi, C. [uADA 2016](http://www.stat.cmu.edu/~cshalizi/uADA/16/)
 
 # Other stuff
