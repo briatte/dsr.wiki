@@ -5,7 +5,11 @@
 
 # Principles
 
-- __No synthetic data, no toy data__ ([e.g. Iris](http://notstatschat.tumblr.com/post/155194690691/the-iris-data)). 100% real-world data with either one (counts, timelines) or _many_ dimensions (text, surveys).
+- __No synthetic data, no toy data__ ([e.g. Iris](http://notstatschat.tumblr.com/post/155194690691/the-iris-data)).
+  - 100% real-world data with either one (counts, timelines) or _many_ dimensions (text, surveys).
+- __Write code for humans, write data for computers.__ ([Vince Buffalo](https://twitter.com/vsbuffalo/statuses/358699162679787521))
+  - Literate programming, style guidelines.
+  - Machine-readable data formats.
 
 # References
 
