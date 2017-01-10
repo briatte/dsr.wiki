@@ -6,9 +6,12 @@
 # Principles
 
 - __No synthetic data, no toy data__ ([e.g. Iris](http://notstatschat.tumblr.com/post/155194690691/the-iris-data)).
-  - 100% real-world data with either one (counts, timelines) or _many_ dimensions (text, surveys).
-- __Write code for humans, write data for computers.__ ([Vince Buffalo](https://twitter.com/vsbuffalo/statuses/358699162679787521))
+  - 100% real-world data.
+  - Try to study _just one_ dimension (counts, timelines).
+  - Try to study _too many_ dimensions (text, surveys).
+- __Write code for humans, write data for computers__ ([Vince Buffalo](https://twitter.com/vsbuffalo/statuses/358699162679787521)).
   - Literate programming, style guidelines.
+  - _[Clean Code](https://www.pearsonhighered.com/program/Martin-Clean-Code-A-Handbook-of-Agile-Software-Craftsmanship/PGM63937.html)_ concepts ([e.g. JavaScript](https://github.com/ryanmcdermott/clean-code-javascript)).
   - Machine-readable data formats.
 
 # References
