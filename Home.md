@@ -6,6 +6,7 @@
 # Course material
 
 - [[Readings]] (handbooks, videos, tutorials, etc.)
+- [[Stuff in French]]
 
 # Other courses
 
