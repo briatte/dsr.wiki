@@ -1,43 +1,97 @@
-Chris Adolph, [Visualizing Data and Models](https://faculty.washington.edu/cadolph/index.php?page=22) (University of Washington, 2023)
-
-> Advanced data visualization course, using base R, `ggplot2` and `tile`, a package coded by the main course instructor.
-
-Jenny Bryan, [Data Wrangling, Exploration, and Analysis with R](https://stat545.com/) (fml. University of British Columbia, c. 2019)
-
-> A course that covers the same basics as this one, with a few more things: Git/GitHub, R Markdown, Shiny, and Web scraping.
-
-Mine Çetinkaya-Rundel, [Intro to Data Science](http://www2.stat.duke.edu/courses/Spring18/Sta199/) (Duke University, 2018)
-
-> A [fairly extensive course](http://www2.stat.duke.edu/courses/Spring18/Sta199/syllabus/) that covers the basics and also spends a bit some time on inference by explaining Simpson's paradox, bootstrapping, the CLT and simulation by sampling from distributions, and Bayesian inference. Also covers Web scraping, Shiny, and a quick tour of tidy text analysis.
-
-- Friedrich Geiecke, [Data for Data Scientists](https://lse-my472.github.io/) (London School of Economics and Political Science, 2022)
-- Kieran Healy, [Data Wrangling](https://github.com/kjhealy/data_wrangling) (Statistical Horizons, 2022)
-- Andrew Heiss, [Data Visualization](https://datavizs22.classes.andrewheiss.com/) (Georgia State University, 2022)
 - Grant McDermott, [Data Science for Economists](https://github.com/uo-ec607/) (University of Oregon, 2021)
-- Gaston Sanchez [Data Visualization](https://www.gastonsanchez.com/#tutorials) (University of California, Berkeley, n.d.)
 - Cosma Shalizi, [Undergraduate Advanced Data Analysis](https://www.stat.cmu.edu/~cshalizi/uADA/19/) (Carnegie Mellon University, 2019)
 - Cosma Shalizi, [Statistical Computing](https://www.stat.cmu.edu/~cshalizi/statcomp/14/) (Carnegie Mellon University, 2014)
-- Cosma Shalizi, [Modern Regression](https://www.stat.cmu.edu/~cshalizi/mreg/15/) (Carnegie Mellon University, 2015)
 - Omar Wasow, [Applied Quantitative Analysis](http://pol346.com/) (Princeton University, 2021)
 - Ista Zahn _et al._, [Data Science Workshops](https://iqss.github.io/dss-workshops/) (Harvard University, 2021)
 
-# From 2017
-
-Listed in the syllabus:
-
-- Irizarry, R. and Hicks, S. [Introduction to Data Science.](https://datasciencelabs.github.io/)
-- Freeman, M. [INFO-201, Technical Foundations of Informatics](https://github.com/info-201)
-- Leek, J.T. [Advanced Data Science](http://jtleek.com/advdatasci/)
-
-Additional courses of interest:
+Additional courses of interest, listed in 2017:
 
 - Berens, P. [R for Biostatistics](https://github.com/philippberens/R_for_biostatistics) (in one week)
 - Freeman, M. [INFO-343, Client-Side Web Development](https://github.com/info343c-a16/)
 - Freeman, M. Similar to INFO-201 (syllabus):
   - Freeman, M. [INFO-370, Introduction to Data Science](https://github.com/info-370)
   - Freeman, M. [INFO-498c, Population Health Metrics](https://github.com/info-498c)
-- Imai, K. [QSS](https://github.com/kosukeimai/qss) and [QSS-swirl exercises](https://github.com/kosukeimai/qss-swirl)
-- Lassen, D.D. and Barfort, S. [Social Data Science 2015](https://sebastianbarfort.github.io/sds/)
-- Lassen, D.D. and Barfort, S. [Social Data Science 2016](https://sebastianbarfort.github.io/sds_summer/) (summer school, no slides)
 - Sagalnik, M. [Sociology 504: Advanced Data Analysis for the Social Sciences](https://www.princeton.edu/~mjs3/soc504_s2015/)
-- Shalizi, C. [uADA 2016](http://www.stat.cmu.edu/~cshalizi/uADA/16/)
+
+# Data science
+
+Jenny Bryan, [Data Wrangling, Exploration, and Analysis with R](https://stat545.com/) (fml. University of British Columbia, c. 2019)
+
+> A course that covers the same basic topics as ours, with a few more things: Git/GitHub, R Markdown, Shiny, and Web scraping.
+
+Mine Çetinkaya-Rundel, [Intro to Data Science](http://www2.stat.duke.edu/courses/Spring18/Sta199/) (Duke University, 2018)
+
+> A [fairly extensive course](http://www2.stat.duke.edu/courses/Spring18/Sta199/syllabus/) that covers the basics and also spends a bit some time on inference by explaining Simpson's paradox, bootstrapping, the CLT and simulation by sampling from distributions, and Bayesian inference. Also covers Web scraping, Shiny, and a quick tour of tidy text analysis.
+
+David Dreyer Lassen and Sebastian Barfort, [Social Data Science](https://sebastianbarfort.github.io/sds/) (University of Copenhagen, 2015)
+
+> A course intended for economists, which covers the same topics as we do, except for one session on machine learning that covers KNN and CART. The [summer school version](https://sebastianbarfort.github.io/sds_summer/), from 2016, does not have the [very useful slides](https://sebastianbarfort.github.io/sds/slides/) from the original.
+
+Michael K. Freeman, [Technical Foundations of Informatics](https://github.com/info-201) (University of Washington, 2016)
+
+> A broad-ranging course that dips into APIs, Git, Plotly, R Markdown Shiny, all of which are relevant to our purposes, but would require far more time to be all covered. Designed as a showcase of modern data science technology rather than as a 'statistics++' course, like ours.
+
+Rafael A. Irizarry _et al._ [Introduction to Data Science](https://datasciencelabs.github.io/) (Harvard University, 2022)
+
+> A course that follows the chapters of the Irizarry handbook that we use in the course. Covers data wrangling and visualization, statistical inference and modeling, and machine learning. The [GitHub repository](https://github.com/datasciencelabs/2022) has lots of material, and the [`ml` folder](https://github.com/datasciencelabs/2022/tree/master/ml), in particular, goes beyond the scope of our own course by covering e.g. [regression trees with `{rpart}`, and random forests](https://github.com/datasciencelabs/2022/blob/master/ml/trees.Rmd).
+
+Jeff T. Leek, [Advanced Data Science](http://jtleek.com/advdatasci/) (DataCamp, 2017)
+
+> Another broad-ranging course that covers many of the topics mentioned elsewhere on this page, including text analysis and [topic models}(http://jtleek.com/advdatasci/slides/08-topic-models-and-eda-slides.html), [dimension reduction](http://jtleek.com/advdatasci/slides/10-dimension-reduction-slides.html), smoothing, machine learning, deep learning and more.
+
+# Data wrangling
+
+Friedrich Geiecke, [Data for Data Scientists](https://lse-my472.github.io/) (London School of Economics and Political Science, 2022)
+
+> A purely data-focused course that covers text and regex, Web scraping and APIs, and databases (SQL, BigQuery, MongoDB). Many links to useful resources, e.g. Steinert-Threlkeld, [Twitter as Data](https://www.cambridge.org/core/elements/twitter-as-data/27B3DE20C22E12E162BFB173C5EB2592), Cambridge University Press, 2018, or this [`rvest` tutorial for Web scraping](https://www.datacamp.com/tutorial/r-web-scraping-rvest).
+
+Kieran J. Healy, [Data Wrangling](https://github.com/kjhealy/data_wrangling) (Statistical Horizons, 2022)
+
+> A short course focused on learning `{dplyr}` and regular expressions. Also covers iterations via the `purrr::map` functions, and uses `{broom}` to show model manipulations.
+
+# Data visualization
+
+Chris Adolph, [Visualizing Data and Models](https://faculty.washington.edu/cadolph/index.php?page=22) (University of Washington, 2023)
+
+> An advanced data visualization course, using base R, `{ggplot2}` and `{tile}`, a package coded by the main course instructor.
+
+Andrew Heiss, [Data Visualization](https://datavizs22.classes.andrewheiss.com/) (Georgia State University, 2022)
+
+> A wide-ranging course on the principles of data visualization, with videos of the lectures and many, many interesting examples of how to visualize e.g. [uncertainty](https://datavizs22.classes.andrewheiss.com/example/06-example/) or [spatial data](https://datavizs22.classes.andrewheiss.com/example/12-example/).
+
+Gaston Sanchez, [Data Visualization](https://www.gastonsanchez.com/#tutorials) (University of California, Berkeley, n.d.)
+
+> Lots of amazingly well-designed, well-thought slides by Gaston, whom I met once at a conference, and who struck me as one of the nicest and most skilled instructors that I have ever met in over 15 years of meeting people interested in teaching data science in all its guises.
+
+# Machine Learning
+
+Just a few links on the topic:
+
+- [RStudio workshop at rstudio::conf](https://conf20-intro-ml.netlify.app/materials/), 2020 (cited in the syllabus)
+- [Classification and regression trees (CART)](https://github.com/datasciencelabs/2022/blob/master/ml/trees.Rmd) (from the Irizarry course mentioned above, 2022)
+
+# Statistics
+
+Kosuke Imai, [Quantitative Social Science: An Introduction](https://github.com/kosukeimai/qss) (Princeton University Press, 2017)
+
+> The material from the book, which we use for a few sessions. See also the [QSS-swirl exercises](https://github.com/kosukeimai/qss-swirl) that come with it.
+
+Cosma Shalizi, [Modern Regression](https://www.stat.cmu.edu/~cshalizi/mreg/15/) (Carnegie Mellon University, 2015)
+
+> A course that gave birth to _[The Truth About Linear Regression](https://www.stat.cmu.edu/~cshalizi/TALR/)_, a _very_ detailed take on the topic, with many examples and breakdowns of how linear regression actually works. Coded in base R, and far too detailed for our own purposes.
+
+# Surveys
+
+Draft of a forthcoming book: https://tidy-survey-r.github.io/tidy-survey-book/
+
+Anthony Joseph Damico, [Analyze Survey Data for Free](http://asdfree.com/) (n.d.)
+
+> The absolute reference (according to no one else by myself) on using survey data in R. Initially an online book, which was then turned into [an actual R package](https://github.com/ajdamico/lodown). The code is very sensitive to website changes, and has not been actively maintained since c. 2017, but the wealth of information still stands.
+
+Andi Fugard, [Intermediate Quantitative Social Research](https://inductivestep.github.io/R-notes/complex-surveys.html) (Birkbeck, University of London, 2017-2020)
+
+> A tutorial with many well-coded examples, including some using the European Social Survey.
+
+Federico Vegetti, [Introduction to Survey Statistics](https://federicovegetti.github.io/teaching/heidelberg_2018/lab/sst_lab_day2.html) (University of Heidelberg)
+
+> Another tutorial that uses the European Social Survey, although with a different weighting scheme than the one used by Andy Fugard, which is yet different from the one used by Daniel Oberski in [this script](http://asdfree.com/european-social-survey-ess.html). I stil need to figure out whether the results differ, and which one is most correct for each round.
