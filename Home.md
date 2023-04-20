@@ -1,7 +1,3 @@
-Use this wiki for draft notes.  
-
-**Be careful not to overwrite pages by other members.** If you are going to modify someone else's page, ask them first.
-
 # Personal notes
 
 * [[@briatte]]
@@ -10,7 +6,3 @@ Use this wiki for draft notes.
 # Other courses
 
 See [[Elsewhere]].
-
-# Other stuff
-
-* [[Oblique data strategies]] (experimental)
