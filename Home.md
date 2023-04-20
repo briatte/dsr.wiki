@@ -5,8 +5,8 @@
 
 # Course material
 
-- [[Handbooks]]
+- [[Readings]] (handbooks, videos, tutorials, etc.)
 
 # Other courses
 
-See [[Elsewhere]].
+- [[Elsewhere]]
