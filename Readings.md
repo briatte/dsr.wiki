@@ -72,6 +72,7 @@ Extra stuff mentioned in slides or emails.
 - Jennifer Bryan _et al._, _[Happy Git with R](https://happygitwithr.com/)_, n.d. (mentioned in Week 12)
 - RStudio/Posit, [R Markdown](https://rmarkdown.rstudio.com/) (mentioned in Week 12)
 - RStudio/Posit, [Quarto](https://quarto.org/) (mentioned in Week 12)
+- Matthew Conlen and Fred Hohman, [The Beginner's Guide to Dimensionality Reduction](https://dimensionality-reduction-293e465c2a3443e8941b016d.vercel.app/), 2018 (mentioned in Week 11)
 
 # Bonus links
 
@@ -83,13 +84,20 @@ Mentioned in class, to be listed in final email as a goodbye gift, along with th
 - Matthijs Rooduijn et al, Basic
 - Matthijs Rooduijn et al, Intermediate
 - Silge
+  - [Understanding PCA using Stack Overflow data](https://juliasilge.com/blog/stack-overflow-pca/) (Week 11)
+  - [Dimensionality reduction of UN voting patterns](https://youtu.be/ZByO3D7faPs) (Week 11)
 - Robinson
 
 # Packages
 
 Move this information to the main README?
 
+Week 11
+
+- PCA/MCA: `explor` (mentioned in slides, not used in class)
+
 Week 12
 
-- maps: `sf`, `sfdep`
-- text: `tidytext`, `quanteda`, `topicmodels`, `stm`
+- maps: `sf`, `sfdep` (mentioned in slides, not used in class)
+- text: `tidytext`
+- text,  mentioned in slides, not used in class: `quanteda`, `topicmodels`, `stm`
