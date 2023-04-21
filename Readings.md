@@ -4,11 +4,18 @@ __Work in progress! Please refer to course emails, slides and draft syllabus.__
 - [ ] Establish session-per-session roadmap, with links or "(on Google Drive)" markers
 - [ ] Copy roadmap to syllabus
 
+# Use?
+
+- [Zumel and Mount 2019](https://www.manning.com/books/practical-data-science-with-r-second-edition), ch. 9 (cited for data in Week 11)
+
 # Add to readings
 
 - Week 8, OLS: Sanchez and Marzban, _All Models are Wrong_, ch. 5 (['Linear regression'](https://allmodelsarewrong.github.io/ols.html)) (for the more mathematically minded)
 - Week 9, logit: Sanchez and Marzban, _All Models are Wrong_, ch. 9 (['Logistic regression'](https://allmodelsarewrong.github.io/logistic.html)) (for the more mathematically minded)
 - Week 11: Sanchez and Marzban, _All Models are Wrong_, ch. [4](https://allmodelsarewrong.github.io/pca.html), [24](https://allmodelsarewrong.github.io/classif.html), [30](https://allmodelsarewrong.github.io/clustering.html), [31](https://allmodelsarewrong.github.io/kmeans.html) and [32](https://allmodelsarewrong.github.io/hclus.html) (for the more mathematically minded)
+- Week 11: James et al.	[An Introduction to Statistical Learning](https://www.springer.com/de/book/9781461471370), ch. 10
+- Week 11: Waggoner, _[Modern Dimension Reduction]_, ch. 2 ([Free preprint](https://arxiv.org/abs/2103.06885)) ([Full code and data](https://github.com/pdwaggoner/dimension-reduction-CUP/))
+- Week 11: [Waggoner (other book) 2020](https://www.cambridge.org/core/elements/unsupervised-machine-learning-for-clustering-in-political-and-social-research/BF62D1E8F6DB3237D5CE524FBFCBA33A), ch. 2—4 in particular
 
 # Handbooks
 
@@ -78,6 +85,8 @@ Extra stuff mentioned in slides or emails.
 
 Mentioned in class, to be listed in final email as a goodbye gift, along with the playlist.
 
+- Savage on Bourdieu: https://www.youtube.com/watch?t=2229&v=EsUy3wV7O5A&feature=youtu.be
+
 # Videos
 
 - Bail
@@ -87,6 +96,7 @@ Mentioned in class, to be listed in final email as a goodbye gift, along with th
   - [Understanding PCA using Stack Overflow data](https://juliasilge.com/blog/stack-overflow-pca/) (Week 11)
   - [Dimensionality reduction of UN voting patterns](https://youtu.be/ZByO3D7faPs) (Week 11)
 - Robinson
+- Josh Starmer, [StatQuest videos on PCA et al.](https://www.youtube.com/c/joshstarmer/search?query=pca)
 
 # Packages
 
