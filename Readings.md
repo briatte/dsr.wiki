@@ -1,3 +1,5 @@
+__Work in progress! Please refer to course emails, slides and draft syllabus.__
+
 - [ ] List all material mentioned in emails and slides
 - [ ] Establish session-per-session roadmap
 - [ ] Copy roadmap to syllabus
