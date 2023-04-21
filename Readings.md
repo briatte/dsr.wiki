@@ -1,4 +1,8 @@
-(Turn this page in the full reading list?)
+- [ ] List all material mentioned in emails and slides
+- [ ] Establish session-per-session roadmap
+- [ ] Copy roadmap to syllabus
+
+# Handbooks
 
 Early in the course, we will rely on R-focused handbooks, all of which are readable online:
 
@@ -10,7 +14,9 @@ Early in the course, we will rely on R-focused handbooks, all of which are reada
 [rodrigues]: https://modern-rstats.eu/
 [r4ds]: https://r4ds.hadley.nz/
 
-I will also recommend downloading and using [R cheatsheets](https://github.com/rstudio/cheatsheets), as well as reading from a few additional, more focused handbooks:
+## More focused handbooks
+
+Additional, more focused handbooks:
 
 - Elff, _[Data Management in R][elff]_, 2020
 - Healy, _[Data Visualization. A Practical Introduction][socviz]_, 2019
@@ -18,7 +24,9 @@ I will also recommend downloading and using [R cheatsheets](https://github.com/r
 [elff]: https://www.elff.eu/book/data-management-r/
 [socviz]: https://socviz.co/
 
-Later in the course, we will continue with some of those handbooks, but will also refer to even more research-focused ones for their statistical parts:
+## Quantitative social science handbooks
+
+Later in the course, we will continue with R handbooks, but will also refer to even more research-focused ones for their statistical parts:
 
 - [ADD] Gerring and Christenson
 - Hanck _et al._, _[Introduction to Econometrics with R][hanck]_, 2023
@@ -30,3 +38,23 @@ Later in the course, we will continue with some of those handbooks, but will als
 [llaudet-imai]: https://press.princeton.edu/books/hardcover/9780691199429/data-analysis-for-social-science
 
 … plus a few additional references for good measure.
+
+# Cheatsheets
+
+I will also recommend downloading and using [R cheatsheets](https://github.com/rstudio/cheatsheets).
+
+# Tutorials
+
+Extra stuff mentioned in slides or emails.
+
+# Bonus links
+
+Mentioned in class, to be listed in final email as a goodbye gift, along with the playlist.
+
+# Videos
+
+- Bail
+- Matthijs Rooduijn et al, Basic
+- Matthijs Rooduijn et al, Intermediate
+- Silge
+- Robinson
