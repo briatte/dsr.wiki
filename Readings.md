@@ -20,12 +20,13 @@ Early in the course, we will rely on R-focused handbooks, all of which are reada
 
 Additional, more focused handbooks:
 
-- Elff, _[Data Management in R][elff]_, 2020
-- Healy, _[Data Visualization. A Practical Introduction][socviz]_, 2019
+- Elff, _[Data Management in R](https://www.elff.eu/book/data-management-r/)_, 2020 (mentioned in Week 3)
+- Healy, _[Data Visualization. A Practical Introduction][socviz]_, 2019 (used in several weeks)
 - Julia Silge and David Robinson, _[](https://www.tidytextmining.com/)_, 2022 (mentioned in Week 12)
-- Emil Hvitfeldt and Julia Silge, [Supervised Machine Learning for Text Analysis in R](https://smltar.com/), 2022 (mentioned in Week 12)
+- Emil Hvitfeldt and Julia Silge, _[Supervised Machine Learning for Text Analysis in R](https://smltar.com/)_, 2022 (mentioned in Week 12)
+- Edzer Pebesma and Roger Bivand, _[Spatial Data Science](https://r-spatial.org/book/)_, 2022 (mentioned in Week 12)
+- Robin Lovelace _et al._, _[Geocomputation with R](https://r.geocompx.org/)_, 2022 (mentioned in Week 12)
 
-[elff]: https://www.elff.eu/book/data-management-r/
 [socviz]: https://socviz.co/
 
 ## Quantitative social science handbooks
