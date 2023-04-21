@@ -103,12 +103,34 @@ Mentioned in class, to be listed in final email as a goodbye gift, along with th
     - Web scraping: https://youtu.be/LjTZNmBjC5Q
 - [ ] Matthijs Rooduijn et al, Basic
 - [ ] Matthijs Rooduijn et al, Intermediate
-- [ ] Pew 101 on surveys
 - [ ] Silge
-  - [ ] [Understanding PCA using Stack Overflow data](https://juliasilge.com/blog/stack-overflow-pca/) (Week 11)
-  - [ ] [Dimensionality reduction of UN voting patterns](https://youtu.be/ZByO3D7faPs) (Week 11)
 - [ ] Robinson
-- [ ] Josh Starmer, [StatQuest videos on PCA et al.](https://www.youtube.com/c/joshstarmer/search?query=pca)
+
+Week 8
+
+- Matthijs Rooduijn _et al._, Intermediate Statistics, Module 3 ([‘Simple regression’](https://www.youtube.com/playlist?list=PLyLpEs0x9BnmZFXpKpWgEUMmu1Fv-n_O9))
+- Matthijs Rooduijn _et al._, Intermediate Statistics, Module 4 ([‘Multiple regression’](https://www.youtube.com/playlist?list=PLyLpEs0x9BnnDik99xLBH1yxkUCL4E7jk))
+- Visually Explained, [Linear Regression in 2 minutes](https://www.youtube.com/watch?v=CtsRRUddV2s)
+
+Week 10 (surveys)
+
+- [x] Open University, [Opinion polls in a nutshell](https://www.youtube.com/playlist?list=PLhQpDGfX5e7DKIcSVHcrk3R3YuH7dmtxo), 2015
+- [x] Pew Research Center, [Survey Basics](https://www.pewresearch.org/topic/methodological-research/survey-basics/), 2018-2019
+  - [Can we still trust polls?](https://www.pewresearch.org/fact-tank/2018/05/14/can-we-still-trust-polls/)
+  - [Methods 101: How is polling done around the world?](https://www.pewresearch.org/methods/2019/07/16/video-how-is-polling-done-around-the-world/)
+  - [Methods 101: Random Sampling](https://www.pewresearch.org/methods/2017/05/12/methods-101-video-random-sampling/)
+  - [Methods 101: What are nonprobability surveys?](https://www.pewresearch.org/methods/2018/08/06/video-explainer-what-are-nonprobability-surveys/)
+  - [Methods 101: Survey Question Wording](https://www.pewresearch.org/methods/2018/03/21/methods-101-video-question-wording/)
+  - [Phone vs. online surveys: Why do respondents’ answers sometimes differ by mode?](https://www.pewresearch.org/methods/2019/02/07/methods-101-mode-effects/)
+
+Week 11 (PCA, ML)
+
+- [x] Pew Research Center, [Methods 101: What is machine learning, and how does it work?](https://www.pewresearch.org/methods/2020/06/04/video-what-is-machine-learning-and-how-does-it-work/), 2020
+- [x] Josh Starmer, [StatQuest videos on PCA et al.](https://www.youtube.com/c/joshstarmer/search?query=pca)
+- [x] [Visually Explained](https://www.youtube.com/@VisuallyExplained/videos)
+  - [Principal Component Analysis (PCA)](https://www.youtube.com/watch?v=FD4DeN81ODY) (in 6 minutes)
+  - [Support Vector Machine (SVM) in 2 minutes](https://www.youtube.com/watch?v=_YPScrckx28)
+- [x] Silge, [Dimensionality reduction of UN voting patterns](https://youtu.be/ZByO3D7faPs) ([blog post](https://juliasilge.com/blog/un-voting/))
 
 # Packages
 
