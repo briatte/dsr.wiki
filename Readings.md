@@ -22,6 +22,8 @@ Additional, more focused handbooks:
 
 - Elff, _[Data Management in R][elff]_, 2020
 - Healy, _[Data Visualization. A Practical Introduction][socviz]_, 2019
+- Julia Silge and David Robinson, _[](https://www.tidytextmining.com/)_, 2022 (mentioned in Week 12)
+- Emil Hvitfeldt and Julia Silge, [Supervised Machine Learning for Text Analysis in R](https://smltar.com/), 2022 (mentioned in Week 12)
 
 [elff]: https://www.elff.eu/book/data-management-r/
 [socviz]: https://socviz.co/
@@ -57,8 +59,12 @@ I will also recommend downloading and using [R cheatsheets](https://github.com/r
 
 Extra stuff mentioned in slides or emails.
 
+- Joe Ornstein, [Text as Data](https://joeornstein.github.io/text-as-data/) (course/book companion) (mentioned in Week 12)
 - Steve Pittard, [Web Scraping with R](https://steviep42.github.io/webscraping/book/), 2022 (suggested by Kim)
 - Yeh Chia Jung, _[Spatial Analysis with R](https://chiajung-yeh.github.io/Spatial-Analysis/)_, 2023 (mentioned in Week 12)
+- Jennifer Bryan _et al._, _[Happy Git with R](https://happygitwithr.com/)_, n.d. (mentioned in Week 12)
+- RStudio/Posit, [R Markdown](https://rmarkdown.rstudio.com/) (mentioned in Week 12)
+- RStudio/Posit, [Quarto](https://quarto.org/) (mentioned in Week 12)
 
 # Bonus links
 
@@ -71,3 +77,12 @@ Mentioned in class, to be listed in final email as a goodbye gift, along with th
 - Matthijs Rooduijn et al, Intermediate
 - Silge
 - Robinson
+
+# Packages
+
+Move this information to the main README?
+
+Week 12
+
+- maps: `sf`, `sfdep`
+- text: `tidytext`, `quanteda`, `topicmodels`, `stm`
