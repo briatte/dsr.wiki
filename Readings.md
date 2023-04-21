@@ -35,11 +35,19 @@ Later in the course, we will continue with R handbooks, but will also refer to e
 - [ADD] Imai
 - Llaudet and Imai, _[Data Analysis for Social Science][llaudet-imai]_, 2022
 - [ADD] Li
+- Gaston Sanchez and Ethan Marzban, _[All Models Are Wrong: Concepts of Statistical Learning](https://allmodelsarewrong.github.io/)_, 2020
+  - [ ] suggested by Kim, had bookmarked it but forgot about it -- mention her in the course credits
+  - [ ] cite in sessions on e.g. OLS, logit, PCA
 
 [hanck]: https://www.econometrics-with-r.org/
 [llaudet-imai]: https://press.princeton.edu/books/hardcover/9780691199429/data-analysis-for-social-science
 
-… plus a few additional references for good measure.
+… plus a few additional references for good measure:
+
+- Breiman 2001?
+- Gelman 2006
+- Schrodt 2010
+- For a session on time series: Rob J Hyndman and George Athanasopoulos, _[Forecasting: Principles and Practice](https://otexts.com/fpp3/)_, 2021 (suggested by Kim)
 
 # Cheatsheets
 
@@ -48,6 +56,9 @@ I will also recommend downloading and using [R cheatsheets](https://github.com/r
 # Tutorials
 
 Extra stuff mentioned in slides or emails.
+
+- Steve Pittard, [Web Scraping with R](https://steviep42.github.io/webscraping/book/), 2022 (suggested by Kim)
+- Yeh Chia Jung, _[Spatial Analysis with R](https://chiajung-yeh.github.io/Spatial-Analysis/)_, 2023 (mentioned in Week 12)
 
 # Bonus links
 
