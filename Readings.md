@@ -89,14 +89,26 @@ Mentioned in class, to be listed in final email as a goodbye gift, along with th
 
 # Videos
 
-- Bail
-- Matthijs Rooduijn et al, Basic
-- Matthijs Rooduijn et al, Intermediate
-- Silge
-  - [Understanding PCA using Stack Overflow data](https://juliasilge.com/blog/stack-overflow-pca/) (Week 11)
-  - [Dimensionality reduction of UN voting patterns](https://youtu.be/ZByO3D7faPs) (Week 11)
-- Robinson
-- Josh Starmer, [StatQuest videos on PCA et al.](https://www.youtube.com/c/joshstarmer/search?query=pca)
+- [ ] [Bail/SCISS](https://www.youtube.com/@summerinstituteincomputati9729/videos)
+  - [ ] basics
+  - [ ] ~~Linear models~~ (not very convincing): https://youtu.be/Ql_vfdAec2Y
+  - [ ] SCISS 2020, text
+    - An Introduction to Text Analysis: https://youtu.be/pLsC4UyzX_U
+    - Text Analysis Basics: https://youtu.be/TAlO-5NJB7I
+    - Dictionary-Based Text Analysis (TF-IDF): https://youtu.be/wSIi2ZRKjaE
+    - Text Networks: https://youtu.be/-2dBI2ULcQw
+    - Topic Models: https://youtu.be/IUAHUEy1V0Q
+  - [ ] extras
+    - APIs: https://youtu.be/jde_c7pB5U8
+    - Web scraping: https://youtu.be/LjTZNmBjC5Q
+- [ ] Matthijs Rooduijn et al, Basic
+- [ ] Matthijs Rooduijn et al, Intermediate
+- [ ] Pew 101 on surveys
+- [ ] Silge
+  - [ ] [Understanding PCA using Stack Overflow data](https://juliasilge.com/blog/stack-overflow-pca/) (Week 11)
+  - [ ] [Dimensionality reduction of UN voting patterns](https://youtu.be/ZByO3D7faPs) (Week 11)
+- [ ] Robinson
+- [ ] Josh Starmer, [StatQuest videos on PCA et al.](https://www.youtube.com/c/joshstarmer/search?query=pca)
 
 # Packages
 
