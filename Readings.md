@@ -1,8 +1,14 @@
 __Work in progress! Please refer to course emails, slides and draft syllabus.__
 
 - [ ] List all material mentioned in emails and slides
-- [ ] Establish session-per-session roadmap
+- [ ] Establish session-per-session roadmap, with links or "(on Google Drive)" markers
 - [ ] Copy roadmap to syllabus
+
+# Add to readings
+
+- Week 8, OLS: Sanchez and Marzban, _All Models are Wrong_, ch. 5 (['Linear regression'](https://allmodelsarewrong.github.io/ols.html)) (for the more mathematically minded)
+- Week 9, logit: Sanchez and Marzban, _All Models are Wrong_, ch. 9 (['Logistic regression'](https://allmodelsarewrong.github.io/logistic.html)) (for the more mathematically minded)
+- Week 11: Sanchez and Marzban, _All Models are Wrong_, ch. [4](https://allmodelsarewrong.github.io/pca.html), [24](https://allmodelsarewrong.github.io/classif.html), [30](https://allmodelsarewrong.github.io/clustering.html), [31](https://allmodelsarewrong.github.io/kmeans.html) and [32](https://allmodelsarewrong.github.io/hclus.html) (for the more mathematically minded)
 
 # Handbooks
 
@@ -34,13 +40,13 @@ Additional, more focused handbooks:
 Later in the course, we will continue with R handbooks, but will also refer to even more research-focused ones for their statistical parts:
 
 - [ADD] Gerring and Christenson
+  - Provides the simplest and most concise introduction to all statistical topics up to Week 8.
 - Hanck _et al._, _[Introduction to Econometrics with R][hanck]_, 2023
+  - Adds to Week 8 and covers Week 9, along with Sanchez and Marzban, and the appendix to Li.
 - [ADD] Imai
 - Llaudet and Imai, _[Data Analysis for Social Science][llaudet-imai]_, 2022
 - [ADD] Li
 - Gaston Sanchez and Ethan Marzban, _[All Models Are Wrong: Concepts of Statistical Learning](https://allmodelsarewrong.github.io/)_, 2020
-  - [ ] suggested by Kim, had bookmarked it but forgot about it -- mention her in the course credits
-  - [ ] cite in sessions on e.g. OLS, logit, PCA
 
 [hanck]: https://www.econometrics-with-r.org/
 [llaudet-imai]: https://press.princeton.edu/books/hardcover/9780691199429/data-analysis-for-social-science
