@@ -90,27 +90,27 @@ Mentioned in class, to be listed in final email as a goodbye gift, along with th
 # Videos
 
 - [ ] [Bail/SCISS](https://www.youtube.com/@summerinstituteincomputati9729/videos)
-  - [ ] basics
+  - [ ] Basics
   - [ ] ~~Linear models~~ (not very convincing): https://youtu.be/Ql_vfdAec2Y
-  - [ ] SCISS 2020, text
+  - [x] SCISS 2020, text analysis (Week 12)
     - An Introduction to Text Analysis: https://youtu.be/pLsC4UyzX_U
     - Text Analysis Basics: https://youtu.be/TAlO-5NJB7I
     - Dictionary-Based Text Analysis (TF-IDF): https://youtu.be/wSIi2ZRKjaE
     - Text Networks: https://youtu.be/-2dBI2ULcQw
     - Topic Models: https://youtu.be/IUAHUEy1V0Q
-  - [ ] extras
+  - [ ] Extras (Week 3, or Week 12)
     - APIs: https://youtu.be/jde_c7pB5U8
     - Web scraping: https://youtu.be/LjTZNmBjC5Q
 - [ ] Matthijs Rooduijn et al, Basic
 - [ ] Matthijs Rooduijn et al, Intermediate
-- [ ] Silge
-- [ ] Robinson
+- [x] Silge (Week 12)
+- [x] Robinson (Week 12)
 
 Week 8
 
-- Matthijs Rooduijn _et al._, Intermediate Statistics, Module 3 ([‘Simple regression’](https://www.youtube.com/playlist?list=PLyLpEs0x9BnmZFXpKpWgEUMmu1Fv-n_O9))
-- Matthijs Rooduijn _et al._, Intermediate Statistics, Module 4 ([‘Multiple regression’](https://www.youtube.com/playlist?list=PLyLpEs0x9BnnDik99xLBH1yxkUCL4E7jk))
-- Visually Explained, [Linear Regression in 2 minutes](https://www.youtube.com/watch?v=CtsRRUddV2s)
+- [x] Matthijs Rooduijn _et al._, Intermediate Statistics, Module 3 ([‘Simple regression’](https://www.youtube.com/playlist?list=PLyLpEs0x9BnmZFXpKpWgEUMmu1Fv-n_O9))
+- [x] Matthijs Rooduijn _et al._, Intermediate Statistics, Module 4 ([‘Multiple regression’](https://www.youtube.com/playlist?list=PLyLpEs0x9BnnDik99xLBH1yxkUCL4E7jk))
+- [x] Visually Explained, [Linear Regression in 2 minutes](https://www.youtube.com/watch?v=CtsRRUddV2s)
 
 Week 10 (surveys)
 
@@ -135,6 +135,10 @@ Week 11 (PCA, ML)
 # Packages
 
 Move this information to the main README?
+
+Weeks 1-10
+
+Mostly `tidyverse` and `broom`, plus a few more.
 
 Week 11
 
