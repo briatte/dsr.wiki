@@ -4,7 +4,9 @@ __Work in progress! Please refer to course emails, slides and draft syllabus.__
 - [ ] Establish session-per-session roadmap, with links or "(on Google Drive)" markers
 - [ ] Copy roadmap to syllabus
 
-> Note that [some resources in French](https://github.com/briatte/dsr/wiki/Stuff-in-French) are available on a separate wiki page.
+Note that [some resources in French](https://github.com/briatte/dsr/wiki/Stuff-in-French) are available on a separate wiki page.
+
+Many more helpful resources, in multiple languages, are listed on the [Rzine](https://rzine.fr/publication/) website.
 
 # Use?
 
