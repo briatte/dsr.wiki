@@ -4,6 +4,8 @@ __Work in progress! Please refer to course emails, slides and draft syllabus.__
 - [ ] Establish session-per-session roadmap, with links or "(on Google Drive)" markers
 - [ ] Copy roadmap to syllabus
 
+> Note that [some resources in French](https://github.com/briatte/dsr/wiki/Stuff-in-French) are available on a separate wiki page.
+
 # Use?
 
 - [Zumel and Mount 2019](https://www.manning.com/books/practical-data-science-with-r-second-edition), ch. 9 (cited for data in Week 11)
