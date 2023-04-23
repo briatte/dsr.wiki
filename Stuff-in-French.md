@@ -1,13 +1,24 @@
-- https://juba.github.io/tidyverse/
-- https://larmarange.github.io/analyse-R/
-- https://larmarange.github.io/guide-R/
-- https://arelbundock.com/acmq.html
+This course was not designed with a Francophone audience in mind, but there is a vibrant community of French-speaking useRs, and some packages, such as [FactoMineR](http://factominer.free.fr/) or some cartography packages, have excellent French documentation.
+
+Below is a short list of the most useful resources that I have stumbled upon in that language. Much more are available if needed: for an overview, go to the [Rzine](https://rzine.fr/publication/) website, and filter by language.
+
+## Handbooks
+
+- Vincent Arel-Bundock, _[Analyse Causale et Méthodes Quantitatives](https://arelbundock.com/acmq.html)_, 2021 (readable online)
+
+The first part of the book covers Weeks 1-8 of the course quite well.
+
+## Online tutorials
+
+- Julien Barnier, _[Introduction à R et au tidyverse](https://juba.github.io/tidyverse/)_, 2023
+- Joseph Larmarange _et al._, _[analyse-R - Introduction à l’analyse d’enquêtes avec R et RStudio](https://larmarange.github.io/analyse-R/)_, 2023
+- Joseph Larmarange, _[guide-R - Guide pour l’analyse de données d’enquêtes avec R](https://larmarange.github.io/guide-R/)_, 2023
+
+I recommend going through _all_ of the above, in the listed order.
 
 ## Videos
 
-- https://larmarange.github.io/webin-R/
-- https://larmarange.github.io/webin-R/seances.html
+- Joseph Larmarange, [webin-R - un wébinaire sur l’analyse d’enquêtes avec R et RStudio](https://larmarange.github.io/webin-R/seances.html)
+- [Lise Vaudor](https://perso.ens-lyon.fr/lise.vaudor/) has also filmed a few [R basics tutorials](https://www.youtube.com/channel/UC9QOCBVGHp4gnmcmkG1VbGg)
 
-## Moar
-
-- https://thinkr.fr/tutoriels-gratuits-pour-apprendre-r/
+I haven't had time to watch those, but I'm sure that they can help, at least with essential manipulations.
