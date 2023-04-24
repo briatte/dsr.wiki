@@ -7,6 +7,7 @@
 
 - [[Readings]] (handbooks, videos, tutorials, etc.)
 - [[Stuff in French]]
+- [[Advanced topics]]
 
 # Other courses
 
