@@ -1,9 +1,3 @@
-- Grant McDermott, [Data Science for Economists](https://github.com/uo-ec607/) (University of Oregon, 2021)
-- Cosma Shalizi, [Undergraduate Advanced Data Analysis](https://www.stat.cmu.edu/~cshalizi/uADA/19/) (Carnegie Mellon University, 2019)
-- Cosma Shalizi, [Statistical Computing](https://www.stat.cmu.edu/~cshalizi/statcomp/14/) (Carnegie Mellon University, 2014)
-- Omar Wasow, [Applied Quantitative Analysis](http://pol346.com/) (Princeton University, 2021)
-- Ista Zahn _et al._, [Data Science Workshops](https://iqss.github.io/dss-workshops/) (Harvard University, 2021)
-
 Additional courses of interest, listed in 2017:
 
 - Berens, P. [R for Biostatistics](https://github.com/philippberens/R_for_biostatistics) (in one week)
@@ -39,6 +33,18 @@ Jeff T. Leek, [Advanced Data Science](http://jtleek.com/advdatasci/) (DataCamp, 
 
 > Another broad-ranging course that covers many of the topics mentioned elsewhere on this page, including text analysis and [topic models](http://jtleek.com/advdatasci/slides/08-topic-models-and-eda-slides.html), [dimension reduction](http://jtleek.com/advdatasci/slides/10-dimension-reduction-slides.html), smoothing, machine learning, deep learning and more.
 
+Grant McDermott, [Data Science for Economists](https://github.com/uo-ec607/) (University of Oregon, 2021)
+
+> Another course to check if you want to get introduced to more data science technology than just 'basic' R. Included: using the shell, data wrangling with `{data.table}`, Web scraping and APIs, R programming (functions and parallelisation), Docker, big data with the Google Compute Engine (GCE), databases with SQL and BigQuery, and Apache Spark.
+
+Cosma R. Shalizi, [Statistical Computing](https://www.stat.cmu.edu/~cshalizi/statcomp/14/) (Carnegie Mellon University, 2014)
+
+> Statistical computing, i.e. data science before it was called data science. For a more recent version of the course, see [this version](https://www.stat.cmu.edu/~ryantibs/statcomp/), by [Ryan Tibshirani](https://www.stat.cmu.edu/~ryantibs/).
+
+Ista Zahn _et al._, [Data Science Workshops](https://iqss.github.io/dss-workshops/) (Harvard University, 2021)
+
+> A series of workshops that cover the same topics as we do, but also showing how to do it with Python and Stata.
+
 # Data wrangling
 
 Friedrich Geiecke, [Data for Data Scientists](https://lse-my472.github.io/) (London School of Economics and Political Science, 2022)
@@ -72,13 +78,25 @@ Just a few links on the topic:
 
 # Statistics
 
+Florian M. Hollenbach, [Introduction to Political Science Research & Methods](https://github.com/fhollenbach/Polisci209_2018) (Copenhagen Business School, 2018)
+
+> A course that will give you an idea of what basic quantitative skills are expected from political scientists. On the menu: causal inference, observational studies, measurement, prediction, linear regression, probability, uncertainty, and hypothesis testing.
+
 Kosuke Imai, [Quantitative Social Science: An Introduction](https://github.com/kosukeimai/qss) (Princeton University Press, 2017)
 
 > The material from the book, which we use for a few sessions. See also the [QSS-swirl exercises](https://github.com/kosukeimai/qss-swirl) that come with it.
 
-Cosma Shalizi, [Modern Regression](https://www.stat.cmu.edu/~cshalizi/mreg/15/) (Carnegie Mellon University, 2015)
+Cosma R. Shalizi, [Modern Regression](https://www.stat.cmu.edu/~cshalizi/mreg/15/) (Carnegie Mellon University, 2015)
 
 > A course that gave birth to _[The Truth About Linear Regression](https://www.stat.cmu.edu/~cshalizi/TALR/)_, a _very_ detailed take on the topic, with many examples and breakdowns of how linear regression actually works. Coded in base R, and far too detailed for our own purposes.
+
+Cosma R. Shalizi, [Undergraduate Advanced Data Analysis](https://www.stat.cmu.edu/~cshalizi/uADA/19/) (Carnegie Mellon University, 2019)
+
+> A very detailed and in-depth course that led to a very detailed and in-depth handbook: _[Advanced Data Analysis from an Elementary Point of View](https://www.stat.cmu.edu/~cshalizi/ADAfaEPoV/)_. As the name indicates, it goes back to the statistical fundamentals, which require a solid background in statistical theory to make sense.
+
+Omar Wasow, [Applied Quantitative Analysis](http://pol346.com/) (Princeton University, 2021)
+
+> The same topics that we cover, plus more on missing data, [matching](http://pol346.com/2021/week11_01.html) (Coarsened Exact Matching, Propensity Score Matching, Mahalanobis Matching), [panel data and fixed effects](http://pol346.com/2021/week12_01.html), and ['natural' experiments](http://pol346.com/2021/week12_02.html).
 
 # Surveys
 
