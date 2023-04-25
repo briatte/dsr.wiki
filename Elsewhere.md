@@ -1,5 +1,7 @@
 Where else can you learn data science, how is it taught, and what topics are covered? A short selection of similar courses in economics, political science, sociology, statistics and a few other disciplines, with details on the additional topics.
 
+For a more exhaustive review of similar material, see the [Awesome Computational Social Science](https://github.com/gesiscss/awesome-computational-social-science/graphs/contributors) list.
+
 # Data science
 
 Jenny Bryan, [Data Wrangling, Exploration, and Analysis with R](https://stat545.com/) (fml. University of British Columbia, c. 2019)
