@@ -1,4 +1,4 @@
-For an advanced version of the course, some notes on the stuff that were excluded due to time constraints:
+_Draft notes for an advanced version of the course. The syllabus already mentions some of the topics that were excluded due to time constraints._
 
 ## 1. Data manipulation (would deserve an extra session)
 
@@ -12,7 +12,11 @@ For an advanced version of the course, some notes on the stuff that were exclude
 - Labelled data (treated in passing; related to the point above re: factors)
 - Survey weights
 
-## 3. Data -- Databases: SQL etc. (with passing mention of big data)
+## 3. Data -- Databases
+
+- SQL etc.
+- Passing mentions of big data technology
+
 ## 4. Data -- APIs and Web scraping
 ## 5. Models -- Logit beyond logit: ordered logit, multinomial logit
 ## 6. Models -- panel data, FE/RE, standard error corrections
@@ -34,6 +38,15 @@ So, basically, this advanced course could be, over 12 sessions:
 - 1 'extra' session on text
 - 1 'extra' session on networks
 
-(Still no space for JS libraries, fair enough.)
+Problems:
 
-This neglects PCA-style stuff and ML, which should probably be its own project, centered on `tidymodels`, covering random forests, gradient-boosted trees, etc.
+- Still no space for more than a single session on text 
+- Still no space for more than a single session on networks
+- Nothing more advanced on maps
+- Nothing on JS libraries (fair enough)
+
+… And this would also still neglect:
+
+1. Some advanced models and research designs, e.g. count data, survival analysis, RDD and IV
+2. More detailed PCA-style stuff -- CA, MCA, etc.
+3. ML, which should probably be its own project, centred on `tidymodels`, covering random forests, gradient-boosted trees, etc.
