@@ -1,11 +1,4 @@
-Additional courses of interest, listed in 2017:
-
-- Berens, P. [R for Biostatistics](https://github.com/philippberens/R_for_biostatistics) (in one week)
-- Freeman, M. [INFO-343, Client-Side Web Development](https://github.com/info343c-a16/)
-- Freeman, M. Similar to INFO-201 (syllabus):
-  - Freeman, M. [INFO-370, Introduction to Data Science](https://github.com/info-370)
-  - Freeman, M. [INFO-498c, Population Health Metrics](https://github.com/info-498c)
-- Sagalnik, M. [Sociology 504: Advanced Data Analysis for the Social Sciences](https://www.princeton.edu/~mjs3/soc504_s2015/)
+Where else can you learn data science, how is it taught, and what topics are covered? A short selection of similar courses in economics, political science, sociology, statistics and a few other disciplines, with details on the additional topics.
 
 # Data science
 
@@ -23,7 +16,7 @@ David Dreyer Lassen and Sebastian Barfort, [Social Data Science](https://sebasti
 
 Michael K. Freeman, [Technical Foundations of Informatics](https://github.com/info-201) (University of Washington, 2016)
 
-> A broad-ranging course that dips into APIs, Git, Plotly, R Markdown Shiny, all of which are relevant to our purposes, but would require far more time to be all covered. Designed as a showcase of modern data science technology rather than as a 'statistics++' course, like ours.
+> A broad-ranging course that dips into APIs, Git, Plotly, R Markdown Shiny, all of which are relevant to our purposes, but would require far more time to be all covered. Designed as a showcase of modern data science technology rather than as a 'statistics++' course, like ours. (The instructor also has an interesting course on [client-side Web development](https://github.com/info343c-a16/), which is definitely off-topic.)
 
 Rafael A. Irizarry _et al._ [Introduction to Data Science](https://datasciencelabs.github.io/) (Harvard University, 2022)
 
@@ -73,10 +66,16 @@ Gaston Sanchez, [Data Visualization](https://www.gastonsanchez.com/#tutorials) (
 
 Just a few links on the topic:
 
-- [RStudio workshop at rstudio::conf](https://conf20-intro-ml.netlify.app/materials/), 2020 (cited in the syllabus)
-- [Classification and regression trees (CART)](https://github.com/datasciencelabs/2022/blob/master/ml/trees.Rmd) (from the Irizarry course mentioned above, 2022)
+- Alison Hill and Garrett Grolemund, [Introduction to Machine Learning in the tidyverse](https://conf20-intro-ml.netlify.app/materials/) (rstudio::conf, 2020) (cited in the syllabus)
+- Emmanuel Flachaire and Ewen Gallic, [Machine Learning and Statistical Learning](https://egallic.fr/teaching.html) (Aix-Marseille University, n.d.)
+
+The latter link features two short courses that cover a lot of topics, using R (and sometimes Python): logistic regression, K-Nearest Neighbours (KNN), Support Vector Machines (SVM), ridge and lasso Regression (L1/L2 regularisation), classification and regression trees (CART), bagging, random forests, boosting, neural networks and deep learning…
+
+Some of these topics, [e.g. CART](https://github.com/datasciencelabs/2022/blob/master/ml/trees.Rmd), are also covered in some of the courses mentioned in the other sections.
 
 # Statistics
+
+… as taught by statisticians, sociologists and political scientists.
 
 Florian M. Hollenbach, [Introduction to Political Science Research & Methods](https://github.com/fhollenbach/Polisci209_2018) (Copenhagen Business School, 2018)
 
@@ -85,6 +84,14 @@ Florian M. Hollenbach, [Introduction to Political Science Research & Methods](ht
 Kosuke Imai, [Quantitative Social Science: An Introduction](https://github.com/kosukeimai/qss) (Princeton University Press, 2017)
 
 > The material from the book, which we use for a few sessions. See also the [QSS-swirl exercises](https://github.com/kosukeimai/qss-swirl) that come with it.
+
+Danielle Navarro, [Learning Statistics with R](https://learningstatisticswithr.com/) (University of Adelaide, c. 2011)
+
+> An introductory course that turned into a book, intended for psychologists: covers the same topics as we do, plus analysis of variance (ANOVA) and Bayesian statistics.
+
+Matthew Sagalnik, [Advanced Data Analysis for the Social Sciences](https://www.princeton.edu/~mjs3/soc504_s2015/) (Princeton University, 2015)
+
+> A good overview of the more advanced topics: Maximum Likelihood (MLE), logit and probit, Poisson regression and count models, and mixed/multilevel models. The Spring 2018 version, [Advanced Social Statistics](https://www.princeton.edu/~mjs3/soc504_s2018.pdf), covers slightly different grounds, e.g. it ends on machine learning.
 
 Cosma R. Shalizi, [Modern Regression](https://www.stat.cmu.edu/~cshalizi/mreg/15/) (Carnegie Mellon University, 2015)
 
@@ -100,7 +107,7 @@ Omar Wasow, [Applied Quantitative Analysis](http://pol346.com/) (Princeton Unive
 
 # Surveys
 
-Draft of a forthcoming book: https://tidy-survey-r.github.io/tidy-survey-book/
+Some material (not necessarily courses) on the topic.
 
 Anthony Joseph Damico, [Analyze Survey Data for Free](http://asdfree.com/) (n.d.)
 
@@ -113,3 +120,7 @@ Andi Fugard, [Intermediate Quantitative Social Research](https://inductivestep.g
 Federico Vegetti, [Introduction to Survey Statistics](https://federicovegetti.github.io/teaching/heidelberg_2018/lab/sst_lab_day2.html) (University of Heidelberg)
 
 > Another tutorial that uses the European Social Survey, although with a different weighting scheme than the one used by Andy Fugard, which is yet different from the one used by Daniel Oberski in [this script](http://asdfree.com/european-social-survey-ess.html). I stil need to figure out whether the results differ, and which one is most correct for each round.
+
+Stephanie Zimmer _et al._, [Tidy Survey Book](https://tidy-survey-r.github.io/tidy-survey-book/), 2023
+
+> Draft of a forthcoming book, with many examples using the `{survey}` and `{srvyr}` packages.
