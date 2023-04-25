@@ -18,14 +18,50 @@ _Draft notes for an advanced version of the course. The syllabus already mention
 - Passing mentions of big data technology
 
 ## 4. Data -- APIs and Web scraping
-## 5. Models -- Logit beyond logit: ordered logit, multinomial logit
-## 6. Models -- panel data, FE/RE, standard error corrections
+## 5. Models -- Logit beyond logit
+
+- Refresher on logit and MLE
+- Ordered logit
+- Multinomial logit
+
+## 6. Models -- Panel data
+
+- FE/RE
+- standard error corrections
+
 ## 7. Models -- mixed models
-## 8. Other tools -- CVS: Git/GitHub
-## 9. Other tools -- Dynamic documents: R Markdown, Quarto
-## 10. Networks (data, viz, models)
-## 11. Text (this time covering e.g. topic models)
+
+- How it works
+- Bayesian estimation with `{brms}`
+
+## 8. Other tools -- CVS
+
+- Git within RStudio
+- GitHub
+
+## 9. Other tools -- Dynamic documents
+
+- R Markdown
+- Quarto
+
+## 10. Networks
+
+- Data
+- Viz
+- Models (ERGMs)
+
+## 11. Text
+
+- Data
+- Models (topic models)
+
 ## 12. JavaScript visualization libraries
+
+- interactive graphics, with a mention of Shiny
+- maps with Leaflet
+- 3D renderers
+
+---
 
 So, basically, this advanced course could be, over 12 sessions:
 
