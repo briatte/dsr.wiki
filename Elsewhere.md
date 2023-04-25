@@ -37,7 +37,7 @@ Rafael A. Irizarry _et al._ [Introduction to Data Science](https://datasciencela
 
 Jeff T. Leek, [Advanced Data Science](http://jtleek.com/advdatasci/) (DataCamp, 2017)
 
-> Another broad-ranging course that covers many of the topics mentioned elsewhere on this page, including text analysis and [topic models}(http://jtleek.com/advdatasci/slides/08-topic-models-and-eda-slides.html), [dimension reduction](http://jtleek.com/advdatasci/slides/10-dimension-reduction-slides.html), smoothing, machine learning, deep learning and more.
+> Another broad-ranging course that covers many of the topics mentioned elsewhere on this page, including text analysis and [topic models](http://jtleek.com/advdatasci/slides/08-topic-models-and-eda-slides.html), [dimension reduction](http://jtleek.com/advdatasci/slides/10-dimension-reduction-slides.html), smoothing, machine learning, deep learning and more.
 
 # Data wrangling
 
