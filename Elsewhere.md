@@ -91,6 +91,10 @@ Danielle Navarro, [Learning Statistics with R](https://learningstatisticswithr.c
 
 > An introductory course that turned into a book, intended for psychologists: covers the same topics as we do, plus analysis of variance (ANOVA) and Bayesian statistics.
 
+Germán Rodríguez, [Generalized Linear Models](https://grodri.github.io/glms/) (Princeton University, 2016)
+
+> Many Stata users will already be familiar with the excellent teaching material put together by Germán Rodríguez, who has also written the corresponding R code for this course, as well as his other ones on [multilevel models](https://grodri.github.io/multilevel/), [survival analysis](https://grodri.github.io/survival/) and [demographic methods](https://grodri.github.io/demography/). Each course covers much more advanced modelling strategies than we do.
+
 Matthew Sagalnik, [Advanced Data Analysis for the Social Sciences](https://www.princeton.edu/~mjs3/soc504_s2015/) (Princeton University, 2015)
 
 > A good overview of the more advanced topics: Maximum Likelihood (MLE), logit and probit, Poisson regression and count models, and mixed/multilevel models. The Spring 2018 version, [Advanced Social Statistics](https://www.princeton.edu/~mjs3/soc504_s2018.pdf), covers slightly different grounds, e.g. it ends on machine learning.
