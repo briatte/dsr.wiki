@@ -8,8 +8,6 @@ __Triage list__
 - https://wcd.numbat.space/
 - ML: https://iml.numbat.space/
 - Also ML: https://workshops.tidymodels.org/
-- Tidy models: https://www.tmwr.org/ (actually a book)
-- https://moderndive.com/ (actually a book)
 
 # Data science
 
