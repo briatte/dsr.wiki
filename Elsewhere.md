@@ -12,7 +12,7 @@ Mine Çetinkaya-Rundel, [Intro to Data Science](http://www2.stat.duke.edu/course
 
 > A [fairly extensive course](http://www2.stat.duke.edu/courses/Spring18/Sta199/syllabus/) that covers the basics and also spends a bit some time on inference by explaining Simpson's paradox, bootstrapping, the CLT and simulation by sampling from distributions, and Bayesian inference. Also covers Web scraping, Shiny, and a quick tour of tidy text analysis.
 
-Di Cook and Michael Lydeamore, Exploratory Data Analysis](https://eda.numbat.space/) (Monash University, 2023)
+Di Cook and Michael Lydeamore, [Exploratory Data Analysis](https://eda.numbat.space/) (Monash University, 2023)
 
 > As the name indicates, this is what we should all be teaching first: how to study single variables, and then relationships and comparisons, and then model-dependent formulations of what the data exhibit. Many links to great R tutorials and packages, e.g. `tsibble` for time series.
 
