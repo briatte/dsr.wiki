@@ -14,7 +14,7 @@ Mine Çetinkaya-Rundel, [Intro to Data Science](http://www2.stat.duke.edu/course
 
 Di Cook and Michael Lydeamore, [Exploratory Data Analysis](https://eda.numbat.space/) (Monash University, 2023)
 
-> As the name indicates, this is what we should all be teaching first: how to study single variables, and then relationships and comparisons, and then model-dependent formulations of what the data exhibit. Many links to great R tutorials and packages, e.g. `tsibble` for time series.
+> As the name indicates, this is what we should all be teaching first: how to study single variables, and then relationships and comparisons, and then model-dependent formulations of what the data exhibit. Many links to great R tutorials and packages, e.g. `{tsibble}` for time series.
 
 David Dreyer Lassen and Sebastian Barfort, [Social Data Science](https://sebastianbarfort.github.io/sds/) (University of Copenhagen, 2015)
 
@@ -48,7 +48,7 @@ Ista Zahn _et al._, [Data Science Workshops](https://iqss.github.io/dss-workshop
 
 Friedrich Geiecke, [Data for Data Scientists](https://lse-my472.github.io/) (London School of Economics and Political Science, 2022)
 
-> A purely data-focused course that covers text and regex, Web scraping and APIs, and databases (SQL, BigQuery, MongoDB). Many links to useful resources, e.g. Steinert-Threlkeld, [Twitter as Data](https://www.cambridge.org/core/elements/twitter-as-data/27B3DE20C22E12E162BFB173C5EB2592), Cambridge University Press, 2018, or this [`rvest` tutorial for Web scraping](https://www.datacamp.com/tutorial/r-web-scraping-rvest).
+> A purely data-focused course that covers text and regex, Web scraping and APIs, and databases (SQL, BigQuery, MongoDB). Many links to useful resources, e.g. Steinert-Threlkeld, [Twitter as Data](https://www.cambridge.org/core/elements/twitter-as-data/27B3DE20C22E12E162BFB173C5EB2592), Cambridge University Press, 2018, or this [`{rvest}` tutorial for Web scraping](https://www.datacamp.com/tutorial/r-web-scraping-rvest).
 
 Kieran J. Healy, [Data Wrangling](https://github.com/kjhealy/data_wrangling) (Statistical Horizons, 2022)
 
