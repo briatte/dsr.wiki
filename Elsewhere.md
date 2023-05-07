@@ -1,4 +1,4 @@
-Where else can you learn data science, how is it taught, and what topics are covered? A short selection of similar courses in economics, political science, sociology, statistics and a few other disciplines, with details on the additional topics.
+Where else can you learn data science, how is it taught, and what topics are covered? A short selection of similar courses in economics, political science, statistics, and a few other disciplines, with details on the additional topics.
 
 For a more exhaustive review of similar material, see the [Awesome Computational Social Science](https://github.com/gesiscss/awesome-computational-social-science/graphs/contributors) list.
 
@@ -68,16 +68,15 @@ Gaston Sanchez, [Data Visualization](https://www.gastonsanchez.com/#tutorials) (
 
 Just a few links on the topic:
 
-- Alison Hill and Garrett Grolemund, [Introduction to Machine Learning in the tidyverse](https://conf20-intro-ml.netlify.app/materials/) (rstudio::conf, 2020) (cited in the syllabus)
-- Emmanuel Flachaire and Ewen Gallic, [Machine Learning and Statistical Learning](https://egallic.fr/teaching.html) (Aix-Marseille University, n.d.)
+Alison Hill and Garrett Grolemund, [Introduction to Machine Learning in the tidyverse](https://conf20-intro-ml.netlify.app/materials/) (rstudio::conf, 2020)
 
-The latter link features two short courses that cover a lot of topics, using R (and sometimes Python): logistic regression, K-Nearest Neighbours (KNN), Support Vector Machines (SVM), ridge and lasso Regression (L1/L2 regularisation), classification and regression trees (CART), bagging, random forests, boosting, neural networks and deep learning…
+> This workshop is cited in the syllabus when machine learning is mentioned, because it covers the fundamentals: classification, ensembling, cross-validation and so on. In my view, this is where to start.
 
-Some of these topics, [e.g. CART](https://github.com/datasciencelabs/2022/blob/master/ml/trees.Rmd), are also covered in some of the courses mentioned in the other sections.
+Emmanuel Flachaire and Ewen Gallic, [Machine Learning and Statistical Learning](https://egallic.fr/teaching.html) (Aix-Marseille University, n.d.)
+
+> Two short courses that cover a lot of topics, using R (and sometimes Python): logistic regression, K-Nearest Neighbours (KNN), Support Vector Machines (SVM), ridge and lasso Regression (L1/L2 regularisation), classification and regression trees (CART), bagging, random forests, boosting, neural networks and deep learning… Some of these topics, [e.g. CART](https://github.com/datasciencelabs/2022/blob/master/ml/trees.Rmd), are also covered in some of the courses mentioned in the other sections.
 
 # Statistics
-
-… as taught by statisticians, sociologists and political scientists.
 
 Florian M. Hollenbach, [Introduction to Political Science Research & Methods](https://github.com/fhollenbach/Polisci209_2018) (Copenhagen Business School, 2018)
 
