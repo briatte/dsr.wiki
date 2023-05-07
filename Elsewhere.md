@@ -87,6 +87,10 @@ Kosuke Imai, [Quantitative Social Science: An Introduction](https://github.com/k
 
 > The material from the book, which we use for a few sessions. See also the [QSS-swirl exercises](https://github.com/kosukeimai/qss-swirl) that come with it.
 
+Steven M. Miller, [Foundations of Social Science Research for Public Policy](http://post8000.svmiller.com/) (Clemson University, 2021)
+
+> A course that goes deeper into regression than we do, by also covering ordinal logit, instrumental variables, regression discontinuity designs, plus Bayesian inference. For a good stats refresher, see the undergraduate [Quantitative Methods in Political Science](http://posc3410.svmiller.com/). Oh, and the author has designed his own [data science course for social scientists](http://svmiller.com/teaching/data-science-social-sciences/), to be taught one day.
+
 Danielle Navarro, [Learning Statistics with R](https://learningstatisticswithr.com/) (University of Adelaide, c. 2011)
 
 > An introductory course that turned into a book, intended for psychologists: covers the same topics as we do, plus analysis of variance (ANOVA) and Bayesian statistics.
