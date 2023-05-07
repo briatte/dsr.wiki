@@ -2,6 +2,15 @@ Where else can you learn data science, how is it taught, and what topics are cov
 
 For a more exhaustive review of similar material, see the [Awesome Computational Social Science](https://github.com/gesiscss/awesome-computational-social-science/graphs/contributors) list.
 
+__Triage list__
+
+- https://eda.numbat.space/
+- https://wcd.numbat.space/
+- ML: https://iml.numbat.space/
+- Also ML: https://workshops.tidymodels.org/
+- Tidy models: https://www.tmwr.org/ (actually a book)
+- https://moderndive.com/ (actually a book)
+
 # Data science
 
 Jenny Bryan, [Data Wrangling, Exploration, and Analysis with R](https://stat545.com/) (fml. University of British Columbia, c. 2019)
@@ -64,9 +73,9 @@ Gaston Sanchez, [Data Visualization](https://www.gastonsanchez.com/#tutorials) (
 
 > Lots of amazingly well-designed, well-thought slides by Gaston, whom I met once at a conference, and who struck me as one of the nicest and most skilled instructors that I have ever met in over 15 years of meeting people interested in teaching data science in all its guises.
 
-# Machine Learning
+# Machine learning
 
-Just a few links on the topic:
+Very few links below, but some of the topics that they cover, [e.g. CART](https://github.com/datasciencelabs/2022/blob/master/ml/trees.Rmd), are also covered in some of the courses mentioned in the other sections.
 
 Alison Hill and Garrett Grolemund, [Introduction to Machine Learning in the tidyverse](https://conf20-intro-ml.netlify.app/materials/) (rstudio::conf, 2020)
 
@@ -74,7 +83,7 @@ Alison Hill and Garrett Grolemund, [Introduction to Machine Learning in the tidy
 
 Emmanuel Flachaire and Ewen Gallic, [Machine Learning and Statistical Learning](https://egallic.fr/teaching.html) (Aix-Marseille University, n.d.)
 
-> Two short courses that cover a lot of topics, using R (and sometimes Python): logistic regression, K-Nearest Neighbours (KNN), Support Vector Machines (SVM), ridge and lasso Regression (L1/L2 regularisation), classification and regression trees (CART), bagging, random forests, boosting, neural networks and deep learning… Some of these topics, [e.g. CART](https://github.com/datasciencelabs/2022/blob/master/ml/trees.Rmd), are also covered in some of the courses mentioned in the other sections.
+> Two short courses that cover a lot of topics, using R (and sometimes Python): logistic regression, K-Nearest Neighbours (KNN), Support Vector Machines (SVM), ridge and lasso Regression (L1/L2 regularisation), classification and regression trees (CART), bagging, random forests, boosting, neural networks and deep learning…
 
 # Statistics
 
@@ -132,4 +141,4 @@ Federico Vegetti, [Introduction to Survey Statistics](https://federicovegetti.gi
 
 Stephanie Zimmer _et al._, [Tidy Survey Book](https://tidy-survey-r.github.io/tidy-survey-book/), 2023
 
-> Draft of a forthcoming book, with many examples using the `{survey}` and `{srvyr}` packages.
+> Draft of a forthcoming book, with many examples using the `{survey}` and `{srvyr}` packages. Based on a [workshop delivered in 2022](https://tidy-survey-r.github.io/tidy-survey-short-course/).
