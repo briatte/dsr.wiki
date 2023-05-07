@@ -2,13 +2,6 @@ Where else can you learn data science, how is it taught, and what topics are cov
 
 For a more exhaustive review of similar material, see the [Awesome Computational Social Science](https://github.com/gesiscss/awesome-computational-social-science/graphs/contributors) list.
 
-__Triage list__
-
-- https://eda.numbat.space/
-- https://wcd.numbat.space/
-- ML: https://iml.numbat.space/
-- Also ML: https://workshops.tidymodels.org/
-
 # Data science
 
 Jenny Bryan, [Data Wrangling, Exploration, and Analysis with R](https://stat545.com/) (fml. University of British Columbia, c. 2019)
@@ -18,6 +11,10 @@ Jenny Bryan, [Data Wrangling, Exploration, and Analysis with R](https://stat545.
 Mine Çetinkaya-Rundel, [Intro to Data Science](http://www2.stat.duke.edu/courses/Spring18/Sta199/) (Duke University, 2018)
 
 > A [fairly extensive course](http://www2.stat.duke.edu/courses/Spring18/Sta199/syllabus/) that covers the basics and also spends a bit some time on inference by explaining Simpson's paradox, bootstrapping, the CLT and simulation by sampling from distributions, and Bayesian inference. Also covers Web scraping, Shiny, and a quick tour of tidy text analysis.
+
+Di Cook and Michael Lydeamore, Exploratory Data Analysis](https://eda.numbat.space/) (Monash University, 2023)
+
+> As the name indicates, this is what we should all be teaching first: how to study single variables, and then relationships and comparisons, and then model-dependent formulations of what the data exhibit. Many links to great R tutorials and packages, e.g. `tsibble` for time series.
 
 David Dreyer Lassen and Sebastian Barfort, [Social Data Science](https://sebastianbarfort.github.io/sds/) (University of Copenhagen, 2015)
 
@@ -57,6 +54,10 @@ Kieran J. Healy, [Data Wrangling](https://github.com/kjhealy/data_wrangling) (St
 
 > A short course focused on learning `{dplyr}` and regular expressions. Also covers iterations via the `purrr::map` functions, and uses `{broom}` to show model manipulations.
 
+Kate Saunders et al., [Wild-caught data](https://wcd.numbat.space/) (Monash University, 2023)
+
+> A course that takes the approach of having students start with data: "let them eat cake (first)." Basic (and not-so-basic) data wrangling, and lots of case studies.
+
 # Data visualization
 
 Chris Adolph, [Visualizing Data and Models](https://faculty.washington.edu/cadolph/index.php?page=22) (University of Washington, 2023)
@@ -77,7 +78,7 @@ Very few links below, but some of the topics that they cover, [e.g. CART](https:
 
 Alison Hill and Garrett Grolemund, [Introduction to Machine Learning in the tidyverse](https://conf20-intro-ml.netlify.app/materials/) (rstudio::conf, 2020)
 
-> This workshop is cited in the syllabus when machine learning is mentioned, because it covers the fundamentals: classification, ensembling, cross-validation and so on. In my view, this is where to start.
+> This workshop is cited in the syllabus when machine learning is mentioned, because it covers the fundamentals: classification, ensembling, cross-validation and so on. In my view, this is where to start. For more similar material, see [Machine learning with tidymodels](https://workshops.tidymodels.org/) and the _[Tidy Modeling with R](https://www.tmwr.org/)_ book by Max Kuhn and Julia Silge, 2023.
 
 Emmanuel Flachaire and Ewen Gallic, [Machine Learning and Statistical Learning](https://egallic.fr/teaching.html) (Aix-Marseille University, n.d.)
 
