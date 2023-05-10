@@ -5,33 +5,38 @@ _Draft notes for an advanced version of the course. The syllabus already mention
 - Factors, more in depth
 - More merging and pivoting
 - Row-wise operations
-- [New `dplyr` 1.1.0 functions](https://pinboard.in/u:phnk/b:c2a846defb62)
+- [New `{dplyr}` 1.1.0 functions](https://pinboard.in/u:phnk/b:c2a846defb62)
 
 ## 2. Surveys
 
-- Labelled data (treated in passing; related to the point above re: factors)
+- Labelled data with `{labelled}` (treated in passing; related to the point above re: factors)
 - Survey weights
 
 ## 3. Data -- Databases
 
-- SQL etc.
+- SQL etc. with `{dbplyr}` and friends
 - Passing mentions of big data technology
 
 ## 4. Data -- APIs and Web scraping
+
+- `{rvest}`, `{httr}` etc.
+
 ## 5. Models -- Logit beyond logit
 
 - Refresher on logit and MLE
-- Ordered logit
-- Multinomial logit
+- Ordered logit with `MASS::polr`
+- Multinomial logit with `nnet::multinom` and `{mlogit}`
 
 ## 6. Models -- Panel data
 
-- FE/RE
+- FE with `{fixest}`
+- RE with `{plm}`
 - standard error corrections
 
 ## 7. Models -- mixed models
 
 - How it works
+- Estimation with `{lme4}`
 - Bayesian estimation with `{brms}`
 
 ## 8. Other tools -- CVS
