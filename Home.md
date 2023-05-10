@@ -8,6 +8,7 @@
 - [[Readings]] (handbooks, videos, tutorials, etc.)
 - [[Stuff in French]]
 - [[Advanced topics]]
+- [[Going with Python]]
 
 # Other courses
 
