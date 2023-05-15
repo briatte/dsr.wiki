@@ -30,15 +30,18 @@ Later in the course, we will continue with R handbooks, but will also refer to e
 
 - [ADD] Gerring and Christenson
   - Provides the simplest and most concise introduction to all statistical topics up to Week 8.
-- Hanck _et al._, _[Introduction to Econometrics with R][hanck]_, 2023
+- Hanck _et al._, _[Introduction to Econometrics with R][hanck23]_, 2023
   - Adds to Week 8 and covers Week 9, along with Sanchez and Marzban, and the appendix to Li.
 - [ADD] Imai
-- Llaudet and Imai, _[Data Analysis for Social Science][llaudet-imai]_, 2022
+- Llaudet and Imai, _[Data Analysis for Social Science][llaudet-imai22]_, 2022
 - [ADD] Li
-- Gaston Sanchez and Ethan Marzban, _[All Models Are Wrong: Concepts of Statistical Learning](https://allmodelsarewrong.github.io/)_, 2020
+- Gaston Sanchez and Ethan Marzban, _[All Models Are Wrong: Concepts of Statistical Learning][sanchez-marzban20]_, 2020
 
-[hanck]: https://www.econometrics-with-r.org/
-[llaudet-imai]: https://press.princeton.edu/books/hardcover/9780691199429/data-analysis-for-social-science
+  Extensively cited in Sessions 8 (regression), 9 (logit) and 11 (ML), although mostly as an optional reading.
+
+[hanck23]: https://www.econometrics-with-r.org/
+[llaudet-imai22]: https://press.princeton.edu/books/hardcover/9780691199429/data-analysis-for-social-science
+[sanchez-marzban20]: https://allmodelsarewrong.github.io/
 
 ## Videos
 
