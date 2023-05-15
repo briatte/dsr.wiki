@@ -239,13 +239,16 @@ Some cheatsheets will come in handy when you face special data formats, such as:
 ## Videos
 
 - ~~Bail: [Linear models](https://youtu.be/Ql_vfdAec2Y)~~
-- Rooduijn _et al._, _Intermediate Statistics_ Module 3: [‘Simple regression’][rooduijn-i3]
-- Rooduijn _et al._, _Intermediate Statistics_ Module 4: [‘Multiple regression’][rooduijn-i4]
-- Visually Explained, [Linear Regression in 2 minutes][vexpl]
+- El Khadir: [Linear Regression in 2 Minutes][vexpl]
+
+  From the Visually Explained YouTube channel. Start with this. Uses ML language.
+
+- Rooduijn _et al._, Inferential Statistics Module 3: [‘Simple regression’][rooduijn-i3]
+- Rooduijn _et al._, Inferential Statistics Module 4: [‘Multiple regression’][rooduijn-i4]
 
 [rooduijn-i3]: https://www.youtube.com/playlist?list=PLyLpEs0x9BnmZFXpKpWgEUMmu1Fv-n_O9
 [rooduijn-i4]: https://www.youtube.com/playlist?list=PLyLpEs0x9BnnDik99xLBH1yxkUCL4E7jk
-[vexpl]: https://www.youtube.com/watch?v=CtsRRUddV2s
+[vexpl]: https://youtu.be/CtsRRUddV2s
 
 ## Optional
 
