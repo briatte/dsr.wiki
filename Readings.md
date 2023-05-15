@@ -4,22 +4,24 @@ __Work in progress! Please refer to course emails, slides and draft syllabus.__
 - [ ] Establish session-per-session roadmap, with links or "(on Google Drive)" markers
 - [ ] Copy roadmap to syllabus
 
-Note that [some resources in French](https://github.com/briatte/dsr/wiki/Stuff-in-French) are available on a separate wiki page.
+## Videos
 
-Many more helpful resources, in multiple languages, are listed on the [Rzine](https://rzine.fr/publication/) website.
+- [ ] [Bail/SCISS](https://www.youtube.com/@summerinstituteincomputati9729/videos)
+  - [ ] Basics
+  - ~~[Linear models](https://youtu.be/Ql_vfdAec2Y)~~ (not very convincing)
+- [ ] Matthijs Rooduijn et al, Basic
+- [ ] Matthijs Rooduijn et al, Intermediate
 
-# Use?
+## Extras
 
-- [Zumel and Mount 2019](https://www.manning.com/books/practical-data-science-with-r-second-edition), ch. 9 (cited for data in Week 11)
-
-# Add to readings
-
-- Week 8, OLS: Sanchez and Marzban, _All Models are Wrong_, ch. 5 (['Linear regression'](https://allmodelsarewrong.github.io/ols.html)) (for the more mathematically minded)
-- Week 9, logit: Sanchez and Marzban, _All Models are Wrong_, ch. 9 (['Logistic regression'](https://allmodelsarewrong.github.io/logistic.html)) (for the more mathematically minded)
-- Week 11: Sanchez and Marzban, _All Models are Wrong_, ch. [4](https://allmodelsarewrong.github.io/pca.html), [24](https://allmodelsarewrong.github.io/classif.html), [30](https://allmodelsarewrong.github.io/clustering.html), [31](https://allmodelsarewrong.github.io/kmeans.html) and [32](https://allmodelsarewrong.github.io/hclus.html) (for the more mathematically minded)
-- Week 11: James et al.	[An Introduction to Statistical Learning](https://www.springer.com/de/book/9781461471370), ch. 10
-- Week 11: Waggoner, _[Modern Dimension Reduction]_, ch. 2 ([Free preprint](https://arxiv.org/abs/2103.06885)) ([Full code and data](https://github.com/pdwaggoner/dimension-reduction-CUP/))
-- Week 11: [Waggoner (other book) 2020](https://www.cambridge.org/core/elements/unsupervised-machine-learning-for-clustering-in-political-and-social-research/BF62D1E8F6DB3237D5CE524FBFCBA33A), ch. 2—4 in particular
+- [R cheatsheets](https://github.com/rstudio/cheatsheets)
+- [Some resources in French](https://github.com/briatte/dsr/wiki/Stuff-in-French) are available on a separate wiki page.
+- Many more helpful resources, in multiple languages, are listed on the [Rzine](https://rzine.fr/publication/) website.
+- For a session on time series: Rob J Hyndman and George Athanasopoulos, _[Forecasting: Principles and Practice](https://otexts.com/fpp3/)_, 2021 (suggested by Kim)
+- Bonus section on Web scraping: 
+  - Steve Pittard, [Web Scraping with R](https://steviep42.github.io/webscraping/book/), 2022 (suggested by Kim)
+  - Bail/SICSS, APIs: https://youtu.be/jde_c7pB5U8
+  - Bail/SICSS, Web scraping: https://youtu.be/LjTZNmBjC5Q
 
 # Handbooks
 
@@ -39,10 +41,7 @@ Additional, more focused handbooks:
 
 - Elff, _[Data Management in R](https://www.elff.eu/book/data-management-r/)_, 2020 (mentioned in Week 3)
 - Healy, _[Data Visualization. A Practical Introduction][socviz]_, 2019 (used in several weeks)
-- Julia Silge and David Robinson, _[](https://www.tidytextmining.com/)_, 2022 (mentioned in Week 12)
 - Emil Hvitfeldt and Julia Silge, _[Supervised Machine Learning for Text Analysis in R](https://smltar.com/)_, 2022 (mentioned in Week 12)
-- Edzer Pebesma and Roger Bivand, _[Spatial Data Science](https://r-spatial.org/book/)_, 2022 (mentioned in Week 12)
-- Robin Lovelace _et al._, _[Geocomputation with R](https://r.geocompx.org/)_, 2022 (mentioned in Week 12)
 
 [socviz]: https://socviz.co/
 
@@ -62,61 +61,40 @@ Later in the course, we will continue with R handbooks, but will also refer to e
 [hanck]: https://www.econometrics-with-r.org/
 [llaudet-imai]: https://press.princeton.edu/books/hardcover/9780691199429/data-analysis-for-social-science
 
-… plus a few additional references for good measure:
+# Roadmap
 
-- Breiman 2001?
-- Gelman 2006
-- Schrodt 2010
-- For a session on time series: Rob J Hyndman and George Athanasopoulos, _[Forecasting: Principles and Practice](https://otexts.com/fpp3/)_, 2021 (suggested by Kim)
+## Weeks 1-10
 
-# Cheatsheets
+Mostly `tidyverse`.
 
-I will also recommend downloading and using [R cheatsheets](https://github.com/rstudio/cheatsheets).
+## Week 8 (Regression)
 
-# Tutorials
+- `broom`
 
-Extra stuff mentioned in slides or emails.
+### Handbooks
 
-- Joe Ornstein, [Text as Data](https://joeornstein.github.io/text-as-data/) (course/book companion) (mentioned in Week 12)
-- Steve Pittard, [Web Scraping with R](https://steviep42.github.io/webscraping/book/), 2022 (suggested by Kim)
-- Yeh Chia Jung, _[Spatial Analysis with R](https://chiajung-yeh.github.io/Spatial-Analysis/)_, 2023 (mentioned in Week 12)
-- Jennifer Bryan _et al._, _[Happy Git with R](https://happygitwithr.com/)_, n.d. (mentioned in Week 12)
-- RStudio/Posit, [R Markdown](https://rmarkdown.rstudio.com/) (mentioned in Week 12)
-- RStudio/Posit, [Quarto](https://quarto.org/) (mentioned in Week 12)
-- Matthew Conlen and Fred Hohman, [The Beginner's Guide to Dimensionality Reduction](https://dimensionality-reduction-293e465c2a3443e8941b016d.vercel.app/), 2018 (mentioned in Week 11)
-
-# Bonus links
-
-Mentioned in class, to be listed in final email as a goodbye gift, along with the playlist.
-
-- Savage on Bourdieu: https://www.youtube.com/watch?t=2229&v=EsUy3wV7O5A&feature=youtu.be
-
-# Videos
-
-- [ ] [Bail/SCISS](https://www.youtube.com/@summerinstituteincomputati9729/videos)
-  - [ ] Basics
-  - [ ] ~~Linear models~~ (not very convincing): https://youtu.be/Ql_vfdAec2Y
-  - [x] SCISS 2020, text analysis (Week 12)
-    - An Introduction to Text Analysis: https://youtu.be/pLsC4UyzX_U
-    - Text Analysis Basics: https://youtu.be/TAlO-5NJB7I
-    - Dictionary-Based Text Analysis (TF-IDF): https://youtu.be/wSIi2ZRKjaE
-    - Text Networks: https://youtu.be/-2dBI2ULcQw
-    - Topic Models: https://youtu.be/IUAHUEy1V0Q
-  - [ ] Extras (Week 3, or Week 12)
-    - APIs: https://youtu.be/jde_c7pB5U8
-    - Web scraping: https://youtu.be/LjTZNmBjC5Q
-- [ ] Matthijs Rooduijn et al, Basic
-- [ ] Matthijs Rooduijn et al, Intermediate
-- [x] Silge (Week 12)
-- [x] Robinson (Week 12)
-
-Week 8
+### Videos
 
 - [x] Matthijs Rooduijn _et al._, Intermediate Statistics, Module 3 ([‘Simple regression’](https://www.youtube.com/playlist?list=PLyLpEs0x9BnmZFXpKpWgEUMmu1Fv-n_O9))
 - [x] Matthijs Rooduijn _et al._, Intermediate Statistics, Module 4 ([‘Multiple regression’](https://www.youtube.com/playlist?list=PLyLpEs0x9BnnDik99xLBH1yxkUCL4E7jk))
 - [x] Visually Explained, [Linear Regression in 2 minutes](https://www.youtube.com/watch?v=CtsRRUddV2s)
 
-Week 10 (surveys)
+### Optional
+
+- Sanchez and Marzban, _All Models are Wrong_, ch. 5 ([‘Linear regression’](https://allmodelsarewrong.github.io/ols.html)) (for the more mathematically minded)
+
+## Week 9 (nonlinearity)
+
+### Handbooks
+### Videos
+### Optional
+
+- Sanchez and Marzban, _All Models are Wrong_, ch. 9 ([‘Logistic regression’](https://allmodelsarewrong.github.io/logistic.html)) (for the more mathematically minded)
+
+## Week 10
+
+### Handbooks
+### Videos
 
 - [x] Open University, [Opinion polls in a nutshell](https://www.youtube.com/playlist?list=PLhQpDGfX5e7DKIcSVHcrk3R3YuH7dmtxo), 2015
 - [x] Pew Research Center, [Survey Basics](https://www.pewresearch.org/topic/methodological-research/survey-basics/), 2018-2019
@@ -127,7 +105,35 @@ Week 10 (surveys)
   - [Methods 101: Survey Question Wording](https://www.pewresearch.org/methods/2018/03/21/methods-101-video-question-wording/)
   - [Phone vs. online surveys: Why do respondents’ answers sometimes differ by mode?](https://www.pewresearch.org/methods/2019/02/07/methods-101-mode-effects/)
 
-Week 11 (PCA, ML)
+### Optional
+
+## Week 11 (Classification)
+
+### Recap
+
+- PCA/MCA: `explor` (mentioned in slides, not used in class)
+
+### Handbooks
+
+- (???) [Zumel and Mount 2019][zumel-mount19], ch. 9 (cited for data)
+- Sanchez and Marzban, _All Models are Wrong_, ch. [4][amaw4], [24][amaw24], [30][amaw30], [31][amaw31] and [32][amaw32] (for the more mathematically minded)
+- James et al., _[An Introduction to Statistical Learning][isl]_, ch. 10
+- Waggoner, _[Modern Dimension Reduction][mdr-book]_, ch. 2 ([free preprint][mdr-preprint]) ([full code and data][mdr-github])
+- Waggoner, _[Unsupervised…][waggoner20]_, ch. 2—4 in particular
+
+[zumel-mount19]: https://www.manning.com/books/practical-data-science-with-r-second-edition
+[amaw4]: https://allmodelsarewrong.github.io/pca.html
+[amaw30]: https://allmodelsarewrong.github.io/clustering.html
+[amaw24]: https://allmodelsarewrong.github.io/classif.html
+[amaw31]: https://allmodelsarewrong.github.io/kmeans.html
+[amaw32]: https://allmodelsarewrong.github.io/hclus.html
+[isl]: https://www.springer.com/de/book/9781461471370
+[mdr-book]: /
+[mdr-preprint]: https://arxiv.org/abs/2103.06885
+[mdr-github]: https://github.com/pdwaggoner/dimension-reduction-CUP/
+[waggoner20]: https://www.cambridge.org/core/elements/unsupervised-machine-learning-for-clustering-in-political-and-social-research/BF62D1E8F6DB3237D5CE524FBFCBA33A
+
+### Videos
 
 - [x] Pew Research Center, [Methods 101: What is machine learning, and how does it work?](https://www.pewresearch.org/methods/2020/06/04/video-what-is-machine-learning-and-how-does-it-work/), 2020
 - [x] Josh Starmer, [StatQuest videos on PCA et al.](https://www.youtube.com/c/joshstarmer/search?query=pca)
@@ -136,20 +142,47 @@ Week 11 (PCA, ML)
   - [Support Vector Machine (SVM) in 2 minutes](https://www.youtube.com/watch?v=_YPScrckx28)
 - [x] Silge, [Dimensionality reduction of UN voting patterns](https://youtu.be/ZByO3D7faPs) ([blog post](https://juliasilge.com/blog/un-voting/))
 
-# Packages
+### Optional
 
-Move this information to the main README?
+- Matthew Conlen and Fred Hohman, [The Beginner's Guide to Dimensionality Reduction](https://dimensionality-reduction-293e465c2a3443e8941b016d.vercel.app/), 2018
 
-Weeks 1-10
+## Week 12
 
-Mostly `tidyverse` and `broom`, plus a few more.
-
-Week 11
-
-- PCA/MCA: `explor` (mentioned in slides, not used in class)
-
-Week 12
+### Recap
 
 - maps: `sf`, `sfdep` (mentioned in slides, not used in class)
 - text: `tidytext`
 - text,  mentioned in slides, not used in class: `quanteda`, `topicmodels`, `stm`
+- extra stuff, e.g. Git/GitHub, R Markdown, Quarto
+
+### Handbooks
+
+On maps:
+
+- Edzer Pebesma and Roger Bivand, _[Spatial Data Science](https://r-spatial.org/book/)_, 2022
+- Robin Lovelace _et al._, _[Geocomputation with R](https://r.geocompx.org/)_, 2022
+- Yeh Chia Jung, _[Spatial Analysis with R](https://chiajung-yeh.github.io/Spatial-Analysis/)_, 2023
+
+On text:
+
+- Joe Ornstein, _[Text as Data](https://joeornstein.github.io/text-as-data/)_ (course/book companion)
+- Julia Silge and David Robinson, _[Tidy Text Mining](https://www.tidytextmining.com/)_, 2022
+
+### Videos
+
+- [x] SCISS 2020, text analysis (Week 12)
+  - An Introduction to Text Analysis: https://youtu.be/pLsC4UyzX_U
+  - Text Analysis Basics: https://youtu.be/TAlO-5NJB7I
+  - Dictionary-Based Text Analysis (TF-IDF): https://youtu.be/wSIi2ZRKjaE
+  - Text Networks: https://youtu.be/-2dBI2ULcQw
+  - Topic Models: https://youtu.be/IUAHUEy1V0Q
+- [ ] Robinson
+- [ ] Silge
+
+Also mentioned in the slides, Savage on Bourdieu: https://www.youtube.com/watch?t=2229&v=EsUy3wV7O5A
+
+### Optional
+
+- Jennifer Bryan _et al._, _[Happy Git with R](https://happygitwithr.com/)_, n.d.
+- RStudio/Posit, [R Markdown](https://rmarkdown.rstudio.com/)
+- RStudio/Posit, [Quarto](https://quarto.org/)
