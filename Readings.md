@@ -18,17 +18,13 @@ Early in the course, we will rely on R-focused handbooks, all of which are reada
 [rodrigues]: https://modern-rstats.eu/
 [r4ds]: https://r4ds.hadley.nz/
 
-## More focused handbooks
+Additionally, we will use more statistics-focused handbooks:
 
-Additional, more focused handbooks:
-
-- Elff, _[Data Management in R](https://www.elff.eu/book/data-management-r/)_, 2020 (mentioned in Week 3)
+- Chester Ismay and Albert Y. Kim, _[Statistical Inference via Data Science. A Modern Dive into R and the tidyverse][moderndive]_, 2023
 - Healy, _[Data Visualization. A Practical Introduction][socviz]_, 2019 (used in several weeks)
-- Emil Hvitfeldt and Julia Silge, _[Supervised Machine Learning for Text Analysis in R](https://smltar.com/)_, 2022 (mentioned in Week 12)
 
+[moderndive]: https://moderndive.com/
 [socviz]: https://socviz.co/
-
-## Quantitative social science handbooks
 
 Later in the course, we will continue with R handbooks, but will also refer to even more research-focused ones for their statistical parts:
 
@@ -56,7 +52,8 @@ Later in the course, we will continue with R handbooks, but will also refer to e
 ## Extras
 
 - [R cheatsheets](https://github.com/rstudio/cheatsheets)
-- [Some resources in French](https://github.com/briatte/dsr/wiki/Stuff-in-French) are available on a separate wiki page.
+- [[Stuff in French]]
+- [[Going with Python]]
 - Many more helpful resources, in multiple languages, are listed on the [Rzine](https://rzine.fr/publication/) website.
 - For a session on time series: Rob J Hyndman and George Athanasopoulos, _[Forecasting: Principles and Practice](https://otexts.com/fpp3/)_, 2021 (suggested by Kim)
 - Bonus section on Web scraping: 
