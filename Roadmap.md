@@ -19,7 +19,7 @@ All readings, videos and recommended resources, as a single page. Those are sent
 
 [mccullough-yalta13]: https://doi.org/10.18637/jss.v052.i07
 
-- McNamara, [“Key Attributes of a Modern Statistical Computing Tool”][mcnamara], _The American Statistician_, 2019.
+- McNamara, [“Key Attributes of a Modern Statistical Computing Tool”][mcnamara19], _The American Statistician_, 2019
 
   This article shows you what qualities are gradually being built into statistical software like R. Note the importance of the learning curve for beginners, and the importance of visualization. The article is available as a [preprint][mcnamara19-preprint] if you need to bypass the paywall.
 
@@ -27,6 +27,11 @@ All readings, videos and recommended resources, as a single page. Those are sent
 [mcnamara19-preprint]: https://arxiv.org/abs/1610.00985
 
 ## Week 2 (Workflows)
+
+### Optional
+
+- StackOverflow (and CrossValidated)
+- (???) Cheatsheets
 
 ## Week 3 (Data)
 
@@ -39,6 +44,10 @@ All readings, videos and recommended resources, as a single page. Those are sent
 [moderndive-3]: https://moderndive.com/3-wrangling.html
 
 ## Optional
+
+- Briatte, _[Quantitative Social Science Data](https://f.briatte.org/teaching/quanti/data)_, 2023
+
+  A Web page that lists many social science datasets.
 
 - Broman and Woo, [“Data Organization in Spreadsheets”][broman-woo18], _The American Statistician_, 2018
 
@@ -73,6 +82,8 @@ All readings, videos and recommended resources, as a single page. Those are sent
 [moderndive-2]: https://moderndive.com/2-viz.html
 
 ### Optional
+
+- Chang, _R Graphics Cookbook_
 
 - Wickham, [“A Layered Grammar of Graphics”][wickham10], _Journal of Computational and Graphical Statistics_, 2010
 
@@ -145,13 +156,17 @@ All readings, videos and recommended resources, as a single page. Those are sent
 
 - Sanchez and Marzban, _All Models are Wrong_, ch. 5 ([‘Linear regression’](https://allmodelsarewrong.github.io/ols.html))
 
-  For the more mathematically minded.
+  This reading clearly shows what the intuition behind linear regression is, and also gives you its mathematical foundations in matrix algebra and a few equations. Skip those if you find them too challenging, and focus on the geometrical insights, which are perfectly understandable on their own.
 
 - Schrodt, [“Seven Deadly Sins of Contemporary Quantitative Political Analysis”][schrodt10], APSA 2010 Annual Meeting
 
-  Some hard truths about how (mostly linear) regression is misused in our academic discipline.
+  Some hard truths about how (mostly linear) regression is misused in our academic discipline. Any scientific method that gets used a lot will suffer from overuse. This paper is a detailed critique of how that happens every day in political science, and in other fields too.
 
 [schrodt10]: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1661045
+
+- Shalizi, _[The Truth About Linear Regression](https://www.stat.cmu.edu/~cshalizi/TALR/)_, 2019
+
+  Free to read online. Delivers exactly what it says on the tin: the truth about linear regression, in 406 detailed pages. A much longer version of the Sanchez and Marzban reading above, one might say, with much harder mathematical parts. Check chapter 13 on regression diagnostics in particular.
 
 - Wickham _et al._, [“Visualizing Statistical Models”][wickham15], _Statistical Analysis and Data Mining_, 2015
 
@@ -292,6 +307,7 @@ Also mentioned in the slides, Savage on Bourdieu: https://www.youtube.com/watch?
 
 ### Optional
 
+- CRAN Task Views
 - Jennifer Bryan _et al._, _[Happy Git with R](https://happygitwithr.com/)_, n.d.
 - RStudio/Posit, [R Markdown](https://rmarkdown.rstudio.com/)
 - RStudio/Posit, [Quarto](https://quarto.org/)
