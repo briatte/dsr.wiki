@@ -4,6 +4,7 @@
 - [[Stuff in French]]
 - [[Advanced topics]]
 - [[Going with Python]]
+- [[Going Bayesian]]
 
 # Other courses
 
