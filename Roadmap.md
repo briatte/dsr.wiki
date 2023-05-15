@@ -1,4 +1,4 @@
-All readings, videos and recommended resources, as a single page. Those are sent, with comments, through course emails.
+All readings, videos and recommended resources, as a single page. Those are sent, with comments, through course emails. I didn't find the time to write a short reading list, so I wrote a long one. Long list is long.
 
 - [ ] Move some of the `README` recap notes to here.
 - [ ] Complete; see [[Readings]].
