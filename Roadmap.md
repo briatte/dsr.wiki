@@ -66,8 +66,11 @@ Optional:
 
 ## Optional
 
-- StackOverflow (and CrossValidated)
 - (???) Cheatsheets
+
+- [StackOverflow](https://stackoverflow.com/questions/tagged/r).
+
+  [CrossValidated](https://stats.stackexchange.com/unanswered), but better to use e.g. Statology.
 
 # Week 3 (Data)
 
