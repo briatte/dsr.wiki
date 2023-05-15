@@ -11,6 +11,21 @@ All readings, videos and recommended resources, as a single page. Those are sent
 
 [moderndive-1]: https://moderndive.com/1-getting-started.html
 
+### Optional
+
+- McCullough and Yalta, [“Spreadsheets in the Cloud – Not Ready Yet”][mccullough-yalta13], _Journal of Statistical Software_, 2013
+
+  This article explains one of the reasons why we are using statistical software for this course, and not a spreadsheet editor. It's not just because that spreadsheets are error-prone, that their workflows are mostly irreproducible, and that they have caused a huge amount of mistakes in the past: it's also because they are not computationally accurate.
+
+[mccullough-yalta13]: https://doi.org/10.18637/jss.v052.i07
+
+- McNamara, [“Key Attributes of a Modern Statistical Computing Tool”][mcnamara], _The American Statistician_, 2019.
+
+  This article shows you what qualities are gradually being built into statistical software like R. Note the importance of the learning curve for beginners, and the importance of visualization. The article is available as a [preprint][mcnamara19-preprint] if you need to bypass the paywall.
+
+[mcnamara19]: https://doi.org/10.1080/00031305.2018.1482784
+[mcnamara19-preprint]: https://arxiv.org/abs/1610.00985
+
 ## Week 2 (Workflows)
 
 ## Week 3 (Data)
@@ -25,7 +40,27 @@ All readings, videos and recommended resources, as a single page. Those are sent
 
 ## Optional
 
+- Broman and Woo, [“Data Organization in Spreadsheets”][broman-woo18], _The American Statistician_, 2018
+
+  While spreadsheet editors are not suitable for data science (see the McCullough and Yalta 2013 reading from Session 1), organising data within spreadsheets is a different topic. This article covers the basics of how to do so in order for the result to be machine-readable (i.e. understandable by a computer for import). The text is also [available outside of the paywall][broman-woo18-online].
+
+[broman-woo18]: https:://doi.org/10.1080/00031305.2017.1375989
+[broman-woo18-online]: https://kbroman.org/dataorg/
+
 - Elff, _[Data Management in R](https://www.elff.eu/book/data-management-r/)_, 2020
+
+  A full book on the topic of data wrangling, with many ‘notebooks’ to illustrate how it works. Cited in the slides.
+
+- Ellis and Leek, [“How to Share Data for Collaboration”][ellis-leek17], _PeerJ Preprints_, 2017.
+
+  Open-access. Like the Broman and Woo 2018 reading above, part of a series of [preprints on data science][peerj-ds].
+
+[ellis-leek17]: https://doi.org/10.7287/peerj.preprints.3139v5
+[peerj-ds]: https://peerj.com/collections/50-practicaldatascistats
+
+- Wickham, [“Tidy Data”][wickham14], _Journal of Statistical Software_, 2014
+
+[wickham14]: https://vita.had.co.nz/papers/tidy-data.html
 
 ## Week 4 (Visualization)
 
@@ -37,13 +72,19 @@ All readings, videos and recommended resources, as a single page. Those are sent
 
 [moderndive-2]: https://moderndive.com/2-viz.html
 
+### Optional
+
+- Wickham, [“A Layered Grammar of Graphics”][wickham10], _Journal of Computational and Graphical Statistics_, 2010
+
+[wickham10]: https://vita.had.co.nz/papers/layered-grammar.html
+
 ## Week 5 (Description)
 
 ### Handbooks
 
 - Ismay and Kim, Appendix A ([‘Statistical Background’][moderndive-a]) and B ([‘Inference Examples’][moderndive-b])
 
-> Glossary and illustrated concepts.
+  Glossary and illustrated concepts.
 
 [moderndive-a]: https://moderndive.com/A-appendixA.html
 [moderndive-b]: https://moderndive.com/B-appendixB.html
@@ -52,7 +93,7 @@ All readings, videos and recommended resources, as a single page. Those are sent
 
 - (???) Ismay and Kim, ch. 7 ([‘Sampling’][moderndive-7]) and 8 ([‘Bootstrapping and confidence intervals’][moderndive-8])
 
-> Goes deeper into the core topics of the session.
+  Goes deeper into the core topics of the session.
 
 [moderndive-7]: https://moderndive.com/7-sampling.html
 [moderndive-8]: https://moderndive.com/8-confidence-intervals.html
@@ -74,7 +115,7 @@ All readings, videos and recommended resources, as a single page. Those are sent
 
 - (???) Ismay and Kim, ch. 5 ([‘Basic regression’][moderndive-5])
 
-> Anticipates on next week.
+  Anticipates on next week.
 
 [moderndive-5]: https://moderndive.com/5-regression.html
 
@@ -98,7 +139,24 @@ All readings, videos and recommended resources, as a single page. Those are sent
 
 ### Optional
 
-- Sanchez and Marzban, _All Models are Wrong_, ch. 5 ([‘Linear regression’](https://allmodelsarewrong.github.io/ols.html)) (for the more mathematically minded)
+- Kam and Franzese, _[Modeling and Interpreting Interactive Hypotheses in Regression Analysis][kam-franzese07]_, University of Michigan Press, 2007, ch. 2 (‘Interactions in social science’) and 3 (‘Theory to practice’)
+
+[kam-franzese07]: https://www.press.umich.edu//206920
+
+- Sanchez and Marzban, _All Models are Wrong_, ch. 5 ([‘Linear regression’](https://allmodelsarewrong.github.io/ols.html))
+
+  For the more mathematically minded.
+
+- Schrodt, [“Seven Deadly Sins of Contemporary Quantitative Political Analysis”][schrodt10], APSA 2010 Annual Meeting
+
+  Some hard truths about how (mostly linear) regression is misused in our academic discipline.
+
+[schrodt10]: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1661045
+
+- Wickham _et al._, [“Visualizing Statistical Models”][wickham15], _Statistical Analysis and Data Mining_, 2015
+
+[wickham15]: https://vita.had.co.nz/papers/model-vis.html
+[wickham15-doi]: https://doi.org/10.1002/sam.11271
 
 ## Week 9 (nonlinearity)
 
@@ -106,7 +164,9 @@ All readings, videos and recommended resources, as a single page. Those are sent
 ### Videos
 ### Optional
 
-- Sanchez and Marzban, _All Models are Wrong_, ch. 9 ([‘Logistic regression’](https://allmodelsarewrong.github.io/logistic.html)) (for the more mathematically minded)
+- Sanchez and Marzban, _All Models are Wrong_, ch. 9 ([‘Logistic regression’](https://allmodelsarewrong.github.io/logistic.html))
+
+  For the more mathematically minded.
 
 ## Week 10
 
@@ -124,17 +184,33 @@ All readings, videos and recommended resources, as a single page. Those are sent
 
 ### Optional
 
+- Damico, [TITLE MISSING surveys]damico09], _R Journal_, 2009
+
+[damico09]: https://journal.r-project.org/archive/2009/RJ-2009-018/index.html
+
+- Gelman, [“Struggles with Survey Weighting and Regression Modeling”][gelman07], _Statistical Science_, 2007
+
+[gelman07]: http://www.stat.columbia.edu/~gelman/research/published/STS226.pdf
+
 ## Week 11 (Classification)
 
 - PCA/MCA: `explor` (mentioned in slides, not used in class)
 
 ### Handbooks
 
+TODO: separate into core and optional.
+
 - (???) [Zumel and Mount 2019][zumel-mount19], ch. 9 (cited for data)
-- Sanchez and Marzban, _All Models are Wrong_, ch. [4][amaw4], [24][amaw24], [30][amaw30], [31][amaw31] and [32][amaw32] (for the more mathematically minded)
 - James et al., _[An Introduction to Statistical Learning][isl]_, ch. 10
-- Waggoner, _[Modern Dimension Reduction][mdr-book]_, ch. 2 ([free preprint][mdr-preprint]) ([full code and data][mdr-github])
-- Waggoner, _[Unsupervised…][waggoner20]_, ch. 2—4 in particular
+
+  For the more mathematically minded.
+
+- Sanchez and Marzban, _All Models are Wrong_, ch. [4][amaw4], [24][amaw24], [30][amaw30], [31][amaw31] and [32][amaw32]
+
+  Also for the more mathematically minded.
+
+- Waggoner, (LINK REQUIRED) _[Modern Dimension Reduction][mdr-book]_, ch. 2 ([free preprint][mdr-preprint]) ([full code and data][mdr-github])
+- Waggoner, (TITLE MISSING) _[Unsupervised…][waggoner20]_, ch. 2—4 in particular
 
 [zumel-mount19]: https://www.manning.com/books/practical-data-science-with-r-second-edition
 [amaw4]: https://allmodelsarewrong.github.io/pca.html
@@ -159,7 +235,13 @@ All readings, videos and recommended resources, as a single page. Those are sent
 
 ### Optional
 
+- Breiman, [“Statistical Modeling: The Two Cultures”][breiman01], _Statistical Science_, 2001
+
+[breiman01]: https://doi.org/10.1214/ss/1009213726
+
 - Matthew Conlen and Fred Hohman, [The Beginner's Guide to Dimensionality Reduction](https://dimensionality-reduction-293e465c2a3443e8941b016d.vercel.app/), 2018
+
+  Online guide, cited in the slides.
 
 ## Week 12
 
