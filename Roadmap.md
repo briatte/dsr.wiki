@@ -184,11 +184,16 @@ All readings, videos and recommended resources, as a single page. Those are sent
 
 ### Optional
 
-- Damico, [TITLE MISSING surveys]damico09], _R Journal_, 2009
+- Damico, [“Transitioning to R: Replicating SAS, Stata, and SUDAAN Analysis Techniques in Health Policy Data”][damico09], _R Journal_, 2009
+
+  A detailed look at how to handle survey weights in different statistical software, with a focus on obtaining identical results in R and in other software packages. Free to read online.
 
 [damico09]: https://journal.r-project.org/archive/2009/RJ-2009-018/index.html
+[damico09-doi]: https://doi.org/10.32614/RJ-2009-018
 
 - Gelman, [“Struggles with Survey Weighting and Regression Modeling”][gelman07], _Statistical Science_, 2007
+
+  The first sentence of the article says it all: survey weighting is a mess, and it is hard to correctly use survey weights in any statistical software. The article explains why, and why it is still important to use them.
 
 [gelman07]: http://www.stat.columbia.edu/~gelman/research/published/STS226.pdf
 
