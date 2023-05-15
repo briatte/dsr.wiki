@@ -178,6 +178,10 @@ Some cheatsheets will come in handy when you face special data formats, such as:
 
 [wickham10]: https://vita.had.co.nz/papers/layered-grammar.html
 
+- Wilke, _[Fundamentals of Data Visualization][wilke]_ (O'Reilly, ####)
+
+[wilke]: https://clauswilke.com/dataviz/
+
 # Week 5 (Description)
 
 ## Handbooks
@@ -244,6 +248,8 @@ Some cheatsheets will come in handy when you face special data formats, such as:
 [vexpl]: https://www.youtube.com/watch?v=CtsRRUddV2s
 
 ## Optional
+
+- Gelman et al. _[Regression and Other Stories](https://avehtari.github.io/ROS-Examples/) (2020)
 
 - Kam and Franzese, _[Modeling and Interpreting Interactive Hypotheses in Regression Analysis][kam-franzese07]_ (University of Michigan Press, 2007)
 
