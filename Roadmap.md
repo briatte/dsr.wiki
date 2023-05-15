@@ -143,13 +143,13 @@ Some cheatsheets will come in handy when you face special data formats, such as:
 [broman-woo18]: https:://doi.org/10.1080/00031305.2017.1375989
 [broman-woo18-online]: https://kbroman.org/dataorg/
 
-- Elff, _[Data Management with R: A Guide for Social Scientists][elff20]_ (2020).
+- Elff, _[Data Management with R][elff20]_ (Sage, 2020)
 
   A full book on the topic of data wrangling, with many ‘notebooks’ to illustrate how to handle survey, spatial and text data in R. Cited in the slides. I am citing this book for reference: it actually covers _more_ than we need (for now), and you have limited time, so you might prefer sticking to the other readings.
 
 [elff20]: https://www.elff.eu/book/data-management-r/
 
-- Ellis and Leek, [“How to Share Data for Collaboration”][ellis-leek17] (_PeerJ Preprints_, 2017).
+- Ellis and Leek, [“How to Share Data for Collaboration”][ellis-leek17] (_PeerJ Preprints_, 2017)
 
   Open-access. Like the Broman and Woo 2018 reading above, part of a series of [preprints on data science][peerj-ds].
 
@@ -234,7 +234,7 @@ Some cheatsheets will come in handy when you face special data formats, such as:
 
 ## Videos
 
-- ~~Bail: [Linear models](https://youtu.be/Ql_vfdAec2Y)~~ (not very convincing)
+- ~~Bail: [Linear models](https://youtu.be/Ql_vfdAec2Y)~~
 - Rooduijn _et al._, _Intermediate Statistics_ Module 3: [‘Simple regression’][rooduijn-i3]
 - Rooduijn _et al._, _Intermediate Statistics_ Module 4: [‘Multiple regression’][rooduijn-i4]
 - Visually Explained, [Linear Regression in 2 minutes][vexpl]
@@ -280,15 +280,28 @@ Some cheatsheets will come in handy when you face special data formats, such as:
 ## Videos
 ## Optional
 
-- Sanchez and Marzban, _All Models are Wrong_, ch. 9: [‘Logistic regression’][amaw-9]
+- Sanchez and Marzban, _All Models are Wrong_, ch. 25: [‘Logistic regression’][amaw-25]
 
   This chapter explains the mathematical underpinnings of logistic regression. Read it to understand why logistic regression is a generalization of what we have covered earlier with linear regression, and to understand how the estimation of the model differs from OLS.
 
-[amaw-9]: https://allmodelsarewrong.github.io/logistic.html
+[amaw-25]: https://allmodelsarewrong.github.io/logistic.html
 
-# Week 10
+# Week 10 (Surveys)
 
 ## Handbooks
+
+- Tidy Survey book
+
+  Forthcoming.
+
+- Fugard
+
+  Actually a tutorial.
+
+- Vegetti
+
+  Actually a tutorial.
+
 ## Videos
 
 - [x] Open University, [Opinion polls in a nutshell](https://www.youtube.com/playlist?list=PLhQpDGfX5e7DKIcSVHcrk3R3YuH7dmtxo), 2015
@@ -325,31 +338,15 @@ Some cheatsheets will come in handy when you face special data formats, such as:
 
 # Week 11 (Classification)
 
-- PCA/MCA: `explor` (mentioned in slides, not used in class)
+- PCA/MCA: `{explor}` (mentioned in slides, not used in class)
 
 ## Handbooks
 
-TODO: separate into core and optional.
+Core:
 
 - (???) [Zumel and Mount 2019][zumel-mount19], ch. 9 (cited for data)
 
 [zumel-mount19]: https://www.manning.com/books/practical-data-science-with-r-second-edition
-
-- James et al., _[An Introduction to Statistical Learning][isl]_ (Springer, 2013), ch. 10: ‘Unsupervised Learning’
-
-  A one-chapter introduction to Principal Components Analysis (PCA) and clustering.
-
-[isl]: https://www.springer.com/de/book/9781461471370
-
-- Sanchez and Marzban, _All Models are Wrong_, ch. [4][amaw4], [24][amaw24], [30][amaw30], [31][amaw31] and [32][amaw32]
-
-  More detailed chapters on the various methods covered in the James _et al._ reading.
-
-[amaw4]: https://allmodelsarewrong.github.io/pca.html
-[amaw30]: https://allmodelsarewrong.github.io/clustering.html
-[amaw24]: https://allmodelsarewrong.github.io/classif.html
-[amaw31]: https://allmodelsarewrong.github.io/kmeans.html
-[amaw32]: https://allmodelsarewrong.github.io/hclus.html
 
 - Waggoner, _[Modern Dimension Reduction][mdr-book]_ (Cambridge University Press, 2021)
 
@@ -365,6 +362,26 @@ TODO: separate into core and optional.
 
 [waggoner20]: https://www.cambridge.org/core/elements/unsupervised-machine-learning-for-clustering-in-political-and-social-research/BF62D1E8F6DB3237D5CE524FBFCBA33A
 
+Optional:
+
+- James _et al._, _[An Introduction to Statistical Learning][isl]_ (Springer, 2013), ch. 10: ‘Unsupervised Learning’
+
+  A one-chapter introduction to Principal Components Analysis (PCA) and clustering.
+
+[isl]: https://www.springer.com/de/book/9781461471370
+
+- Sanchez and Marzban, _All Models are Wrong_, ch. 4: [‘Principal Components Analysis’][amaw-4]
+- Sanchez and Marzban, _All Models are Wrong_, ch. 30: [‘Clustering’][amaw-30]
+- Sanchez and Marzban, _All Models are Wrong_, ch. 31: [’_K_-Means’][amaw-31]
+- Sanchez and Marzban, _All Models are Wrong_, ch. 32: [‘Hierarchical Clustering’][amaw-32]
+
+  More detailed chapters on the various methods covered in the James _et al._ reading. Those chapters are very well illustrated, not with R examples, with actual illustrations that explain the logic followed by the different methods and algorithms covered.
+
+[amaw-4]: https://allmodelsarewrong.github.io/pca.html
+[amaw-30]: https://allmodelsarewrong.github.io/clustering.html
+[amaw-31]: https://allmodelsarewrong.github.io/kmeans.html
+[amaw-32]: https://allmodelsarewrong.github.io/hclus.html
+
 ## Videos
 
 - [x] Pew Research Center, [Methods 101: What is machine learning, and how does it work?](https://www.pewresearch.org/methods/2020/06/04/video-what-is-machine-learning-and-how-does-it-work/), 2020
@@ -376,34 +393,36 @@ TODO: separate into core and optional.
 
 ## Optional
 
-- Breiman, [“Statistical Modeling: The Two Cultures”][breiman01], _Statistical Science_, 2001
+- Breiman, [“Statistical Modeling: The Two Cultures”][breiman01] (_Statistical Science_, 2001)
 
 [breiman01]: https://doi.org/10.1214/ss/1009213726
 
-- Matthew Conlen and Fred Hohman, [The Beginner's Guide to Dimensionality Reduction](https://dimensionality-reduction-293e465c2a3443e8941b016d.vercel.app/), 2018
+- Conlen and Hohman, _[The Beginner's Guide to Dimensionality Reduction][conlen-hohman]_ (2018)
 
   Online guide, cited in the slides.
 
+[conlen-hohman]: https://dimensionality-reduction-293e465c2a3443e8941b016d.vercel.app/
+
 # Week 12 (Extensions)
 
-- maps: `sf`, `sfdep` (mentioned in slides, not used in class)
-- text: `tidytext`
-- text,  mentioned in slides, not used in class: `quanteda`, `topicmodels`, `stm`
+- maps: `{sf}`, `{sfdep}` (mentioned in slides, not used in class)
+- text: `{tidytext}`
+- text,  mentioned in slides, not used in class: `{quanteda}`, `{topicmodels}`, `{stm}`
 - extra stuff, e.g. Git/GitHub, R Markdown, Quarto
 
 ## Handbooks
 
 On maps:
 
-- Edzer Pebesma and Roger Bivand, _[Spatial Data Science](https://r-spatial.org/book/)_, 2022
-- Robin Lovelace _et al._, _[Geocomputation with R](https://r.geocompx.org/)_, 2022
-- Yeh Chia Jung, _[Spatial Analysis with R](https://chiajung-yeh.github.io/Spatial-Analysis/)_, 2023
+- Pebesma and Bivand, _[Spatial Data Science](https://r-spatial.org/book/)_ (2022)
+- Lovelace _et al._, _[Geocomputation with R](https://r.geocompx.org/)_ (2022)
+- Jung, _[Spatial Analysis with R](https://chiajung-yeh.github.io/Spatial-Analysis/)_ (2023)
 
 On text:
 
-- Joe Ornstein, _[Text as Data](https://joeornstein.github.io/text-as-data/)_ (course/book companion)
-- Julia Silge and David Robinson, _[Tidy Text Mining](https://www.tidytextmining.com/)_, 2022
-- Emil Hvitfeldt and Julia Silge, _[Supervised Machine Learning for Text Analysis in R](https://smltar.com/)_, 2022
+- Ornstein, _[Text as Data](https://joeornstein.github.io/text-as-data/)_ (course/book companion)
+- Silge and Robinson, _[Tidy Text Mining](https://www.tidytextmining.com/)_ (2022)
+- Hvitfeldt and Silge, _[Supervised Machine Learning for Text Analysis in R](https://smltar.com/)_ (2022)
 
 ## Videos
 
@@ -424,3 +443,9 @@ Also mentioned in the slides, Savage on Bourdieu: https://www.youtube.com/watch?
 - Jennifer Bryan _et al._, _[Happy Git with R](https://happygitwithr.com/)_, n.d.
 - RStudio/Posit, [R Markdown](https://rmarkdown.rstudio.com/)
 - RStudio/Posit, [Quarto](https://quarto.org/)
+
+---
+
+Number of links above:
+First or second author is male: 
+First or second author is female: 
