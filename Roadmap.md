@@ -5,27 +5,89 @@ All readings, videos and recommended resources, as a single page. Those are sent
 
 ## Week 1 (Software)
 
+### Handbooks
+
+- Ismay and Kim, ch. 1 ([‘Getting Started’][moderndive-1])
+
+[moderndive-1]: https://moderndive.com/1-getting-started.html
+
 ## Week 2 (Workflows)
 
 ## Week 3 (Data)
 
 - Mostly `{tidyverse}`.
 
+## Handbooks
+
+- Ismay and Kim, ch. 3 ([‘Data Wrangling’][moderndive-3])
+
+[moderndive-3]: https://moderndive.com/3-wrangling.html
+
+## Optional
+
+- Elff, _[Data Management in R](https://www.elff.eu/book/data-management-r/)_, 2020
+
 ## Week 4 (Visualization)
 
 - Mostly `{ggplot2}`.
 
+### Handbooks
+
+- Ismay and Kim, ch. 2 ([‘Data Visualization’][moderndive-2])
+
+[moderndive-2]: https://moderndive.com/2-viz.html
+
 ## Week 5 (Description)
+
+### Handbooks
+
+- Ismay and Kim, Appendix A ([‘Statistical Background’][moderndive-a]) and B ([‘Inference Examples’][moderndive-b])
+
+> Glossary and illustrated concepts.
+
+[moderndive-a]: https://moderndive.com/A-appendixA.html
+[moderndive-b]: https://moderndive.com/B-appendixB.html
+
+### Optional
+
+- (???) Ismay and Kim, ch. 7 ([‘Sampling’][moderndive-7]) and 8 ([‘Bootstrapping and confidence intervals’][moderndive-8])
+
+> Goes deeper into the core topics of the session.
+
+[moderndive-7]: https://moderndive.com/7-sampling.html
+[moderndive-8]: https://moderndive.com/8-confidence-intervals.html
 
 ## Week 6 (Association)
 
+### Handbooks
+
+- Ismay and Kim, ch. 9 ([‘Hypothesis testing’][moderndive-9])
+
+[moderndive-9]: https://moderndive.com/9-hypothesis-testing.html
+
 ## Week 7 (Correlation)
+
+- Quick coverage of linear correlation
+- Intuitive exploration of simple linear _regression_
+
+### Handbooks
+
+- (???) Ismay and Kim, ch. 5 ([‘Basic regression’][moderndive-5])
+
+> Anticipates on next week.
+
+[moderndive-5]: https://moderndive.com/5-regression.html
 
 ## Week 8 (Regression)
 
 - Model manipulation with `{broom}`
 
 ### Handbooks
+
+- (???) Ismay and Kim, ch. 6 ([‘Multiple regression’][moderndive-6]) and 10 ([‘Inference for regression’][moderndive-10])
+
+[moderndive-6]: https://moderndive.com/6-multiple-regression.html
+[moderndive-10]: https://moderndive.com/10-inference-for-regression.html
 
 ### Videos
 
@@ -64,8 +126,6 @@ All readings, videos and recommended resources, as a single page. Those are sent
 
 ## Week 11 (Classification)
 
-### Recap
-
 - PCA/MCA: `explor` (mentioned in slides, not used in class)
 
 ### Handbooks
@@ -103,8 +163,6 @@ All readings, videos and recommended resources, as a single page. Those are sent
 
 ## Week 12
 
-### Recap
-
 - maps: `sf`, `sfdep` (mentioned in slides, not used in class)
 - text: `tidytext`
 - text,  mentioned in slides, not used in class: `quanteda`, `topicmodels`, `stm`
@@ -122,6 +180,7 @@ On text:
 
 - Joe Ornstein, _[Text as Data](https://joeornstein.github.io/text-as-data/)_ (course/book companion)
 - Julia Silge and David Robinson, _[Tidy Text Mining](https://www.tidytextmining.com/)_, 2022
+- Emil Hvitfeldt and Julia Silge, _[Supervised Machine Learning for Text Analysis in R](https://smltar.com/)_, 2022
 
 ### Videos
 
