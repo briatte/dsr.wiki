@@ -22,3 +22,7 @@ I recommend going through _all_ of the above, in the listed order.
 - [Lise Vaudor](https://perso.ens-lyon.fr/lise.vaudor/) has also filmed a few [R basics tutorials](https://www.youtube.com/channel/UC9QOCBVGHp4gnmcmkG1VbGg)
 
 I haven't had time to watch those, but I'm sure that they can help, at least with essential manipulations.
+
+## Python
+
+The [[Going with Python]] page also has a few links to Python courses in French.
