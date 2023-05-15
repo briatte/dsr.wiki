@@ -195,7 +195,15 @@ All readings, videos and recommended resources, as a single page. Those are sent
 
   The first sentence of the article says it all: survey weighting is a mess, and it is hard to correctly use survey weights in any statistical software. The article explains why, and why it is still important to use them.
 
-[gelman07]: http://www.stat.columbia.edu/~gelman/research/published/STS226.pdf
+[gelman07]: https://www.stat.columbia.edu/~gelman/research/published/STS226.pdf
+[gelman07-doi]: https://doi.org/10.1214/088342306000000691
+
+- McNamara and Horton, [“Wrangling Categorical Data in R”][mcnamara-horton18], _The American Statistician_, 2018
+
+  A lot of survey data come as categorical data. Handling that kind of data in R requires an understanding of factors. This paper covers the basics, using both base R and the `{forcats}` package, which offers a set of helpful functions to deal with that data type. The text is [available as a preprint][mcnamara-horton18-preprint].
+
+[mcnamara-horton18]: https://doi.org/10.1080/00031305.2017.1356375
+[mcnamara-horton18-preprint]: https://arxiv.org/abs/1610.00985
 
 ## Week 11 (Classification)
 
