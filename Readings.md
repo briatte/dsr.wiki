@@ -6,11 +6,12 @@ __Work in progress! Please refer to course emails, slides and draft syllabus.__
 
 ## Videos
 
-- [ ] [Bail/SCISS](https://www.youtube.com/@summerinstituteincomputati9729/videos)
-  - [ ] Basics
-  - ~~[Linear models](https://youtu.be/Ql_vfdAec2Y)~~ (not very convincing)
-- [ ] Matthijs Rooduijn et al, Basic
-- [ ] Matthijs Rooduijn et al, Intermediate
+- [Bail/SICSS](https://www.youtube.com/@summerinstituteincomputati9729/videos)
+- Matthijs Rooduijn et al, Basic
+- Matthijs Rooduijn et al, Intermediate
+- Pew Research Center
+- StatQuest
+- Visually Explained
 
 ## Extras
 
@@ -75,9 +76,10 @@ Mostly `tidyverse`.
 
 ### Videos
 
-- [x] Matthijs Rooduijn _et al._, Intermediate Statistics, Module 3 ([‘Simple regression’](https://www.youtube.com/playlist?list=PLyLpEs0x9BnmZFXpKpWgEUMmu1Fv-n_O9))
-- [x] Matthijs Rooduijn _et al._, Intermediate Statistics, Module 4 ([‘Multiple regression’](https://www.youtube.com/playlist?list=PLyLpEs0x9BnnDik99xLBH1yxkUCL4E7jk))
-- [x] Visually Explained, [Linear Regression in 2 minutes](https://www.youtube.com/watch?v=CtsRRUddV2s)
+- Bail/SICSS, ~~[Linear models](https://youtu.be/Ql_vfdAec2Y)~~ (not very convincing)
+- Matthijs Rooduijn _et al._, Intermediate Statistics, Module 3 ([‘Simple regression’](https://www.youtube.com/playlist?list=PLyLpEs0x9BnmZFXpKpWgEUMmu1Fv-n_O9))
+- Matthijs Rooduijn _et al._, Intermediate Statistics, Module 4 ([‘Multiple regression’](https://www.youtube.com/playlist?list=PLyLpEs0x9BnnDik99xLBH1yxkUCL4E7jk))
+- Visually Explained, [Linear Regression in 2 minutes](https://www.youtube.com/watch?v=CtsRRUddV2s)
 
 ### Optional
 
