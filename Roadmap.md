@@ -544,7 +544,10 @@ Also mentioned in the slides, Savage on Bourdieu: https://www.youtube.com/watch?
 
 ## Optional
 
-- CRAN Task Views
+- [CRAN Task Views](https://cran.r-project.org/web/views/)
+  - https://cran.r-project.org/web/views/Econometrics.html
+  - https://cran.r-project.org/web/views/Spatial.html
+  - https://cran.r-project.org/web/views/WebTechnologies.html
 - Jennifer Bryan _et al._, _[Happy Git with R](https://happygitwithr.com/)_, n.d.
 - RStudio/Posit, [R Markdown](https://rmarkdown.rstudio.com/)
 - RStudio/Posit, [Quarto](https://quarto.org/)
