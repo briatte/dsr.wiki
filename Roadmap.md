@@ -169,15 +169,68 @@ Some cheatsheets will come in handy when you face special data formats, such as:
 
 ## Handbooks
 
+- Irizarry, ch. 7: [‘Introduction to Data Visualization’][ids-7]
+- Irizarry, ch. 10: [‘... in practice’][ids-10]
+- Irizarry, ch. 11: [‘... principles’][ids-11]
 - Ismay and Kim, ch. 2: [‘Data Visualization’][moderndive-2]
 
+[ids-7]: https://rafalab.dfci.harvard.edu/dsbook/introduction-to-data-visualization.html
+[ids-10]: https://rafalab.dfci.harvard.edu/dsbook/gapminder.html
+[ids-11]: https://rafalab.dfci.harvard.edu/dsbook/data-visualization-principles.html
 [moderndive-2]: https://moderndive.com/2-viz.html
+
+An alternative to the chapters above is Healy's _[Data Visualization](https://socviz.co/)_ handbook, which goes a bit further into how to use `{ggplot2}` effectively:
+
+- Healy, ch. 3: [‘Make a plot’](https://socviz.co/makeplot.html#makeplot)
+- Healy, ch. 4: [‘Show the right numbers’](https://socviz.co/groupfacettx.html#groupfacettx)
+- Healy, ch. 5: [‘Graph tables, add labels, make notes’](https://socviz.co/workgeoms.html#workgeoms)
+
+The Healy handbook even has a chapter on maps, which we only touched upon and will come back to at the end of the course:
+
+- Healy, ch. 7: [‘Draw maps’](https://socviz.co/maps.html#maps)
+
+Last, note that there is also an entire [‘Visualize’](https://r4ds.hadley.nz/visualize.html) section in the Wickham and Grolemund handbook:
+
+- Wickham and Grolemund, ch. 11: [‘Layers’](https://r4ds.hadley.nz/layers.html)
+- Wickham and Grolemund, ch. 12: [‘Exploratory data analysis’](https://r4ds.hadley.nz/eda)
+- Wickham and Grolemund, ch. 13: [‘Communication’](https://r4ds.hadley.nz/communication.html)
+
+## Cheatsheets
+
+- [Data Transformation](https://github.com/rstudio/cheatsheets/raw/main/data-transformation.pdf) (again)
+- [Data Visualization](https://github.com/rstudio/cheatsheets/raw/main/data-visualization.pdf)
+
+## Videos
+
+- Bail: [‘Data Wrangling’](https://youtu.be/sXVP9256JSQ)
+
+  This video was also already assigned last week. It is still relevant to watch it now if you did not next week, as it covers the basics of data wrangling.
+
+- Bail: [’Data Visualization’](https://youtu.be/G2lMBNkbggg)
+
+  This video was also already assigned last week. It shows the same kind of operations that we did interactively ('live') in class.
 
 ## Optional
 
-- Chang, _R Graphics Cookbook_ (####)
+- Chang, _[R Graphics Cookbook][chang23]_ (O'Reilly, 2nd ed., 2023)
 
-- Wickham, [“A Layered Grammar of Graphics”][wickham10] (_Journal of Computational and Graphical Statistics_, 2010)
+  Free online.
+
+[chang23]: https://r-graphics.org/
+
+- Munzner, _[BOOK TITLE]_ (##, ####)
+
+- Tufte, VDQI
+
+- Wickham _et al._, _[ggplot2: Elegant Graphics for Data Analysis]_ (Springer, 3rd ed., 2023)
+
+  Free online.
+
+[ggplot2-book]: https://ggplot2-book.org/
+
+- Wickham, [‘A Layered Grammar of Graphics’][wickham10] (_Journal of Computational and Graphical Statistics_, 2010)
+
+  Hadley Wickham is the main author of the `{ggplot2}` package, which implements the ‘grammar of graphics’ logic in R. This article explains what that grammar, which was designed by [Leland Wilkinson](https://en.wikipedia.org/wiki/Leland_Wilkinson), actually is.
 
 [wickham10]: https://vita.had.co.nz/papers/layered-grammar.html
 
