@@ -256,12 +256,38 @@ Last, note that there is also an entire [‘Visualize’](https://r4ds.hadley.nz
 
 ## Handbooks
 
-- Ismay and Kim, Appendix A ([‘Statistical Background’][moderndive-a]) and B ([‘Inference Examples’][moderndive-b])
+- Irizarry, ch. 12: [‘Summary statistics’](https://rafalab.dfci.harvard.edu/dsbook/summary-statistics.html)
+- Irizarry, ch. 14: [‘Random variables’](https://rafalab.dfci.harvard.edu/dsbook/random-variables.html)
+- Irizarry, ch. 15: [‘Statistical inference’](https://rafalab.dfci.harvard.edu/dsbook/inference.html) (up to Section 15.7)
+- Ismay and Kim, Appendix A: [‘Statistical Background’][moderndive-a]
 
-  Glossary and illustrated concepts.
+  Glossary.
 
 [moderndive-a]: https://moderndive.com/A-appendixA.html
+
+- Ismay and Kim, Appendix B: [‘Inference Examples’][moderndive-b]
+
+  Illustrated concepts.
+
 [moderndive-b]: https://moderndive.com/B-appendixB.html
+
+At that stage, however, I also want to introduce another handbook, Llaudet and Imai's _[Data Analysis for Social Science][llaudet-imai]_, which comes with more details on the statistical side of things, and which also includes lots of R code examples. I recommend reading the following chapters:
+
+- Llaudet and Imai, ch. 3: ‘Inferring population characteristics…’
+- Llaudet and Imai, ch. 6: ‘Probability’
+- Llaudet and Imai, ch. 7: ‘Quantifying uncertainty’
+
+[llaudet-imai]: https://press.princeton.edu/books/hardcover/9780691199429/data-analysis-for-social-science
+
+## Videos
+
+- Rooduijn _et al._, Basic Statistics Module 4: [‘Probability distributions’][rooduijn-b4]
+- Rooduijn _et al._, Basic Statistics Module 5: [‘Sampling distributions’][rooduijn-b5]
+- Rooduijn _et al._, Basic Statistics Module 6: [‘Confidence intervals’][rooduijn-b6]
+
+[rooduijn-b4]: https://www.youtube.com/playlist?list=PLyLpEs0x9BnlQ9yc8ZJd6KDm2TGxMYbLV
+[rooduijn-b5]: https://www.youtube.com/playlist?list=PLyLpEs0x9BnnhqKaehi7X42p-hET5Hu0w
+[rooduijn-b6]: https://www.youtube.com/playlist?list=PLyLpEs0x9Bnnq2P2jx8HvvBnUxqzBeXFr
 
 ## Optional
 
