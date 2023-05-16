@@ -234,17 +234,19 @@ Last, note that there is also an entire [‘Visualize’](https://r4ds.hadley.nz
 
 - Tufte, VDQI
 
-- Wickham _et al._, _[ggplot2: Elegant Graphics for Data Analysis]_ (Springer, 3rd ed., 2023)
-
-  Free online.
-
-[ggplot2-book]: https://ggplot2-book.org/
+  A beautiful treaty on data visualization. The kind of book that you will make you fall in love with a topic, and that you will keep mentioning over the years on every possible occasion.
 
 - Wickham, [‘A Layered Grammar of Graphics’][wickham10] (_Journal of Computational and Graphical Statistics_, 2010)
 
   Hadley Wickham is the main author of the `{ggplot2}` package, which implements the ‘grammar of graphics’ logic in R. This article explains what that grammar, which was designed by [Leland Wilkinson](https://en.wikipedia.org/wiki/Leland_Wilkinson), actually is.
 
 [wickham10]: https://vita.had.co.nz/papers/layered-grammar.html
+
+- Wickham _et al._, _[ggplot2: Elegant Graphics for Data Analysis][ggplot2-book]_ (Springer, 3rd ed., 2023)
+
+  The book that explains the complete mechanics of `{ggplot2}`. Free online.
+
+[ggplot2-book]: https://ggplot2-book.org/
 
 - Wilke, _[Fundamentals of Data Visualization][wilke]_ (O'Reilly, ####)
 
