@@ -1,4 +1,4 @@
-For those who are interested in going the Bayesian way.
+For those who are interested in going that direction, which I only vaguely allude to in class due to lack of time.
 
 ## Courses and handbooks
 
