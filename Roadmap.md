@@ -163,6 +163,18 @@ Some cheatsheets will come in handy when you face special data formats, such as:
 
 [wickham14]: https://vita.had.co.nz/papers/tidy-data.html
 
+## Optional (SQL)
+
+Special section for those of you who need to understand how to use SQL within R!
+
+- Baumer _et al._, ch. 15: [‘Database querying using SQL’][baumer-15]
+- Baumer _et al._, ch. 16: [‘Database administration’][baumer-16]
+- Posit/RStudio, [Best Practices in Working with Databases][rstudio-db]
+
+[baumer-15]: https://mdsr-book.github.io/mdsr2e/ch-sql.html
+[baumer-16]: https://mdsr-book.github.io/mdsr2e/ch-sql2.html
+[rstudio-db]: https://solutions.posit.co/connections/db/
+
 # Week 4 (Visualization)
 
 - Mostly `{ggplot2}`.
@@ -417,6 +429,10 @@ Last, note that there is also an entire [‘Visualize’](https://r4ds.hadley.nz
 
 Core:
 
+- Baumer _et al._, ch. 12: [‘Unsupervised learning’][baumer-12]
+
+[baumer-12]: [Unsupervised learning](https://mdsr-book.github.io/mdsr2e/ch-learningII.html
+
 - (???) [Zumel and Mount 2019][zumel-mount19], ch. 9 (cited for data)
 
 [zumel-mount19]: https://www.manning.com/books/practical-data-science-with-r-second-edition
@@ -487,6 +503,12 @@ Optional:
 
 On maps:
 
+- Baumer _et al._, ch. 17: [‘Working with geospatial data’][baumer-17]
+- Baumer _et al._, ch. 18: [‘Geospatial computations’][baumer-18]
+
+[baumer-17]: https://mdsr-book.github.io/mdsr2e/ch-spatial.html
+[baumer-18]: https://mdsr-book.github.io/mdsr2e/ch-spatial2.html
+
 - Pebesma and Bivand, _[Spatial Data Science](https://r-spatial.org/book/)_ (2022)
 - Lovelace _et al._, _[Geocomputation with R](https://r.geocompx.org/)_ (2022)
 - Jung, _[Spatial Analysis with R](https://chiajung-yeh.github.io/Spatial-Analysis/)_ (2023)
@@ -496,6 +518,16 @@ On text:
 - Ornstein, _[Text as Data](https://joeornstein.github.io/text-as-data/)_ (course/book companion)
 - Silge and Robinson, _[Tidy Text Mining](https://www.tidytextmining.com/)_ (2022)
 - Hvitfeldt and Silge, _[Supervised Machine Learning for Text Analysis in R](https://smltar.com/)_ (2022)
+
+On going further with R:
+
+- Baumer _et al._, _[Modern Data Science with R](https://mdsr-book.github.io/mdsr2e/) (2nd ed., CRC Press, 2021)
+
+  A book that covers the same topics as the course, but pushes a bit deeper into each of them, with some bonus chapters on SQL databases, geospatial models and network data. If I had to recommend a single book to read after taking this course, it would likely be that one.
+
+- Kuhn and Silge, [Tidy Modeling with R](https://www.tmwr.org/) (O'Reilly, 2023)
+
+  A book that introduces the `{tidymodels}` package bundle, which allows to fit many statistical and machine learning models (as also shown through Julia Silge's excellent videos). Free to read online.
 
 ## Videos
 
