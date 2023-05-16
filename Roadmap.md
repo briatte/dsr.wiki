@@ -356,10 +356,19 @@ Last, note that there is also an entire [‘Visualize’](https://r4ds.hadley.nz
 
 [talr19]: https://www.stat.cmu.edu/~cshalizi/TALR/
 
+- Silge: [Predict childcare costs in US counties with `xgboost` and early stopping][silge-xgboost]
+
+  A screencast video that shows how to perform regression within a machine learning workflow, using XGBoost (eXtreme Gradient Boosting). Watch this if you are curious about machine learning, which is performed here with functions from the `{tidymodels}` package bundle.
+
+[silge-xgboost]: https://youtu.be/OMn1WCNufo8
+
 - Wickham _et al._, [‘Visualizing Statistical Models’][wickham15] (_Statistical Analysis and Data Mining_, 2015)
 
+  [Preprint available.][wickham15-preprint] A paper on how to visualize models, and why doing so is crucial. The transition [from tables to graphs][kastellec-leoni07] is still very much an ongoing process in academic research.
+
 [wickham15]: https://vita.had.co.nz/papers/model-vis.html
-[wickham15-doi]: https://doi.org/10.1002/sam.11271
+[wickham15-preprint]: https://doi.org/10.1002/sam.11271
+[kastellec-leoni07]: https://doi.org/10.1017/S1537592707072209
 
 # Week 9 (nonlinearity)
 
