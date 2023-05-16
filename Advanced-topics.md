@@ -101,7 +101,7 @@ Problems:
   4. Synthetic controls
   5. PCA-style stuff -- CA, MCA, etc.
 - Nothing on ML (should probably be its own project, centred on `tidymodels`)
-  - learning via L1/L2 regularization
+  - learning via [L1/L2 regularization](https://mdsr-book.github.io/mdsr2e/ch-learningI.html#sec:regularization)
   - random forests
   - gradient-boosted trees
   - etc.
