@@ -15,7 +15,7 @@ Early in the course, we will rely on R-focused handbooks, all of which are reada
 - Ismay and Kim, _[Statistical Inference via Data Science. A Modern Dive into R and the tidyverse][moderndive]_, 2023
 - Healy, _[Data Visualization. A Practical Introduction][socviz]_, 2019
 - [REMOVE?] Rodrigues, _[Modern R with the tidyverse][rodrigues]_, 2022
-- Wickham and Grolemund, _[R for Data Science][r4ds]_, 2nd ed., 2023
+- Wickham _et al._, _[R for Data Science][r4ds]_, 2nd ed., 2023
 
 [irizarry]: http://rafalab.dfci.harvard.edu/dsbook/
 [moderndive]: https://moderndive.com/
