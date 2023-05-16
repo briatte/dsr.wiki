@@ -269,7 +269,7 @@ Last, note that there is also an entire [‘Visualize’](https://r4ds.hadley.nz
 
 ## Optional
 
-- Gelman et al. _[Regression and Other Stories](https://avehtari.github.io/ROS-Examples/) (Cambridge University Press, 2020), ch. 3 (‘Some basic methods in mathematics and probability’) and 4 (‘Statistical inference’)
+- Gelman et al. _[Regression and Other Stories](https://avehtari.github.io/ROS-Examples/)_ (Cambridge University Press, 2020), ch. 3 (‘Some basic methods in mathematics and probability’) and 4 (‘Statistical inference’)
 
   A fuller treatment of the basics: weighted averages, logarithms, probability distributions, standard errors, statistical significance and hypothesis testing. The rest of the book covers regression modelling in depth, using Bayesian inference: I will recommend it again (as an optional reading) in due time.
 
@@ -314,7 +314,7 @@ Last, note that there is also an entire [‘Visualize’](https://r4ds.hadley.nz
 
 ## Optional
 
-- Gelman et al. _[Regression and Other Stories](https://avehtari.github.io/ROS-Examples/) (Cambridge University Press, 2020)
+- Gelman et al. _[Regression and Other Stories](https://avehtari.github.io/ROS-Examples/)_ (Cambridge University Press, 2020)
 
   Everything that we do in this course is using Frequentist inference, but this book will show you that there is another way to think statistically: go through it for an introduction to Bayesian reasoning and inference, an advanced topic on which there is a [dedicated wiki page](https://github.com/briatte/dsr/wiki/Going-Bayesian).
 
