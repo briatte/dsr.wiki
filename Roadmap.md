@@ -256,20 +256,29 @@ Last, note that there is also an entire [‘Visualize’](https://r4ds.hadley.nz
 
 ## Handbooks
 
-- Irizarry, ch. 12: [‘Summary statistics’](https://rafalab.dfci.harvard.edu/dsbook/summary-statistics.html)
-- Irizarry, ch. 14: [‘Random variables’](https://rafalab.dfci.harvard.edu/dsbook/random-variables.html)
-- Irizarry, ch. 15: [‘Statistical inference’](https://rafalab.dfci.harvard.edu/dsbook/inference.html) (up to Section 15.7)
+- Irizarry, ch. 12: [‘Summary statistics’][ids-12]
+
+  This chapter covers summary statistics (mean, median, percentiles etc.) and their relationship to density curves, boxplots, and the normal distribution. It also explains methods to identify outliers.
+
+[ids-12]: https://rafalab.dfci.harvard.edu/dsbook/summary-statistics.html
+
+- Irizarry, ch. 14: [‘Random variables’][ids-14]
+
+  This chapter explains how the theoretical properties of random variables and probability distributions can be leveraged to estimate population statistics from samples. The key concept that connects them is the standard error (SE). The chapter covers the Central Limit Theorem (CLT) and the Law of Large Numbers (LLN), which explain why we strive for large sample sizes (large ‘N’) when we collect data.
+
+[ids-14]: https://rafalab.dfci.harvard.edu/dsbook/random-variables.html
+
+- Irizarry, ch. 15: [‘Statistical inference’][ids-15] (up to Section 15.7)
+
+  This chapter covers estimation (going from ‘sample’ to ’population’), confidence intervals, _p_-values, and two association tests: the Chi-square test, and odds ratios.
+
+[ids-15]: https://rafalab.dfci.harvard.edu/dsbook/inference.html
+
 - Ismay and Kim, Appendix A: [‘Statistical Background’][moderndive-a]
 
-  Glossary.
+  This reading is presented as a glossary. It covers basic summary statistics (mean, median, etc.), the normal distribution, and log10 transformations. We use log-transformations at several points in this course, so take a look at that part if you are not familiar with them.
 
 [moderndive-a]: https://moderndive.com/A-appendixA.html
-
-- Ismay and Kim, Appendix B: [‘Inference Examples’][moderndive-b]
-
-  Illustrated concepts.
-
-[moderndive-b]: https://moderndive.com/B-appendixB.html
 
 At that stage, however, I also want to introduce another handbook, Llaudet and Imai's _[Data Analysis for Social Science][llaudet-imai]_, which comes with more details on the statistical side of things, and which also includes lots of R code examples. I recommend reading the following chapters:
 
@@ -291,13 +300,18 @@ At that stage, however, I also want to introduce another handbook, Llaudet and I
 
 ## Optional
 
-- (???) Ismay and Kim, ch. 7: [‘Sampling’][moderndive-7]
-- (???) Ismay and Kim, ch. 8: [‘Bootstrapping and confidence intervals’][moderndive-8]
+- Ismay and Kim, ch. 7: [‘Sampling’][moderndive-7]
 
-  Goes deeper into the core topics of the session.
+  A full dive into how sampling works, and what we can derive from it. Ends on an interesting sections on polls.
 
 [moderndive-7]: https://moderndive.com/7-sampling.html
+
+- Ismay and Kim, ch. 8: [‘Bootstrapping and confidence intervals’][moderndive-8]
+
+  This chapter goes deeper into the core topics of the session. Its particularity is that it covers bootstrapping, a method that involves resampling the data in order to produce ‘bootstrapped’ confidence intervals. To see how to use those in association tests, take a look at Appendix B of the book, [‘Inference Examples’][moderndive-b].
+
 [moderndive-8]: https://moderndive.com/8-confidence-intervals.html
+[moderndive-b]: https://moderndive.com/B-appendixB.html
 
 # Week 6 (Association)
 
