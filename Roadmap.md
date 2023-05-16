@@ -91,19 +91,19 @@ Optional:
 [ids-4]: https://rafalab.dfci.harvard.edu/dsbook/tidyverse.html
 [ids-22]: https://rafalab.dfci.harvard.edu/dsbook/joining-tables.html
 
-The next handbook readings come from the _[R for Data Science](https://r4ds.hadley.nz/)_ handbook, by two of the authors of the `{tidyverse}` package bundle. I am listing them here primarily for future reference, by which I mean, know that those chapters exist if you need help later with data management:
+The next handbook readings come from the _[R for Data Science](https://r4ds.hadley.nz/)_ handbook, by some of the authors of the `{tidyverse}` package bundle. I am listing them here primarily for future reference, by which I mean, know that those chapters exist if you need help later with data management:
 
-- Wickham and Grolemund, ch. 4: [‘Data transformation’](https://r4ds.hadley.nz/data-transform.html)
+- Wickham _et al._, ch. 4: [‘Data transformation’](https://r4ds.hadley.nz/data-transform.html)
 - Wickham and Grolemund, ch. 10: [‘Tibbles’](https://r4ds.had.co.nz/tibbles.html) (from the 1st edition of the handbook)
-- Wickham and Grolemund, ch. 8: [‘Data import’](https://r4ds.hadley.nz/data-import.html)
-- Wickham and Grolemund, ch. 21: [‘Joins’](https://r4ds.hadley.nz/joins.html) (on joining/merging)
+- Wickham _et al._, ch. 8: [‘Data import’](https://r4ds.hadley.nz/data-import.html)
+- Wickham _et al._, ch. 21: [‘Joins’](https://r4ds.hadley.nz/joins.html) (on joining/merging)
 
 Furthermore, the following chapters might also be useful, for dealing with specific aspects of data management. All of them come from the [‘Transform’](https://r4ds.hadley.nz/transform.html) section of the handbook, which has even more to offer:
 
-- Wickham and Grolemund, ch. 6: [‘Data tidying’](https://r4ds.hadley.nz/data-tidy.html) (on pivoting/reshaping)
-- Wickham and Grolemund, ch. 16: [‘Strings’](https://r4ds.hadley.nz/strings.html)
-- Wickham and Grolemund, ch. 18: [‘Factors’](https://r4ds.hadley.nz/factors.html)
-- Wickham and Grolemund, ch. 23: [‘Databases’](https://r4ds.hadley.nz/databases.html) (on SQL and the like)
+- Wickham _et al._, ch. 6: [‘Data tidying’](https://r4ds.hadley.nz/data-tidy.html) (on pivoting/reshaping)
+- Wickham _et al._, ch. 16: [‘Strings’](https://r4ds.hadley.nz/strings.html)
+- Wickham _et al._, ch. 18: [‘Factors’](https://r4ds.hadley.nz/factors.html)
+- Wickham _et al._, ch. 23: [‘Databases’](https://r4ds.hadley.nz/databases.html) (on SQL and the like)
 
 ## Cheatsheets
 
@@ -203,9 +203,9 @@ The Healy handbook even has a chapter on maps, which we only touched upon and wi
 
 Last, note that there is also an entire [‘Visualize’](https://r4ds.hadley.nz/visualize.html) section in the Wickham and Grolemund handbook:
 
-- Wickham and Grolemund, ch. 11: [‘Layers’](https://r4ds.hadley.nz/layers.html)
-- Wickham and Grolemund, ch. 12: [‘Exploratory data analysis’](https://r4ds.hadley.nz/eda)
-- Wickham and Grolemund, ch. 13: [‘Communication’](https://r4ds.hadley.nz/communication.html)
+- Wickham _et al._, ch. 11: [‘Layers’](https://r4ds.hadley.nz/layers.html)
+- Wickham _et al._, ch. 12: [‘Exploratory data analysis’](https://r4ds.hadley.nz/eda)
+- Wickham _et al._, ch. 13: [‘Communication’](https://r4ds.hadley.nz/communication.html)
 
 ## Cheatsheets
 
