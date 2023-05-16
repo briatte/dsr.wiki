@@ -356,7 +356,7 @@ Last, note that there is also an entire [‘Visualize’](https://r4ds.hadley.nz
 
 [talr19]: https://www.stat.cmu.edu/~cshalizi/TALR/
 
-- Silge: [Predict childcare costs in US counties with `xgboost` and early stopping][silge-xgboost]
+- Silge, [‘Predict childcare costs in US counties with `xgboost` and early stopping’][silge-xgboost]
 
   A screencast video that shows how to perform regression within a machine learning workflow, using XGBoost (eXtreme Gradient Boosting). Watch this if you are curious about machine learning, which is performed here with functions from the `{tidymodels}` package bundle.
 
