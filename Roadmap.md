@@ -19,15 +19,15 @@ All readings, videos and recommended resources, as a single page. Those are sent
 
 ## Optional
 
-- McCullough and Yalta, [“Spreadsheets in the Cloud – Not Ready Yet”][mccullough-yalta13] (_Journal of Statistical Software_, 2013)
+- McCullough and Yalta, [‘Spreadsheets in the Cloud – Not Ready Yet’][mccullough-yalta13] (_Journal of Statistical Software_, 2013)
 
-  This article explains one of the reasons why we are using statistical software for this course, and not a spreadsheet editor. It's not just because that spreadsheets are error-prone, that their workflows are mostly irreproducible, and that they have caused a huge amount of mistakes in the past: it's also because they are not computationally accurate.
+  This article explains one of the reasons why we are using statistical software for this course, instead of a spreadsheet editor. It's not just that spreadsheets are error-prone, that their workflows are mostly irreproducible, and that they have caused a huge amount of mistakes in the past: it's also that they have a history of being computationally inaccurate. Statistical software is more versatile, but also more numerically reliable, than spreadsheet editors.
 
 [mccullough-yalta13]: https://doi.org/10.18637/jss.v052.i07
 
-- McNamara, [“Key Attributes of a Modern Statistical Computing Tool”][mcnamara19] (_The American Statistician_, 2019)
+- McNamara, [’Key Attributes of a Modern Statistical Computing Tool’][mcnamara19] (_The American Statistician_, 2019)
 
-  This article shows you what qualities are gradually being built into statistical software like R. Note the importance of the learning curve for beginners, and the importance of visualization. The article is available as a [preprint][mcnamara19-preprint] if you need to bypass the paywall.
+  [Preprint available][mcnamara19-preprint]. This article lists the qualities that are gradually being built into statistical software like R. Note the importance of the learning curve for beginners, and the importance of visualization.
 
 [mcnamara19]: https://doi.org/10.1080/00031305.2018.1482784
 [mcnamara19-preprint]: https://arxiv.org/abs/1610.00985
@@ -112,8 +112,8 @@ Furthermore, the following chapters might also be useful, for dealing with speci
 
 Some cheatsheets will come in handy when you face special data formats, such as:
 
-- [Labelled Data](https://github.com/rstudio/cheatsheets/raw/main/labelled.pdf)
 - [Dates](https://github.com/rstudio/cheatsheets/raw/main/lubridate.pdf)
+- [Labelled Data](https://github.com/rstudio/cheatsheets/raw/main/labelled.pdf) (used in surveys)
 
 ## Videos
 
