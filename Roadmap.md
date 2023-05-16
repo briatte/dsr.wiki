@@ -302,13 +302,13 @@ At that stage, however, I also want to introduce another handbook, Llaudet and I
 
 - Ismay and Kim, ch. 7: [‘Sampling’][moderndive-7]
 
-  A full dive into how sampling works, and what we can derive from it. Ends on an interesting sections on polls.
+  A full dive into how sampling works, and what we can derive from it. Ends on an interesting section on polls, which is a bit more developed than what you might have read on that topic in Irizarry's handbook.
 
 [moderndive-7]: https://moderndive.com/7-sampling.html
 
 - Ismay and Kim, ch. 8: [‘Bootstrapping and confidence intervals’][moderndive-8]
 
-  This chapter goes deeper into the core topics of the session. Its particularity is that it covers bootstrapping, a method that involves resampling the data in order to produce ‘bootstrapped’ confidence intervals. To see how to use those in association tests, take a look at Appendix B of the book, [‘Inference Examples’][moderndive-b].
+  This chapter goes deeper into the core topics of the session. It specifically covers bootstrapping, a method that involves resampling the data in order to produce ‘bootstrapped’ confidence intervals. To see how to use those in association tests, take a look at Appendix B of the book, [‘Inference Examples’][moderndive-b].
 
 [moderndive-8]: https://moderndive.com/8-confidence-intervals.html
 [moderndive-b]: https://moderndive.com/B-appendixB.html
@@ -317,15 +317,40 @@ At that stage, however, I also want to introduce another handbook, Llaudet and I
 
 ## Handbooks
 
-- Ismay and Kim, ch. 9: [‘Hypothesis testing’][moderndive-9]
+For this week, I want to recommend fewer readings, from two handbooks that I have not recommended so far:
 
-[moderndive-9]: https://moderndive.com/9-hypothesis-testing.html
+- Gerring and Christenson, _Applied Social Science Methodology_, ch. 20 -- ’Statistical Inference’
+- Gerring and Christenson, _Applied Social Science Methodology_, ch. 21 -- ‘Bivariate Statistics’ (up to p. 322)
+
+  This is a theory-only handbook, with no R code. I have successfully assigned it in other courses, and am giving it a try in this one. Read it if you have never studied association tests before, or if you need a refresher on how they work. The chapters are very short, to the point, and well illustrated.
+
+- Imai, _Quantitative Social Science_, ch. 7 -- ‘Uncertainty’
+
+  This chapter covers the same theoretical points as those above, and adds a bunch of useful examples with R code.
+
+## Videos
+
+- Rooduijn _et al._, Basic Statistics Module 7: [‘Significance tests’][rooduijn-b7]
+- Rooduijn _et al._, Inferential Statistics Module 1: [‘Comparing two groups’][rooduijn-i1]
+- Rooduijn _et al._, Inferential Statistics Module 2: [‘Categorical association’][rooduijn-i2]
+
+[rooduijn-b7]: https://www.youtube.com/playlist?list=PLyLpEs0x9BnkUdochj7JEC-2javLshojj
+[rooduijn-i1]: https://www.youtube.com/playlist?list=PLyLpEs0x9Bnl2e68nd7M6lecUqUNu2Sgn
+[rooduijn-i2]: https://www.youtube.com/playlist?list=PLyLpEs0x9BnkqWS0k674CckSeAeJ4A3W7
+
+(Also note that this "Inferential Statistics" course has modules that we will not cover at all, e.g. [non-parametric tests](https://www.youtube.com/playlist?list=PLyLpEs0x9Bnmq_FhZ3HymLnTqA2ecHgnh), which are complementary to those that we are looking at in class, and [analysis of variance](https://www.youtube.com/playlist?list=PLyLpEs0x9BnkO9SHYqGBslnKGt7V8jp6O), which we will ignore entirely in order to focus on regression models.)
 
 ## Optional
 
 - Gelman et al. _[Regression and Other Stories](https://avehtari.github.io/ROS-Examples/)_ (Cambridge University Press, 2020), ch. 3 (‘Some basic methods in mathematics and probability’) and 4 (‘Statistical inference’)
 
-  A fuller treatment of the basics: weighted averages, logarithms, probability distributions, standard errors, statistical significance and hypothesis testing. The rest of the book covers regression modelling in depth, using Bayesian inference: I will recommend it again (as an optional reading) in due time.
+  A fuller treatment of the basics: weighted averages, logarithms, probability distributions, standard errors, statistical significance and hypothesis testing. The authors are rightfully hostile to a lot of the language used to describe _p_-values and errors: read the second chapter to understand why. The rest of the book covers regression modelling in depth, using Bayesian inference: I will recommend it again (as an optional reading) in due time.
+
+- Ismay and Kim, ch. 9: [‘Hypothesis testing’][moderndive-9]
+
+  This chapter is interesting because it shows how to use the `{infer}` package to perform association tests from bootstrapped statistics (see the optional readings of the previous session for an introduction to those). The chapter also contains a helpful section on [interpreting hypothesis tests](https://moderndive.com/9-hypothesis-testing.html#ht-interpretation).
+
+[moderndive-9]: https://moderndive.com/9-hypothesis-testing.html
 
 # Week 7 (Correlation)
 
@@ -346,11 +371,16 @@ At that stage, however, I also want to introduce another handbook, Llaudet and I
 
 ## Handbooks
 
+- Gerring and Christenson, _Applied Social Science Methodology_, ch. 22 -- ’Regression’
+- Imai, _Quantitative Social Science_, ch. 4 -- ‘Prediction’
+
 - (???) Ismay and Kim, ch. 6: [‘Multiple regression’][moderndive-6]
 - (???) Ismay and Kim, ch. 10: [‘Inference for regression’][moderndive-10]
 
 [moderndive-6]: https://moderndive.com/6-multiple-regression.html
 [moderndive-10]: https://moderndive.com/10-inference-for-regression.html
+
+- (???) Rodrigues, ch. 6: [‘Statistical models’](https://modern-rstats.eu/statistical-models.html)
 
 ## Videos
 
@@ -368,9 +398,21 @@ At that stage, however, I also want to introduce another handbook, Llaudet and I
 
 ## Optional
 
+- (???) Caffo, _[Regression Models for Data Science in R](https://leanpub.com/regmods)_, all chapters until 'Generalized Linear Models'.
+
+  This handbook covers the basics ingreat detail, and comes with videos and coded examples. You can probably skip most of the math explanations, or jump to the handbook below for a more compact treatment.
+
 - Gelman et al. _[Regression and Other Stories](https://avehtari.github.io/ROS-Examples/)_ (Cambridge University Press, 2020)
 
   Everything that we do in this course is using Frequentist inference, but this book will show you that there is another way to think statistically: go through it for an introduction to Bayesian reasoning and inference, an advanced topic on which there is a [dedicated wiki page](https://github.com/briatte/dsr/wiki/Going-Bayesian).
+
+- Hanck _et al._, _[Introduction to Econometrics with R](https://www.econometrics-with-r.org/)_, ch. 4-6 and 9 especially.
+
+  This handbook covers a bit more ground, and also comes with coded examples. Chapter 9 is particularly useful to understand regression diagnostics.
+
+- Healy, ch. 7 -- [‘Work with models’](https://socviz.co/modeling.html)
+
+  This chapter shows how to use the `{broom}` package to manipulate model results. You should, however, be able to get the same ideas from the code used in our last session.
 
 - Kam and Franzese, _[Modeling and Interpreting Interactive Hypotheses in Regression Analysis][kam-franzese07]_ (University of Michigan Press, 2007)
 
