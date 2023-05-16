@@ -30,7 +30,7 @@ See 'problems' at the end.
   - More merging and pivoting
   - Row-wise operations
   - [New `{dplyr}` 1.1.0 functions](https://pinboard.in/u:phnk/b:c2a846defb62)
-  - Mapping onto lists
+  - [Vectorization, iteration, mapping onto lists](https://mdsr-book.github.io/mdsr2e/ch-iteration.html)
 - Special data types
   - Factors and labelled data with `{labelled}`
   - Time series with `{tsibble}` and windowed functions
