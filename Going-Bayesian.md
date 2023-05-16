@@ -1,14 +1,40 @@
-- https://pinboard.in/u:phnk/t:stats:bayesian/
-- https://threadreaderapp.com/thread/1093264373274083336.html
+For those who are interested in going the Bayesian way.
 
 ## Courses and handbooks
 
-- https://xcelab.net/rm/statistical-rethinking/
-- https://www.bayesrulesbook.com/
-- https://bookdown.org/content/4253/
-- https://bookdown.org/content/1850/
+Richard McElreath, _[Statistical Rethinking. A Bayesian Course with Examples in R and Stan](https://xcelab.net/rm/statistical-rethinking/)_ (2023)
+
+> Full course (with carefully assembled videos) and book, with examples in many languages, but primarily R. Free online.
+
+Alicia A. Johnson, Miles Q. Ott and Mine Dogucu, _[Bayes Rules! An Introduction to Applied Bayesian Modeling](https://www.bayesrulesbook.com/)_ (CRC Press, 2021)
+
+> Pretty much everything you need to know to fit Bayesian models. Free online.
+
+Gelman, Hill and Vehtari, _[Regression and Other Stories](https://avehtari.github.io/ROS-Examples/)_ (Cambridge University Press, 2020)
+
+> Authoritative treatment of regression models, using Bayes, R and Stan.
+
+A. Solomon Kurz, _[Doing Bayesian Data Analysis in `brms` and the tidyverse](https://bookdown.org/content/3686)_
+
+> Translation of the code from the second edition of John K. Kruschke’s _Doing Bayesian Data Analysis_. Free online.
+
+A. Solomon Kurz, _[Statistical Rethinking with `brms`, `ggplot2`, and the tidyverse: Second edition](https://bookdown.org/content/4857)
+
+> Translation of the code from the second edition of Richard McElreath’s _Statistical Rethinking_. Free online.
+
+A. Solomon Kurz, _[Applied Longitudinal Data Analysis in `brms` and the tidyverse](https://bookdown.org/content/4253/)_
+
+> Translation of the examples and figures from Singer and Willett’s classic _Applied longitudinal data analysis: Modeling change and event occurrence_. Free online.
 
 ## Packages
 
-- https://cran.r-project.org/package=brms
-- https://cran.r-project.org/package=tidybayes
+- [`rstanarm`](https://cran.r-project.org/package=rstanarm) (interface for Stan)
+- [`brms`](https://cran.r-project.org/package=brms)
+- [`tidybayes`](https://cran.r-project.org/package=tidybayes)
+
+---
+
+Sources:
+
+- https://pinboard.in/u:phnk/t:stats:bayesian/
+- https://threadreaderapp.com/thread/1093264373274083336.html
