@@ -31,7 +31,7 @@ _Draft notes for an advanced version of the course. The syllabus already mention
 
 - FE with `{fixest}`
 - RE with `{plm}`
-- standard error corrections
+- standard error corrections ([linear sandwiches](https://vgherard.github.io/posts/2023-05-14-model-misspecification-and-linear-sandwiches/))
 
 ## 7. Models -- mixed models
 
