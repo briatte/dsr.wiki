@@ -25,11 +25,11 @@ Early in the course, we will rely on R-focused handbooks, all of which are reada
 
 Later in the course, we will continue with R handbooks, but will also refer to more research-focused ones for their statistical parts:
 
-- Baumer _et al._, _[Modern Data Science with R][mdsr] (2nd ed., CRC Press, 2021)
+- Baumer _et al._, _[Modern Data Science with R][mdsr]_ (2nd ed., CRC Press, 2021)
 
   A handbook that goes a bit deeper than we do, and which I will frequently recommend as an optional, more advanced read.
 
-- Gerring and Christenson, _[Applied Social Science Methodology][assm]_ ()
+- Gerring and Christenson, _[Applied Social Science Methodology][assm]_ (2017)
 
   Provides the simplest and most concise introduction to all statistical topics up to Week 8.
 
