@@ -25,24 +25,30 @@ Early in the course, we will rely on R-focused handbooks, all of which are reada
 
 Later in the course, we will continue with R handbooks, but will also refer to more research-focused ones for their statistical parts:
 
-- Gerring and Christenson, _[Applied Social Science Methodology][assm]_
+- Baumer _et al._, _[Modern Data Science with R][mdsr] (2nd ed., CRC Press, 2021)
+
+  A handbook that goes a bit deeper than we do, and which I will frequently recommend as an optional, more advanced read.
+
+- Gerring and Christenson, _[Applied Social Science Methodology][assm]_ ()
 
   Provides the simplest and most concise introduction to all statistical topics up to Week 8.
 
-- Hanck _et al._, _[Introduction to Econometrics with R][hanck23]_, 2023
+- Hanck _et al._, _[Introduction to Econometrics with R][hanck23]_ (2023)
 
   Adds to Week 8 and covers Week 9, along with Sanchez and Marzban, and the appendix to Li.
 
-- Imai, _[Quantitative Social Science][qss]_, 2018
-- Llaudet and Imai, _[Data Analysis for Social Science][llaudet-imai22]_, 2022
-- [ADD] Li
-- Sanchez and Marzban, _[All Models Are Wrong: Concepts of Statistical Learning][sanchez-marzban20]_, 2020
+- Imai, _[Quantitative Social Science][qss]_ (2018)
+- Llaudet and Imai, _[Data Analysis for Social Science][llaudet-imai22]_ (2022)
+- Li, _[Using R for Data Analysis in Social Sciences. A Research Project-Oriented Approach][li18]_ (Oxford University Press, 2018)
+- Sanchez and Marzban, _[All Models Are Wrong: Concepts of Statistical Learning][sanchez-marzban20]_ (2020)
 
   Cited in Sessions 8 (regression), 9 (logit) and especially 11 (ML), although mostly an optional reading.
 
 [assm]: https://www.cambridge.org/highereducation/books/applied-social-science-methodology/368D78FE1CEE1E11E559CC5427676E04
 [hanck23]: https://www.econometrics-with-r.org/
+[li18]: https://academic.oup.com/book/27134
 [llaudet-imai22]: https://press.princeton.edu/books/hardcover/9780691199429/data-analysis-for-social-science
+[mdsr]: https://mdsr-book.github.io/mdsr2e/
 [qss]: https://press.princeton.edu/books/paperback/9780691175461/quantitative-social-science
 [sanchez-marzban20]: https://allmodelsarewrong.github.io/
 
