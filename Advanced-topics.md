@@ -1,53 +1,78 @@
 _Draft notes for an advanced version of the course. The syllabus already mentions some of the topics that were excluded due to time constraints._
 
-## 1. Data manipulation (would deserve an extra session)
+- 2 'intro' sessions to get started again
+- 3 more sessions on data
+- 4 more sessions on models (with refreshers in the first one)
+- 3 'extra' session on text, networks and space
 
-- Factors, more in depth
-- More merging and pivoting
-- Row-wise operations
-- [New `{dplyr}` 1.1.0 functions](https://pinboard.in/u:phnk/b:c2a846defb62)
+See 'problems' at the end.
 
-## 2. Surveys
+## 1. Setup
 
-- Labelled data with `{labelled}` (treated in passing; related to the point above re: factors)
-- Survey weights
+- R (IDE: RStudio)
+- Python (IDE: Jupyter notebooks)
+- Shell scripting in RStudio
 
-## 3. Data -- Databases
+## 2. Workflow
+
+- Dynamic documents with R
+  - R Markdown
+  - Quarto
+- Versioning
+  - Git within RStudio
+  - GitHub
+
+# Part 1. Data
+
+## 3. Advanced data manipulation
+
+- Wrangling
+  - More merging and pivoting
+  - Row-wise operations
+  - [New `{dplyr}` 1.1.0 functions](https://pinboard.in/u:phnk/b:c2a846defb62)
+  - Mapping onto lists
+- Special data types
+  - Factors and labelled data with `{labelled}`
+  - Time series with `{tsibble}` and windowed functions
+  - Simple features with `{sf}`
+
+## 4. Databases
 
 - SQL etc. with `{dbplyr}` and friends
 - Passing mentions of big data technology
 
-## 4. Data -- APIs and Web scraping
+## 5. APIs and Web scraping
 
-- `{rvest}`, `{httr}` etc.
+- Example APIs with `{httr}`
+- Web scraping with `{rvest}`
 
-## 5. Models -- Logit beyond logit
+# Part 2. Models
 
+## 6. Linear and nonlinear models
+
+- Refresher on linear models
 - Refresher on logit and MLE
 - Ordered logit with `MASS::polr`
 - Multinomial logit with `nnet::multinom` and `{mlogit}`
+- Count models, Beta regression
 
-## 6. Models -- Panel data
+## 7. Panel data
 
+- standard error corrections ([linear sandwiches](https://vgherard.github.io/posts/2023-05-14-model-misspecification-and-linear-sandwiches/))
 - FE with `{fixest}`
 - RE with `{plm}`
-- standard error corrections ([linear sandwiches](https://vgherard.github.io/posts/2023-05-14-model-misspecification-and-linear-sandwiches/))
 
-## 7. Models -- mixed models
+## 8. Mixed models
 
 - How it works
 - Estimation with `{lme4}`
 - Bayesian estimation with `{brms}`
 
-## 8. Other tools -- CVS
+## 9. Time series
 
-- Git within RStudio
-- GitHub
+- Forecasting
 
-## 9. Other tools -- Dynamic documents
-
-- R Markdown
-- Quarto
+# Part 3. Extras
 
 ## 10. Networks
 
@@ -60,34 +85,28 @@ _Draft notes for an advanced version of the course. The syllabus already mention
 - Data
 - Models (topic models)
 
-## 12. JavaScript visualization libraries
+## 12. Space
 
-- interactive graphics, with a mention of Shiny
-- maps with Leaflet
-- 3D renderers
+- Maps
+- Spatial dependence
 
 ---
 
-So, basically, this advanced course could be, over 12 sessions:
-
-- 2 'refresher' sessions to get started again
-  - introduce Git/GitHub
-  - introduce R Markdown
-- 4 more sessions on data
-- 1 'refresher' session on (linear) models
-- 3 more sessions on models (with a refresher on logit in the first one)
-- 1 'extra' session on text
-- 1 'extra' session on networks
-
 Problems:
 
-- Still no space for more than a single session on text 
-- Still no space for more than a single session on networks
-- Nothing more advanced on maps
+- Nothing on many interesting models
+  1. survival analysis
+  2. RDD
+  3. IV
+  4. Synthetic controls
+  5. PCA-style stuff -- CA, MCA, etc.
+- Nothing on ML (should probably be its own project, centred on `tidymodels`)
+  - learning via L1/L2 regularization
+  - random forests
+  - gradient-boosted trees
+  - etc.
 - Nothing on JS libraries (fair enough)
-
-… And this would also still neglect:
-
-1. Some advanced models and research designs, e.g. count data, survival analysis, RDD and IV
-2. More detailed PCA-style stuff -- CA, MCA, etc.
-3. ML, which should probably be its own project, centred on `tidymodels`, covering random forests, gradient-boosted trees, etc.
+  - interactive graphics
+  - Shiny
+  - maps with Leaflet
+  - 3D renderers
