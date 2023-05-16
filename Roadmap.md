@@ -139,7 +139,7 @@ Some cheatsheets will come in handy when you face special data formats, such as:
 
 [briatte23]: https://f.briatte.org/teaching/quanti/data
 
-- Broman and Woo, [“Data Organization in Spreadsheets”][broman-woo18] (_The American Statistician_, 2018)
+- Broman and Woo, [‘Data Organization in Spreadsheets’][broman-woo18] (_The American Statistician_, 2018)
 
   While spreadsheet editors are not suitable for data science (see the McCullough and Yalta 2013 reading from Session 1), organising data within spreadsheets is a different topic. This article covers the basics of how to do so in order for the result to be machine-readable (i.e. understandable by a computer for import). The text is also [available outside of the paywall][broman-woo18-online].
 
@@ -152,14 +152,14 @@ Some cheatsheets will come in handy when you face special data formats, such as:
 
 [elff20]: https://www.elff.eu/book/data-management-r/
 
-- Ellis and Leek, [“How to Share Data for Collaboration”][ellis-leek17] (_PeerJ Preprints_, 2017)
+- Ellis and Leek, [‘How to Share Data for Collaboration’][ellis-leek17] (_PeerJ Preprints_, 2017)
 
   Open-access. Like the Broman and Woo 2018 reading above, part of a series of [preprints on data science][peerj-ds].
 
 [ellis-leek17]: https://doi.org/10.7287/peerj.preprints.3139v5
 [peerj-ds]: https://peerj.com/collections/50-practicaldatascistats
 
-- Wickham, [“Tidy Data”][wickham14] (_Journal of Statistical Software_, 2014)
+- Wickham, [‘Tidy Data’][wickham14] (_Journal of Statistical Software_, 2014)
 
 [wickham14]: https://vita.had.co.nz/papers/tidy-data.html
 
@@ -319,8 +319,8 @@ At that stage, however, I also want to introduce another handbook, Llaudet and I
 
 For this week, I want to recommend fewer readings, from two handbooks that I have not recommended so far:
 
-- Gerring and Christenson, _Applied Social Science Methodology_, ch. 20 -- ’Statistical Inference’
-- Gerring and Christenson, _Applied Social Science Methodology_, ch. 21 -- ‘Bivariate Statistics’ (up to p. 322)
+- Gerring and Christenson, ch. 20: ’Statistical Inference’
+- Gerring and Christenson, ch. 21: ‘Bivariate Statistics’ (up to p. 322)
 
   This is a theory-only handbook, with no R code. I have successfully assigned it in other courses, and am giving it a try in this one. Read it if you have never studied association tests before, or if you need a refresher on how they work. The chapters are very short, to the point, and well illustrated.
 
@@ -338,7 +338,7 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 [rooduijn-i1]: https://www.youtube.com/playlist?list=PLyLpEs0x9Bnl2e68nd7M6lecUqUNu2Sgn
 [rooduijn-i2]: https://www.youtube.com/playlist?list=PLyLpEs0x9BnkqWS0k674CckSeAeJ4A3W7
 
-(Also note that this "Inferential Statistics" course has modules that we will not cover at all, e.g. [non-parametric tests](https://www.youtube.com/playlist?list=PLyLpEs0x9Bnmq_FhZ3HymLnTqA2ecHgnh), which are complementary to those that we are looking at in class, and [analysis of variance](https://www.youtube.com/playlist?list=PLyLpEs0x9BnkO9SHYqGBslnKGt7V8jp6O), which we will ignore entirely in order to focus on regression models.)
+(Also note that this ‘Inferential Statistics’ course has modules that we will not cover at all, e.g. [non-parametric tests](https://www.youtube.com/playlist?list=PLyLpEs0x9Bnmq_FhZ3HymLnTqA2ecHgnh), which are complementary to those that we are looking at in class, and [analysis of variance](https://www.youtube.com/playlist?list=PLyLpEs0x9BnkO9SHYqGBslnKGt7V8jp6O), which we will ignore entirely in order to focus on regression models.)
 
 ## Optional
 
@@ -365,22 +365,23 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 
 [moderndive-5]: https://moderndive.com/5-regression.html
 
+## Videos
+## Optional
+
 # Week 8 (Regression)
 
 - Model manipulation with the `{broom}` package.
 
 ## Handbooks
 
-- Gerring and Christenson, _Applied Social Science Methodology_, ch. 22 -- ’Regression’
-- Imai, _Quantitative Social Science_, ch. 4 -- ‘Prediction’
-
+- Gerring and Christenson, _Applied Social Science Methodology_, ch. 22: ’Regression’
+- Imai, _Quantitative Social Science_, ch. 4: ‘Prediction’
 - (???) Ismay and Kim, ch. 6: [‘Multiple regression’][moderndive-6]
 - (???) Ismay and Kim, ch. 10: [‘Inference for regression’][moderndive-10]
+- (???) Rodrigues, ch. 6: [‘Statistical models’](https://modern-rstats.eu/statistical-models.html)
 
 [moderndive-6]: https://moderndive.com/6-multiple-regression.html
 [moderndive-10]: https://moderndive.com/10-inference-for-regression.html
-
-- (???) Rodrigues, ch. 6: [‘Statistical models’](https://modern-rstats.eu/statistical-models.html)
 
 ## Videos
 
@@ -400,19 +401,27 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 
 - (???) Caffo, _[Regression Models for Data Science in R](https://leanpub.com/regmods)_, all chapters until 'Generalized Linear Models'.
 
-  This handbook covers the basics ingreat detail, and comes with videos and coded examples. You can probably skip most of the math explanations, or jump to the handbook below for a more compact treatment.
+  This handbook covers the basics in great detail, and comes with videos and coded examples. You can probably skip most of the mathematical explanations, or jump to the Hanck _et al._ handbook below for a more compact treatment.
 
 - Gelman et al. _[Regression and Other Stories](https://avehtari.github.io/ROS-Examples/)_ (Cambridge University Press, 2020)
 
-  Everything that we do in this course is using Frequentist inference, but this book will show you that there is another way to think statistically: go through it for an introduction to Bayesian reasoning and inference, an advanced topic on which there is a [dedicated wiki page](https://github.com/briatte/dsr/wiki/Going-Bayesian).
+  Everything that we do in this course is done through Frequentist inference, but this book will show you that there is another way to think statistically: go through it for an introduction to Bayesian reasoning and inference, an advanced topic on which there is a [dedicated pge on the course wiki](https://github.com/briatte/dsr/wiki/Going-Bayesian).
 
-- Hanck _et al._, _[Introduction to Econometrics with R](https://www.econometrics-with-r.org/)_, ch. 4-6 and 9 especially.
+- Hanck _et al._, ch. 4: [‘Linear Regression with One Regressor’][hanck-4]
+- Hanck _et al._, ch. 6: [‘Regression Models with Multiple Regressors’][hanck-6]
+- Hanck _et al._, ch. 9: [‘Assessing Studies Based on Multiple Regression’][hanck-9]
+
+[hanck-4]: https://www.econometrics-with-r.org/4-lrwor.html
+[hanck-6]: https://www.econometrics-with-r.org/6-rmwmr.html
+[hanck-9]: https://www.econometrics-with-r.org/9-asbomr.html
 
   This handbook covers a bit more ground, and also comes with coded examples. Chapter 9 is particularly useful to understand regression diagnostics.
 
-- Healy, ch. 7 -- [‘Work with models’](https://socviz.co/modeling.html)
+- Healy, ch. 7: [‘Work with models’][healy-7]
 
   This chapter shows how to use the `{broom}` package to manipulate model results. You should, however, be able to get the same ideas from the code used in our last session.
+
+[healy-7]: https://socviz.co/modeling.html
 
 - Kam and Franzese, _[Modeling and Interpreting Interactive Hypotheses in Regression Analysis][kam-franzese07]_ (University of Michigan Press, 2007)
 
@@ -420,25 +429,26 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 
 [kam-franzese07]: https://www.press.umich.edu//206920
 
-- Sanchez and Marzban, _All Models are Wrong_, ch. 5: [‘Linear regression’][amaw-5]
+- Sanchez and Marzban, ch. 5: [‘Linear regression’][amaw-5]
 
   This reading clearly shows what the intuition behind linear regression is, and also gives you its mathematical foundations in matrix algebra and a few equations. Skip those if you find them too challenging, and focus on the geometrical insights, which are perfectly understandable on their own.
 
 [amaw-5]: https://allmodelsarewrong.github.io/ols.html
 
-- Schrodt, [“Seven Deadly Sins of Contemporary Quantitative Political Analysis”][schrodt10], APSA 2010 Annual Meeting
+- Schrodt, [‘Seven Deadly Sins of Contemporary Quantitative Political Analysis’][schrodt14] (_Journal of Peace Research_, 2014)
 
-  Some hard truths about how (mostly linear) regression is misused in our academic discipline. Any scientific method that gets used a lot will suffer from overuse. This paper is a detailed critique of what form that overuse takes in political science research, and in similar research fields.
+  [Preprint available.][schrodt10] Some hard truths about how (mostly linear) regression is misused in our academic discipline. Any scientific method that gets used a lot will suffer from overuse. This paper is a detailed critique of what form that overuse takes in political science research, and in similar research fields.
 
 [schrodt10]: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1661045
+[schrodt14]: https://doi.org/10.1177/0022343313499597
 
-- Shalizi, _[The Truth About Linear Regression][talr19]_, 2019
+- Shalizi, _[The Truth About Linear Regression][talr19]_ (2019)
 
   Free to read online. Delivers exactly what it says on the tin: the truth about linear regression, in 406 detailed pages. A much longer version of the Sanchez and Marzban reading above, one might say, with much harder mathematical parts. Check chapter 13 on regression diagnostics in particular.
 
 [talr19]: https://www.stat.cmu.edu/~cshalizi/TALR/
 
-- Silge, [‘Predict childcare costs in US counties with `xgboost` and early stopping’][silge-xgboost]
+- Silge, [‘Predict childcare costs in US counties with `xgboost` and early stopping’][silge-xgboost] (2023)
 
   A screencast video that shows how to perform regression within a machine learning workflow, using XGBoost (eXtreme Gradient Boosting). Watch this if you are curious about machine learning, which is performed here with functions from the `{tidymodels}` package bundle.
 
@@ -458,7 +468,7 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 ## Videos
 ## Optional
 
-- Sanchez and Marzban, _All Models are Wrong_, ch. 25: [‘Logistic regression’][amaw-25]
+- Sanchez and Marzban, ch. 25: [‘Logistic regression’][amaw-25]
 
   This chapter explains the mathematical underpinnings of logistic regression. Read it to understand why logistic regression is a generalization of what we have covered earlier with linear regression, and to understand how the estimation of the model differs from OLS.
 
@@ -468,13 +478,17 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 
 ## Handbooks
 
-- Tidy Survey book
+- Zimmer _et al._, [Tidy Survey Book][zimmer] (forthcoming)
 
-  Forthcoming.
+  An online handbook on survey analysis with the `{survey}` and `{srvyr}` packages. Not yet finished, but already very helpful in its currnt form.
 
-- Fugard
+[zimmer]: https://tidy-survey-r.github.io/tidy-survey-book/
 
-  Actually a tutorial.
+- Fugard, _Using R for Social Research_, ch. 9: [‘Complex surveys’][fugard-9] (2022)
+
+  A tutorial turned into an online book. The rest of the book is also excellent.
+
+[fugard-9]: https://inductivestep.github.io/R-notes/complex-surveys.html
 
 - Vegetti
 
@@ -493,21 +507,21 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 
 ## Optional
 
-- Damico, [“Transitioning to R: Replicating SAS, Stata, and SUDAAN Analysis Techniques in Health Policy Data”][damico09], _R Journal_, 2009
+- Damico, [’Transitioning to R: Replicating SAS, Stata, and SUDAAN Analysis Techniques in Health Policy Data’][damico09], _R Journal_, 2009
 
   A detailed look at how to handle survey weights in different statistical software, with a focus on obtaining identical results in R and in other software packages. Free to read online.
 
 [damico09]: https://journal.r-project.org/archive/2009/RJ-2009-018/index.html
 [damico09-doi]: https://doi.org/10.32614/RJ-2009-018
 
-- Gelman, [“Struggles with Survey Weighting and Regression Modeling”][gelman07], _Statistical Science_, 2007
+- Gelman, [’Struggles with Survey Weighting and Regression Modeling’][gelman07], _Statistical Science_, 2007
 
   The first sentence of the article says it all: survey weighting is a mess, and it is hard to correctly use survey weights in any statistical software. The article explains why, and why it is still important to use them.
 
 [gelman07]: https://www.stat.columbia.edu/~gelman/research/published/STS226.pdf
 [gelman07-doi]: https://doi.org/10.1214/088342306000000691
 
-- McNamara and Horton, [“Wrangling Categorical Data in R”][mcnamara-horton18], _The American Statistician_, 2018
+- McNamara and Horton, [’Wrangling Categorical Data in R’][mcnamara-horton18], _The American Statistician_, 2018
 
   A lot of survey data come as categorical data. Handling that kind of data in R requires an understanding of factors. This paper covers the basics, using both base R and the `{forcats}` package, which offers a set of helpful functions to deal with that data type. The text is [available as a preprint][mcnamara-horton18-preprint].
 
@@ -552,10 +566,10 @@ Optional:
 
 [isl]: https://www.springer.com/de/book/9781461471370
 
-- Sanchez and Marzban, _All Models are Wrong_, ch. 4: [‘Principal Components Analysis’][amaw-4]
-- Sanchez and Marzban, _All Models are Wrong_, ch. 30: [‘Clustering’][amaw-30]
-- Sanchez and Marzban, _All Models are Wrong_, ch. 31: [’_K_-Means’][amaw-31]
-- Sanchez and Marzban, _All Models are Wrong_, ch. 32: [‘Hierarchical Clustering’][amaw-32]
+- Sanchez and Marzban, ch. 4: [‘Principal Components Analysis’][amaw-4]
+- Sanchez and Marzban, ch. 30: [‘Clustering’][amaw-30]
+- Sanchez and Marzban, ch. 31: [’_K_-Means’][amaw-31]
+- Sanchez and Marzban, ch. 32: [‘Hierarchical Clustering’][amaw-32]
 
   More detailed chapters on the various methods covered in the James _et al._ reading. Those chapters are very well illustrated, not with R examples, with actual illustrations that explain the logic followed by the different methods and algorithms covered.
 
@@ -575,7 +589,7 @@ Optional:
 
 ## Optional
 
-- Breiman, [“Statistical Modeling: The Two Cultures”][breiman01] (_Statistical Science_, 2001)
+- Breiman, [‘Statistical Modeling: The Two Cultures’][breiman01] (_Statistical Science_, 2001)
 
 [breiman01]: https://doi.org/10.1214/ss/1009213726
 
