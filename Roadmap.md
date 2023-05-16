@@ -539,10 +539,8 @@ On going further with R:
   - Dictionary-Based Text Analysis (TF-IDF): https://youtu.be/wSIi2ZRKjaE
   - Text Networks: https://youtu.be/-2dBI2ULcQw
   - Topic Models: https://youtu.be/IUAHUEy1V0Q
-- [ ] Robinson
-- [ ] Silge
-
-Also mentioned in the slides, Savage on Bourdieu: https://www.youtube.com/watch?t=2229&v=EsUy3wV7O5A
+- [ ] David Robinson
+- [ ] [Julia Silge](https://www.youtube.com/@JuliaSilge/videos)
 
 ## Optional
 
@@ -556,6 +554,12 @@ Also mentioned in the slides, Savage on Bourdieu: https://www.youtube.com/watch?
 
 ---
 
-Number of links above:
-First or second author is male: 
-First or second author is female: 
+# P.S. links
+
+Links for the final email:
+
+- Hans Rosling
+- Confidence intervals
+- APC effects
+- Spotify playlist
+- Savage on Bourdieu: https://www.youtube.com/watch?t=2229&v=EsUy3wV7O5A
