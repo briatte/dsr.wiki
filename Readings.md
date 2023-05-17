@@ -753,7 +753,7 @@ Optional:
 
 - James _et al._, _[An Introduction to Statistical Learning][isl]_ (Springer, 2013), ch. 10: ‘Unsupervised Learning’
 
-  A one-chapter introduction to Principal Components Analysis (PCA) and clustering, from an excellent and seminal book that you [get for free online](https://www.statlearning.com/) (2nd edition, 2021). Each chapter comes with a notebook that shows the R code and examples featured in the chapter: here's the [notebook for chapter 12](https://hastie.su.domains/ISLR2/Labs/Rmarkdown_Notebooks/Ch12-unsup-lab.html), which used to be chapter 10 in the first edition (I will distribute the first edition chapter because it is a bit shorter).
+  A one-chapter introduction to Principal Components Analysis (PCA) and clustering, from an excellent, seminal book that you can [get for free online](https://www.statlearning.com/) (2nd edition, 2021). Each chapter comes with a notebook that shows the R code and examples featured in the chapter: here's the [notebook for chapter 12](https://hastie.su.domains/ISLR2/Labs/Rmarkdown_Notebooks/Ch12-unsup-lab.html), which used to be chapter 10 in the first edition (I will distribute the first edition chapter because it is a bit shorter). There is also a [translation of the code with the {`tidymodels`} package bundle](https://emilhvitfeldt.github.io/ISLR-tidymodels-labs/).
 
 [isl]: https://link.springer.com/book/10.1007/978-1-4614-7138-7
 
@@ -820,7 +820,7 @@ On text:
 
 On going further with R:
 
-- Baumer _et al._, _[Modern Data Science with R](https://mdsr-book.github.io/mdsr2e/) (2nd ed., CRC Press, 2021)
+- Baumer _et al._, _[Modern Data Science with R](https://mdsr-book.github.io/mdsr2e/)_ (2nd ed., CRC Press, 2021)
 
   Free to read online. A book that covers the same topics as the course, but pushes a bit deeper into each of them, with some bonus chapters on SQL databases, geospatial models and network data. If I had to recommend a single book to read after taking this course, it would likely be that one.
 
@@ -828,7 +828,7 @@ On going further with R:
 
   Free to read online. A book that covers many of the topics that we covered in class (Sessions 8, 9 and 11 especially), plus many more, all from a machine learning perspective. Very much recommended if you are curious about ML methods and algorithms.
 
-- Kuhn and Silge, [Tidy Modeling with R](https://www.tmwr.org/) (O'Reilly, 2023)
+- Kuhn and Silge, _[Tidy Modeling with R](https://www.tmwr.org/)_ (O'Reilly, 2023)
 
   A book that introduces the `{tidymodels}` package bundle, which allows to fit many statistical and machine learning models (as also shown through Julia Silge's excellent videos). Free to read online.
 
@@ -836,15 +836,17 @@ On going further with R:
 
 On text:
 
-- SICSS 2020, text analysis
-  - [An Introduction to Text Analysis](https://youtu.be/pLsC4UyzX_U)
-  - [Text Analysis Basics](https://youtu.be/TAlO-5NJB7I)
-  - [Dictionary-Based Text Analysis](https://youtu.be/wSIi2ZRKjaE) (covers TF-IDF)
-  - [Text Networks](https://youtu.be/-2dBI2ULcQw)
-  - [Topic Models](https://youtu.be/IUAHUEy1V0Q)
-- Julia Silge, [Topic modeling with R and tidy data principles](https://youtu.be/evTuL-RcRpc)
+- SICSS: [An Introduction to Text Analysis](https://youtu.be/pLsC4UyzX_U)
+- SICSS: [Text Analysis Basics](https://youtu.be/TAlO-5NJB7I)
+- SICSS: [Dictionary-Based Text Analysis](https://youtu.be/wSIi2ZRKjaE) (covers TF-IDF)
+- SICSS: [Text Networks](https://youtu.be/-2dBI2ULcQw)
+- SICSS: [Topic Models](https://youtu.be/IUAHUEy1V0Q)
 
-  Check [her other videos](https://www.youtube.com/@JuliaSilge/videos) too!
+  All videos above are from a short course offered by the Summer Institute in Computational Social Science, from which we got the ’R Boot Camp’ videos (by Chris Bail) from earlier in the course.
+
+- Silge: [Topic modeling with R and tidy data principles](https://youtu.be/evTuL-RcRpc)
+
+  One more excellent video by Julia Silge. Check [her other videos](https://www.youtube.com/@JuliaSilge/videos) too! I cannot recommend them enough.
 
 ## Optional
 
@@ -856,7 +858,7 @@ On text:
 - RStudio/Posit, [R Markdown](https://rmarkdown.rstudio.com/)
 - RStudio/Posit, [Quarto](https://quarto.org/)
 - [[Going with Python]]
-- [[Going with Bayesian]]
+- [[Going Bayesian]]
 
 ## Bonus: Learning more R
 
