@@ -4,7 +4,7 @@ __Introductions to the material:__ [Handbooks](#handbooks) · [Videos](#videos) 
 
 __Jump to a session:__ [1 (Software)](#1-software) · [2 (Workflow)](#2-workflow) · [3 (Data)](#3-data) · [4 (Visualization)](#4-visualization) · [5 (Description)](#5-description) · [6 (Association)](#6-association) · [7 (Correlation)](#7-correlation) · [8 (Regression)](#8-regression) · [9 (Nonlinearity)](#9-nonlinearity) · [10 (Surveys)](#10-surveys) · [11 (Classification)](#11-classification) · [12 (Extensions)](#12-extensions) · or use the sidebar → 
 
-__Special bonus sections:__ [Help with R](#bonus-help-with-r) · [R stuff in French](#bonus-r-stuff-in-french) · [SQL](#bonus-sql) · [Web scraping](#bonus-web-scraping) · [Learning more R](#bonus-learning-more-r) · [Keeping up with R](#bonus-keeping-up-with-r) · [Various things](#bonus-various-things)
+__Special bonus sections:__ [Help with R](#bonus-help-with-r) · [R stuff in French](#bonus-r-stuff-in-french) · [SQL](#bonus-sql) · [Web scraping](#bonus-web-scraping) · [Learning more R](#bonus-learning-more-r) · [Keeping up with R](#bonus-keeping-up-with-r) · [Varia](#bonus-various-things)
 
 __Work in progress:__
 
@@ -118,8 +118,15 @@ Some sessions will also recommend using [R cheatsheets](https://github.com/rstud
 
 ## Videos
 
-- Rosling, https://youtu.be/hVimVzgtD6w
-- Tierney, https://www.njtierney.com/post/2013/11/01/stats-for-journo/
+The videos for this session do not involve any R code.
+
+- Rosling, [The best stats you've ever seen](https://youtu.be/hVimVzgtD6w) (TED, 2007)
+
+  An inspirational video that you should definitely watch to understand why some people like me love stats (and plots). Rest in peace, Hans.
+
+- Tierney, [Statistics for Journalists](https://www.njtierney.com/post/2013/11/01/stats-for-journo/)
+
+  A 30-minute video that covers the absolute basics about ’stats and numbers’ — big and little numbers, surveys (and polls), averages, uncertainty, _p_-values, correlation and causation, rare events, risk, and more. Should be compulsory watching for every student (journalist, policymaker, expert) around the world.
 
 ## Bonus: Help with R
 
@@ -848,6 +855,6 @@ Just a bunch of extra stuff that was mentioned in class or in the emails, often 
 
 - Cohen, [What is life expectancy](https://www.youtube.com/watch?v=i8Fkr-1S6Ac)
 - Confidence intervals (NYT)
-- [APC effects](https://doi.org/10.1093/poq/nfab061)
+- [Age-Period-Cohort (APC) effects](https://doi.org/10.1093/poq/nfab061)
 
-P.S. [Spotify playlist](https://open.spotify.com/playlist/5fIdvhP7CWyBc8xz6iMBXh)
+P.S. Oh, and here's the [Spotify playlist](https://open.spotify.com/playlist/5fIdvhP7CWyBc8xz6iMBXh) for the course.
