@@ -113,7 +113,7 @@ Later in the course, we will continue with R handbooks, but will also refer to m
 [mcnamara19]: https://doi.org/10.1080/00031305.2018.1482784
 [mcnamara19-preprint]: https://arxiv.org/abs/1610.00985
 
-# 2 (Workflows)
+# 2 (Workflow)
 
 ## Handbooks
 
