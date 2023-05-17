@@ -64,8 +64,8 @@ Later in the course, we will continue with R handbooks, but will also refer to m
 - Pew Research Center, Methods 101
 - StatQuest
 - Visually Explained
-- Silge
-- Robinson
+- [David Robinson](https://www.youtube.com/user/safe4democracy/videos)
+- [Julia Silge](https://www.youtube.com/@JuliaSilge/videos)
 
 ## Optional
 
@@ -403,7 +403,7 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 
   This is a theory-only handbook, with no R code. I have successfully assigned it in other courses, and am giving it a try in this one. Read it if you have never studied association tests before, or if you need a refresher on how they work. The chapters are very short, to the point, and well illustrated.
 
-- Imai, _Quantitative Social Science_, ch. 7 -- ‘Uncertainty’
+- Imai, ch. 7: ‘Uncertainty’
 
   This chapter covers the same theoretical points as those above, and adds a bunch of useful examples with R code.
 
@@ -441,6 +441,10 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 
 [moderndive-5]: https://moderndive.com/5-regression.html
 
+- ...
+
+  ...
+
 ## Videos
 
 ...
@@ -464,17 +468,20 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 
 ## Videos
 
-- ~~Bail: [Linear models](https://youtu.be/Ql_vfdAec2Y)~~
-- El Khadir: [Linear Regression in 2 Minutes][vexpl]
+<!-- - ~~Bail: [Linear models](https://youtu.be/Ql_vfdAec2Y)~~ -->
 
-  From the Visually Explained YouTube channel. Start with this. Uses ML language.
+- El Khadir: [Linear Regression in 2 Minutes][vexpl-ols]
+
+  From the _Visually Explained_ YouTube channel, which is more focused on machine learning than statistics, hence the language used in the video (e.g. ‘features’ instead of ‘variables’). Ignore the language: start with this, to get the ‘geometry’ behind linear regression.
 
 - Rooduijn _et al._, Inferential Statistics Module 3: [‘Simple regression’][rooduijn-i3]
 - Rooduijn _et al._, Inferential Statistics Module 4: [‘Multiple regression’][rooduijn-i4]
 
+  These modules cover simple regression, with a single predictor (independent variable), and multiple regression, with multiple ones. They cover all the basics you need to know (outside of the R code) on the topic.
+
 [rooduijn-i3]: https://www.youtube.com/playlist?list=PLyLpEs0x9BnmZFXpKpWgEUMmu1Fv-n_O9
 [rooduijn-i4]: https://www.youtube.com/playlist?list=PLyLpEs0x9BnnDik99xLBH1yxkUCL4E7jk
-[vexpl]: https://youtu.be/CtsRRUddV2s
+[vexpl-ols]: https://youtu.be/CtsRRUddV2s
 
 ## Optional
 
@@ -484,7 +491,7 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 
 - Gelman et al. _[Regression and Other Stories](https://avehtari.github.io/ROS-Examples/)_ (Cambridge University Press, 2020)
 
-  Everything that we do in this course is done through Frequentist inference, but this book will show you that there is another way to think statistically: go through it for an introduction to Bayesian reasoning and inference, an advanced topic on which there is a [dedicated pge on the course wiki](https://github.com/briatte/dsr/wiki/Going-Bayesian).
+  Everything that we do in this course is done through _frequentist_ inference, but this book will show you that there is another way to think statistically: go through it for an introduction to _Bayesian_ reasoning and inference, an advanced topic on which there is a [dedicated page on the course wiki](https://github.com/briatte/dsr/wiki/Going-Bayesian).
 
 - Hanck _et al._, ch. 4: [‘Linear Regression with One Regressor’][hanck-4]
 - Hanck _et al._, ch. 6: [‘Regression Models with Multiple Regressors’][hanck-6]
@@ -494,11 +501,11 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 [hanck-6]: https://www.econometrics-with-r.org/6-rmwmr.html
 [hanck-9]: https://www.econometrics-with-r.org/9-asbomr.html
 
-  This handbook covers a bit more ground, and also comes with coded examples. Chapter 9 is particularly useful to understand regression diagnostics.
+  This handbook covers a bit more ground, and also comes with coded examples. Chapter 9 is particularly useful to understand regression diagnostics. I recommend checking the handbook if you are also taking econometrics, and/or are interested in more advanced modelling than what we manage to do in class.
 
 - Healy, ch. 7: [‘Work with models’][healy-7]
 
-  This chapter shows how to use the `{broom}` package to manipulate model results. You should, however, be able to get the same ideas from the code used in our last session.
+  This chapter shows how to use the `{broom}` package to manipulate model results, as we do in class.
 
 [healy-7]: https://socviz.co/modeling.html
 
@@ -535,11 +542,12 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 
 - Wickham _et al._, [‘Visualizing Statistical Models’][wickham15] (_Statistical Analysis and Data Mining_, 2015)
 
-  [Preprint available.][wickham15-preprint] A paper on how to visualize models, and why doing so is crucial. The transition [from tables to graphs][kastellec-leoni07] is still very much an ongoing process in academic research.
+  [Preprint available.][wickham15-preprint] A paper on how to visualize models, and why doing so is crucial. The transition [from tables to graphs][kastellec-leoni07] is still very much an ongoing process in academic research, and R is [helping with that][dotwhisker].
 
 [wickham15]: https://vita.had.co.nz/papers/model-vis.html
 [wickham15-preprint]: https://doi.org/10.1002/sam.11271
 [kastellec-leoni07]: https://doi.org/10.1017/S1537592707072209
+[dotwhisker]: https://fsolt.org/dotwhisker/articles/kl2007_examples.html
 
 # 9 (Nonlinearity)
 
@@ -720,14 +728,17 @@ On going further with R:
 
 ## Videos
 
+On text:
+
 - SICSS 2020, text analysis
-  - An Introduction to Text Analysis: https://youtu.be/pLsC4UyzX_U
-  - Text Analysis Basics: https://youtu.be/TAlO-5NJB7I
-  - Dictionary-Based Text Analysis (TF-IDF): https://youtu.be/wSIi2ZRKjaE
-  - Text Networks: https://youtu.be/-2dBI2ULcQw
-  - Topic Models: https://youtu.be/IUAHUEy1V0Q
-- David Robinson
-- [Julia Silge](https://www.youtube.com/@JuliaSilge/videos)
+  - [An Introduction to Text Analysis](https://youtu.be/pLsC4UyzX_U)
+  - [Text Analysis Basics](https://youtu.be/TAlO-5NJB7I)
+  - [Dictionary-Based Text Analysis](https://youtu.be/wSIi2ZRKjaE) (covers TF-IDF)
+  - [Text Networks](https://youtu.be/-2dBI2ULcQw)
+  - [Topic Models](https://youtu.be/IUAHUEy1V0Q)
+- Julia Silge, [Topic modeling with R and tidy data principles](https://youtu.be/evTuL-RcRpc)
+
+  Check [her other videos](https://www.youtube.com/@JuliaSilge/videos) too!
 
 ## Optional
 
@@ -741,12 +752,27 @@ On going further with R:
 - [[Going with Python]]
 - [[Going with Bayesian]]
 
----
+## Bonus: Learning R autonomously
 
-# P.S. links
+Interested in learning more R by self-teaching it to yourself? Try this:
 
-Links for the final email:
+- For very focused/specific learning, head over to [GitHub](https://github.com/), which I mentioned in class, and search for example R code using specific packages. The trick is to use the [`language:r`](https://github.com/search?q=language%3Ar) search term.
+- A trick that some of you discovered during the course is to use either [Stack Overflow](https://stackoverflow.com/) or [Cross Validated](https://stats.stackexchange.com/) to find answers to common (or not so common) questions about R and statistics.
 
-- Confidence intervals
-- APC effects
-- Spotify playlist
+## Bonus: Keeping up with R
+
+Interested in following R news outside of a classroom environment? Try the following:
+
+- The [R Weekly](https://rweekly.org/) and [R Views](https://rviews.rstudio.com/) blogs offer an easy way to hear about new R packages and tutorials.
+- R users hold annual conferences: see [rstudio::conf](https://www.rstudio.com/tags/rstudioconf/), now [posit::conf](https://posit.co/conference/), and regional [useR](https://www.r-project.org/conferences/) meetings.
+- Twitter has a popular [`#rstats` hashtag](https://twitter.com/search?q=%23rstats) to identify R content.
+
+## Bonus: Various things
+
+Just a bunch of extra stuff that was mentioned in class or in the emails, often more than once:
+
+- Cohen, [What is life expectancy](https://www.youtube.com/watch?v=i8Fkr-1S6Ac)
+- Confidence intervals (NYT)
+- [APC effects](https://doi.org/10.1093/poq/nfab061)
+
+P.S. [Spotify playlist](https://open.spotify.com/playlist/5fIdvhP7CWyBc8xz6iMBXh)
