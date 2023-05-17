@@ -1,4 +1,10 @@
-__Work in progress.__ All readings, videos and recommended resources, as a single page. Those are sent, with comments, through course emails. I didn't find the time to write a short reading list, so I wrote a long one.
+Below are all course readings, videos and other recommended resources, as a single page. Those are sent, with comments, through course emails. I didn't find the time to write a short reading list, so I wrote a long one.
+
+__Introductions to the material:__ [Handbooks](#handbooks) · [Videos](#videos) · [Optional](#optional)
+
+__Jump to a session:__ [1](#1-software) · [2](#2-workflow) · [3](#3-data) · [4](#4-visualization) · [5](#5-description) · [6](#6-association) · [7](#7-correlation) · [8](#8-regression) · [9](#9-nonlinearity) · [10](#10-surveys) · [11](#11-classification) · [12](#12-extensions)
+
+__Work in progress:__
 
 - [ ] Complete -- see https://github.com/briatte/dsr/issues/14
 - [ ] List all material mentioned in emails and slides
