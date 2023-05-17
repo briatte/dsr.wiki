@@ -4,7 +4,7 @@ __Introductions to the material:__ [Handbooks](#handbooks) · [Videos](#videos) 
 
 __Jump to a session:__ [1 (Software)](#1-software) · [2 (Workflow)](#2-workflow) · [3 (Data)](#3-data) · [4 (Visualization)](#4-visualization) · [5 (Description)](#5-description) · [6 (Association)](#6-association) · [7 (Correlation)](#7-correlation) · [8 (Regression)](#8-regression) · [9 (Nonlinearity)](#9-nonlinearity) · [10 (Surveys)](#10-surveys) · [11 (Classification)](#11-classification) · [12 (Extensions)](#12-extensions) · or use the sidebar → 
 
-__Special bonus sections:__ [SQL](#bonus-sql) · [Web scraping](#bonus-web-scraping) · [Learning R autonomously](#bonus-learning-R-autonomously) · [Keeping up with R](#bonus-keeping-up-with-r) · [Various things](#bonus-various-things)
+__Special bonus sections:__ [Help with R](#bonus-help-with-r) · [R stuff in French](#bonus-r-stuff-in-french) · [SQL](#bonus-sql) · [Web scraping](#bonus-web-scraping) · [Learning more R](#bonus-learning-more-r) · [Keeping up with R](#bonus-keeping-up-with-r) · [Various things](#bonus-various-things)
 
 __Work in progress:__
 
@@ -121,11 +121,19 @@ Some sessions will also recommend using [R cheatsheets](https://github.com/rstud
 - Rosling, https://youtu.be/hVimVzgtD6w
 - Tierney, https://www.njtierney.com/post/2013/11/01/stats-for-journo/
 
+## Bonus: Help with R
+
+I predict that there will be a point where the course material will feel like it does not provide the right answer to your questions on how to use R to do specific things. When you reach that point, do the following:
+
+- Check the course material, again. The [readings](https://github.com/briatte/dsr/wiki/readings) cover a _lot_ of use cases.
+- If your question is about a specific function or package, check the R help pages, or possibly the package vignettes.
+- Google searches will often lead you to [Stack Overflow](https://stackoverflow.com/), where many users have asked R-related questions.
+
+## Bonus: R stuff in French
+
+This course is 100% in English, but its wiki has a page with [stuff in French](https://github.com/briatte/dsr/wiki/Stuff-in-French). The [Rzine](https://rzine.fr/publication/) website also links to resources in other languages, like Spanish.
+
 ## Optional
-
-- [[Stuff in French]]
-
-  ...
 
 - McCullough and Yalta, [‘Spreadsheets in the Cloud – Not Ready Yet’][mccullough-yalta13] (_Journal of Statistical Software_, 2013)
 
@@ -806,12 +814,19 @@ On text:
 - [[Going with Python]]
 - [[Going with Bayesian]]
 
-## Bonus: Learning R autonomously
+## Bonus: Learning more R
 
-Interested in learning more R by self-teaching it to yourself? Try this:
+Interested in learning more R, either through courses or by self-teaching it to yourself? Try this:
 
-- For very focused/specific learning, head over to [GitHub](https://github.com/), which I mentioned in class, and search for example R code using specific packages. The trick is to use the [`language:r`](https://github.com/search?q=language%3Ar) search term.
-- A trick that some of you discovered during the course is to use either [Stack Overflow](https://stackoverflow.com/) or [Cross Validated](https://stats.stackexchange.com/) to find answers to common (or not so common) questions about R and statistics.
+- If your university course catalogue does not have something on offer, the Summer Institute in Computational Social Science ([SICSS](https://sicss.io/)) offers R training through summer schools. This is one efficient way to continue learning data science in the near future, especially if you are interested in scientific research (similar workshops exist in the context of scientific conferences).
+
+- There are lots of online courses that use R to teach data science or quantitative methods applied to various disciplines. For a list of examples, go to the course wiki and check the [other similar courses](https://github.com/briatte/dsr/wiki/elsewhere) listed there. Many of them have detailed examples and lecture notes.
+
+- Additional online data science course are offered through commercial providers, which can deliver course completion certificates. Take a look, for instance, at the [Google Data Analytics course at Coursera](https://www.coursera.org/professional-certificates/google-data-analytics), and at Jeff Leek's Advanced Data Science course, formerly offered [at DataCamp](http://jtleek.com/advdatasci/), now offered [at Coursera](https://www.coursera.org/specializations/data-science-foundations-r).
+
+- A trick that some of you discovered during the course is to use either [Stack Overflow](https://stackoverflow.com/) or [Cross Validated](https://stats.stackexchange.com/) to find answers to common (or not so common) questions about R and statistics. R-specific questions, or questions will come with the `r` tag.
+
+- For very focused/specific learning, and if you are comfortable with code, head over to [GitHub](https://github.com/), which I mentioned in class, and search for example R code using specific packages. The trick is to use the [`language:r`](https://github.com/search?q=language%3Ar) search term.
 
 ## Bonus: Keeping up with R
 
