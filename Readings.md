@@ -399,6 +399,15 @@ Last, note that there is also an entire [‘Visualize’](https://r4ds.hadley.nz
 
 [ggplot2-book]: https://ggplot2-book.org/
 
+- Wickham _et al._, [‘Visualizing Statistical Models’][wickham15] (_Statistical Analysis and Data Mining_, 2015)
+
+  [Preprint available.][wickham15-preprint] A paper on how to visualize various kinds of models, and why doing so is crucial. The transition [from tables to graphs][kastellec-leoni07] is still very much an ongoing process in academic research, and R is [helping with that][dotwhisker].
+
+[wickham15]: https://doi.org/10.1002/sam.11271
+[wickham15-preprint]: https://vita.had.co.nz/papers/model-vis.html
+[kastellec-leoni07]: https://doi.org/10.1017/S1537592707072209
+[dotwhisker]: https://fsolt.org/dotwhisker/articles/kl2007_examples.html
+
 - Wilke, _[Fundamentals of Data Visualization][wilke]_ (O'Reilly, ####)
 
 [wilke]: https://clauswilke.com/dataviz/
@@ -538,7 +547,6 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 - Imai, _Quantitative Social Science_, ch. 4: ‘Prediction’
 - (???) Ismay and Kim, ch. 6: [‘Multiple regression’][moderndive-6]
 - (???) Ismay and Kim, ch. 10: [‘Inference for regression’][moderndive-10]
-- (???) Rodrigues, ch. 6: [‘Statistical models’](https://modern-rstats.eu/statistical-models.html)
 
 [moderndive-6]: https://moderndive.com/6-multiple-regression.html
 [moderndive-10]: https://moderndive.com/10-inference-for-regression.html
@@ -592,6 +600,12 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 
 [kam-franzese07]: https://www.press.umich.edu//206920
 
+- Rodrigues, ch. 6: [‘Statistical models’][mrt-6]
+
+  This chapter covers more than just linear regression: it also mentions other models (in Section 6.7), and provides a brief overview of regularization in [Section 6.8](https://modern-rstats.eu/statistical-models.html#hyper-parameters), and cross-validation in [Section 6.9](https://modern-rstats.eu/statistical-models.html#training-validating-and-testing-models). Read those parts if you are interested in statistical and machine learning.
+
+[mrt-6]: https://modern-rstats.eu/statistical-models.html
+
 - Sanchez and Marzban, ch. 5: [‘Linear regression’][amaw-5]
 
   This reading clearly shows what the intuition behind linear regression is, and also gives you its mathematical foundations in matrix algebra and a few equations. Skip those if you find them too challenging, and focus on the geometrical insights, which are perfectly understandable on their own.
@@ -616,15 +630,6 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
   A screencast video that shows how to perform regression within a machine learning workflow, using XGBoost (eXtreme Gradient Boosting). Watch this if you are curious about machine learning, which is performed here with functions from the `{tidymodels}` package bundle.
 
 [silge-xgboost]: https://youtu.be/OMn1WCNufo8
-
-- Wickham _et al._, [‘Visualizing Statistical Models’][wickham15] (_Statistical Analysis and Data Mining_, 2015)
-
-  [Preprint available.][wickham15-preprint] A paper on how to visualize models, and why doing so is crucial. The transition [from tables to graphs][kastellec-leoni07] is still very much an ongoing process in academic research, and R is [helping with that][dotwhisker].
-
-[wickham15]: https://vita.had.co.nz/papers/model-vis.html
-[wickham15-preprint]: https://doi.org/10.1002/sam.11271
-[kastellec-leoni07]: https://doi.org/10.1017/S1537592707072209
-[dotwhisker]: https://fsolt.org/dotwhisker/articles/kl2007_examples.html
 
 # 9 (Nonlinearity)
 
@@ -651,6 +656,10 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 ...
 
 ## Optional
+
+- Boehmke and Greenwell, _Hands-On Machine Learning with R_ (CRC Press, 2020), ch. 5: [‘Logistic regression’](https://bradleyboehmke.github.io/HOML/logistic-regression.html)
+
+  As the title indicates, this chapter comes from a machine learning book, which means that the vocabulary used will be a bit different than what we have used in class so far. The text will still make sense, at least up to Section 5.5 (and read beyond that section if you are interested in the general logic of machine learning, which we will talk about again later on in the course).
 
 - Sanchez and Marzban, ch. 25: [‘Logistic regression’][amaw-25]
 
@@ -744,9 +753,9 @@ Optional:
 
 - James _et al._, _[An Introduction to Statistical Learning][isl]_ (Springer, 2013), ch. 10: ‘Unsupervised Learning’
 
-  A one-chapter introduction to Principal Components Analysis (PCA) and clustering.
+  A one-chapter introduction to Principal Components Analysis (PCA) and clustering, from an excellent and seminal book that you [get for free online](https://www.statlearning.com/) (2nd edition, 2021). Each chapter comes with a notebook that shows the R code and examples featured in the chapter: here's the [notebook for chapter 12](https://hastie.su.domains/ISLR2/Labs/Rmarkdown_Notebooks/Ch12-unsup-lab.html), which used to be chapter 10 in the first edition (I will distribute the first edition chapter because it is a bit shorter).
 
-[isl]: https://www.springer.com/de/book/9781461471370
+[isl]: https://link.springer.com/book/10.1007/978-1-4614-7138-7
 
 - Sanchez and Marzban, ch. 4: [‘Principal Components Analysis’][amaw-4]
 - Sanchez and Marzban, ch. 30: [‘Clustering’][amaw-30]
@@ -813,7 +822,11 @@ On going further with R:
 
 - Baumer _et al._, _[Modern Data Science with R](https://mdsr-book.github.io/mdsr2e/) (2nd ed., CRC Press, 2021)
 
-  A book that covers the same topics as the course, but pushes a bit deeper into each of them, with some bonus chapters on SQL databases, geospatial models and network data. If I had to recommend a single book to read after taking this course, it would likely be that one.
+  Free to read online. A book that covers the same topics as the course, but pushes a bit deeper into each of them, with some bonus chapters on SQL databases, geospatial models and network data. If I had to recommend a single book to read after taking this course, it would likely be that one.
+
+- Boehmke and Greenwell, _Hands-On Machine Learning with R_ (CRC Press, 2020)
+
+  Free to read online. A book that covers many of the topics that we covered in class (Sessions 8, 9 and 11 especially), plus many more, all from a machine learning perspective. Very much recommended if you are curious about ML methods and algorithms.
 
 - Kuhn and Silge, [Tidy Modeling with R](https://www.tmwr.org/) (O'Reilly, 2023)
 
