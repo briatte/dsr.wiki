@@ -45,7 +45,7 @@ Remember that when building/plotting stuff.
 
 Recommended:
 
-* Nick J. Tierney, "[Getting your head around numbers and stats](http://www.njtierney.com/statistics/teaching/2013/11/01/statistics-for-journalists/)" (for basic stats)
+* Nick J. Tierney, "[Getting your head around numbers and stats](http://www.njtierney.com/statistics/teaching/2013/11/01/statistics-for-journalists/)" (for basic stats) ([new link](https://www.njtierney.com/post/2013/11/01/stats-for-journo/), assigned to Session 1)
 * Edward R. Tufte (for all dataviz rules)
 
 # Claims
