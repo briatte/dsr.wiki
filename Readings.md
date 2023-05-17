@@ -623,21 +623,21 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 
 ## Handbooks
 
-- Zimmer _et al._, [Tidy Survey Book][zimmer] (forthcoming)
+- Zimmer _et al._, _[Tidy Survey Book][zimmer]_ (forthcoming)
 
-  An online handbook on survey analysis with the `{survey}` and `{srvyr}` packages. Not yet finished, but already very helpful in its currnt form.
+  An online handbook on survey analysis with the `{survey}` and `{srvyr}` packages. Not yet finished, but already very helpful in its current form.
 
 [zimmer]: https://tidy-survey-r.github.io/tidy-survey-book/
 
 - Fugard, _Using R for Social Research_, ch. 9: [‘Complex surveys’][fugard-9] (2022)
 
-  A tutorial turned into an online book. The rest of the book is also excellent.
+  A tutorial that got turned into an online book. The rest of the chapters are also very good, but this one is remarkably clear on how to use survey weights properly.
 
 [fugard-9]: https://inductivestep.github.io/R-notes/complex-surveys.html
 
 - Vegetti
 
-  Actually a tutorial.
+  A tutorial.
 
 ## Videos
 
