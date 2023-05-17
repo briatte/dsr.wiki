@@ -2,7 +2,9 @@ Below are all course readings, videos and other recommended resources, as a sing
 
 __Introductions to the material:__ [Handbooks](#handbooks) · [Videos](#videos) · [Optional](#optional)
 
-__Jump to a session:__ [1 (Software)](#1-software) · [2 (Workflow)](#2-workflow) · [3 (Data)](#3-data) · [4 (Visualization)](#4-visualization) · [5 (Description)](#5-description) · [6 (Association)](#6-association) · [7 (Correlation)](#7-correlation) · [8 (Regression)](#8-regression) · [9 (Nonlinearity)](#9-nonlinearity) · [10 (Surveys)](#10-surveys) · [11 (Classification)](#11-classification) · [12 (Extensions)](#12-extensions) (or use the sidebar on the right!)
+__Jump to a session:__ [1 (Software)](#1-software) · [2 (Workflow)](#2-workflow) · [3 (Data)](#3-data) · [4 (Visualization)](#4-visualization) · [5 (Description)](#5-description) · [6 (Association)](#6-association) · [7 (Correlation)](#7-correlation) · [8 (Regression)](#8-regression) · [9 (Nonlinearity)](#9-nonlinearity) · [10 (Surveys)](#10-surveys) · [11 (Classification)](#11-classification) · [12 (Extensions)](#12-extensions) · or use the sidebar → 
+
+__Special bonus sections:__ [SQL](#bonus-sql) · [Keeping up with R](#bonus-keeping-up-with-r) · [Learning R autonomously](#bonus-learning-R-autonomously) · [Various things](#bonus-various-things)
 
 __Work in progress:__
 
@@ -69,7 +71,10 @@ Later in the course, we will continue with R handbooks, but will also refer to m
 
 ## Optional
 
-- [R cheatsheets](https://github.com/rstudio/cheatsheets) (currently in their own section)
+Each session has a list of optional resources that will often go further than what we covered in class.
+
+Some sessions also recommend using [R cheatsheets](https://github.com/rstudio/cheatsheets).
+
 - [[Stuff in French]]
 - Many more helpful resources, in multiple languages, are listed on the [Rzine](https://rzine.fr/publication/) website.
 - For a session on time series (suggested by Kim):
@@ -146,8 +151,6 @@ Optional:
 - [The multiple syntaxes of R](https://github.com/rstudio/cheatsheets/raw/main/syntax.pdf)
 
 ## Optional
-
-- (???) Cheatsheets
 
 - [StackOverflow](https://stackoverflow.com/questions/tagged/r).
 
