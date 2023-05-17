@@ -534,7 +534,7 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 [wickham15-preprint]: https://doi.org/10.1002/sam.11271
 [kastellec-leoni07]: https://doi.org/10.1017/S1537592707072209
 
-# Week 9 (nonlinearity)
+# 9 (Nonlinearity)
 
 ## Handbooks
 
@@ -574,8 +574,8 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 
 ## Videos
 
-- [x] Open University, [Opinion polls in a nutshell](https://www.youtube.com/playlist?list=PLhQpDGfX5e7DKIcSVHcrk3R3YuH7dmtxo), 2015
-- [x] Pew Research Center, [Survey Basics](https://www.pewresearch.org/topic/methodological-research/survey-basics/), 2018-2019
+- Open University, [Opinion polls in a nutshell](https://www.youtube.com/playlist?list=PLhQpDGfX5e7DKIcSVHcrk3R3YuH7dmtxo), 2015
+- Pew Research Center, [Survey Basics](https://www.pewresearch.org/topic/methodological-research/survey-basics/), 2018-2019
   - [Can we still trust polls?](https://www.pewresearch.org/fact-tank/2018/05/14/can-we-still-trust-polls/)
   - [Methods 101: How is polling done around the world?](https://www.pewresearch.org/methods/2019/07/16/video-how-is-polling-done-around-the-world/)
   - [Methods 101: Random Sampling](https://www.pewresearch.org/methods/2017/05/12/methods-101-video-random-sampling/)
