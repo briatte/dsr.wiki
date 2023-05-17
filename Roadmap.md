@@ -17,6 +17,10 @@ All readings, videos and recommended resources, as a single page. Those are sent
 [ids-2]: https://rafalab.dfci.harvard.edu/dsbook/r-basics.html
 [mrt-1]: https://modern-rstats.eu/getting-to-know-rstudio.html
 
+## Videos
+
+- Hans Rosling, https://youtu.be/hVimVzgtD6w
+
 ## Optional
 
 - McCullough and Yalta, [‘Spreadsheets in the Cloud – Not Ready Yet’][mccullough-yalta13] (_Journal of Statistical Software_, 2013)
@@ -585,6 +589,7 @@ Optional:
 ## Videos
 
 - Pew Research Center, [Methods 101: What is machine learning, and how does it work?](https://www.pewresearch.org/methods/2020/06/04/video-what-is-machine-learning-and-how-does-it-work/), 2020
+- Savage on Bourdieu: https://www.youtube.com/watch?t=2229&v=EsUy3wV7O5A
 - Josh Starmer, [StatQuest videos on PCA et al.](https://www.youtube.com/c/joshstarmer/search?query=pca)
 - [Visually Explained](https://www.youtube.com/@VisuallyExplained/videos)
   - [Principal Component Analysis (PCA)](https://www.youtube.com/watch?v=FD4DeN81ODY) (in 6 minutes)
@@ -662,8 +667,6 @@ On going further with R:
 
 Links for the final email:
 
-- Hans Rosling
 - Confidence intervals
 - APC effects
 - Spotify playlist
-- Savage on Bourdieu: https://www.youtube.com/watch?t=2229&v=EsUy3wV7O5A
