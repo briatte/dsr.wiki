@@ -125,9 +125,15 @@ Some sessions will also recommend using [R cheatsheets](https://github.com/rstud
 
 I predict that there will be a point where the course material will feel like it does not provide the right answer to your questions on how to use R to do specific things. When you reach that point, do the following:
 
-- Check the course material, again. The [readings](https://github.com/briatte/dsr/wiki/readings) cover a _lot_ of use cases.
-- If your question is about a specific function or package, check the R help pages, or possibly the package vignettes.
-- Google searches will often lead you to [Stack Overflow](https://stackoverflow.com/), where many users have asked R-related questions.
+- Check the course material, again.
+
+  The code provided in each session covers a lot of use cases, and the [readings](https://github.com/briatte/dsr/wiki/readings) also cover a _lot_ of ground. Also note that you can search the entire course by keyword online on GitHub ([example search](https://github.com/search?q=repo%3Abriatte%2Fdsr+AND+%28merge+OR+join+OR+inner_join%29&type=code)).
+
+- If your question is about a specific function or package, check the [R help pages](https://www.r-project.org/help.html).
+
+  The help pages are very technical: they have to cover all function arguments, and might be overwhelming, which is why it might be best in many cases to look for package vignettes. Go, for instance, to the [{tidyverse}](https://www.tidyverse.org/) website, and check the [‘Get started’](https://dplyr.tidyverse.org/articles/dplyr.html) page for the `{dplyr}` package.
+
+- Google searches will often lead you to [Stack Overflow](https://stackoverflow.com/), where many users have asked [R-related questions](https://stackoverflow.com/questions/tagged/r).
 
 ## Bonus: R stuff in French
 
