@@ -3,7 +3,7 @@ All readings, videos and recommended resources, as a single page. Those are sent
 - [ ] Move some of the `README` recap notes to here.
 - [ ] Complete; see [[Readings]] and https://github.com/briatte/dsr/issues/14
 
-# Week 1 (Software)
+# 1 (Software)
 
 ## Handbooks
 
@@ -32,7 +32,7 @@ All readings, videos and recommended resources, as a single page. Those are sent
 [mcnamara19]: https://doi.org/10.1080/00031305.2018.1482784
 [mcnamara19-preprint]: https://arxiv.org/abs/1610.00985
 
-# Week 2 (Workflows)
+# 2 (Workflows)
 
 ## Handbooks
 
@@ -72,9 +72,7 @@ Optional:
 
   [CrossValidated](https://stats.stackexchange.com/unanswered), but better to use e.g. Statology.
 
-# Week 3 (Data)
-
-- Mostly `{tidyverse}`.
+# 3 (Data)
 
 ## Handbooks
 
@@ -175,9 +173,7 @@ Special section for those of you who need to understand how to use SQL within R!
 [baumer-16]: https://mdsr-book.github.io/mdsr2e/ch-sql2.html
 [rstudio-db]: https://solutions.posit.co/connections/db/
 
-# Week 4 (Visualization)
-
-- Mostly `{ggplot2}`.
+# 4 (Visualization)
 
 ## Handbooks
 
@@ -230,9 +226,11 @@ Last, note that there is also an entire [‘Visualize’](https://r4ds.hadley.nz
 
 [chang23]: https://r-graphics.org/
 
-- Munzner, _[BOOK TITLE]_ (##, ####)
+- Munzner, _[BOOK TITLE][munzner]_ (##, ####)
 
-- Tufte, VDQI
+[munzner]: /
+
+- Tufte, _VDQI_ (##, ####)
 
   A beautiful treaty on data visualization. The kind of book that you will make you fall in love with a topic, and that you will keep mentioning over the years on every possible occasion.
 
@@ -252,7 +250,7 @@ Last, note that there is also an entire [‘Visualize’](https://r4ds.hadley.nz
 
 [wilke]: https://clauswilke.com/dataviz/
 
-# Week 5 (Description)
+# 5 (Description)
 
 ## Handbooks
 
@@ -313,7 +311,7 @@ At that stage, however, I also want to introduce another handbook, Llaudet and I
 [moderndive-8]: https://moderndive.com/8-confidence-intervals.html
 [moderndive-b]: https://moderndive.com/B-appendixB.html
 
-# Week 6 (Association)
+# 6 (Association)
 
 ## Handbooks
 
@@ -352,10 +350,7 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 
 [moderndive-9]: https://moderndive.com/9-hypothesis-testing.html
 
-# Week 7 (Correlation)
-
-- Quick coverage of linear correlation
-- Intuitive exploration of simple linear _regression_
+# 7 (Correlation)
 
 ## Handbooks
 
@@ -366,11 +361,14 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 [moderndive-5]: https://moderndive.com/5-regression.html
 
 ## Videos
+
+...
+
 ## Optional
 
-# Week 8 (Regression)
+...
 
-- Model manipulation with the `{broom}` package.
+# 8 (Regression)
 
 ## Handbooks
 
@@ -465,7 +463,13 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 # Week 9 (nonlinearity)
 
 ## Handbooks
+
+...
+
 ## Videos
+
+...
+
 ## Optional
 
 - Sanchez and Marzban, ch. 25: [‘Logistic regression’][amaw-25]
@@ -474,7 +478,7 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 
 [amaw-25]: https://allmodelsarewrong.github.io/logistic.html
 
-# Week 10 (Surveys)
+# 10 (Surveys)
 
 ## Handbooks
 
@@ -528,7 +532,7 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 [mcnamara-horton18]: https://doi.org/10.1080/00031305.2017.1356375
 [mcnamara-horton18-preprint]: https://arxiv.org/abs/1610.00985
 
-# Week 11 (Classification)
+# 11 (Classification)
 
 - PCA/MCA: `{explor}` (mentioned in slides, not used in class)
 
@@ -580,12 +584,12 @@ Optional:
 
 ## Videos
 
-- [x] Pew Research Center, [Methods 101: What is machine learning, and how does it work?](https://www.pewresearch.org/methods/2020/06/04/video-what-is-machine-learning-and-how-does-it-work/), 2020
-- [x] Josh Starmer, [StatQuest videos on PCA et al.](https://www.youtube.com/c/joshstarmer/search?query=pca)
-- [x] [Visually Explained](https://www.youtube.com/@VisuallyExplained/videos)
+- Pew Research Center, [Methods 101: What is machine learning, and how does it work?](https://www.pewresearch.org/methods/2020/06/04/video-what-is-machine-learning-and-how-does-it-work/), 2020
+- Josh Starmer, [StatQuest videos on PCA et al.](https://www.youtube.com/c/joshstarmer/search?query=pca)
+- [Visually Explained](https://www.youtube.com/@VisuallyExplained/videos)
   - [Principal Component Analysis (PCA)](https://www.youtube.com/watch?v=FD4DeN81ODY) (in 6 minutes)
   - [Support Vector Machine (SVM) in 2 minutes](https://www.youtube.com/watch?v=_YPScrckx28)
-- [x] Silge, [Dimensionality reduction of UN voting patterns](https://youtu.be/ZByO3D7faPs) ([blog post](https://juliasilge.com/blog/un-voting/))
+- Silge, [Dimensionality reduction of UN voting patterns](https://youtu.be/ZByO3D7faPs) ([blog post](https://juliasilge.com/blog/un-voting/))
 
 ## Optional
 
@@ -595,16 +599,11 @@ Optional:
 
 - Conlen and Hohman, _[The Beginner's Guide to Dimensionality Reduction][conlen-hohman]_ (2018)
 
-  Online guide, cited in the slides.
+  A visual explanation of the topic. Cited in the slides.
 
 [conlen-hohman]: https://dimensionality-reduction-293e465c2a3443e8941b016d.vercel.app/
 
-# Week 12 (Extensions)
-
-- maps: `{sf}`, `{sfdep}` (mentioned in slides, not used in class)
-- text: `{tidytext}`
-- text,  mentioned in slides, not used in class: `{quanteda}`, `{topicmodels}`, `{stm}`
-- extra stuff, e.g. Git/GitHub, R Markdown, Quarto
+# 12 (Extensions)
 
 ## Handbooks
 
@@ -638,14 +637,14 @@ On going further with R:
 
 ## Videos
 
-- [x] SCISS 2020, text analysis (Week 12)
+- SICSS 2020, text analysis
   - An Introduction to Text Analysis: https://youtu.be/pLsC4UyzX_U
   - Text Analysis Basics: https://youtu.be/TAlO-5NJB7I
   - Dictionary-Based Text Analysis (TF-IDF): https://youtu.be/wSIi2ZRKjaE
   - Text Networks: https://youtu.be/-2dBI2ULcQw
   - Topic Models: https://youtu.be/IUAHUEy1V0Q
-- [ ] David Robinson
-- [ ] [Julia Silge](https://www.youtube.com/@JuliaSilge/videos)
+- David Robinson
+- [Julia Silge](https://www.youtube.com/@JuliaSilge/videos)
 
 ## Optional
 
