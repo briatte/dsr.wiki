@@ -665,6 +665,7 @@ Optional:
   - [Principal Component Analysis (PCA)](https://www.youtube.com/watch?v=FD4DeN81ODY) (in 6 minutes)
   - [Support Vector Machine (SVM) in 2 minutes](https://www.youtube.com/watch?v=_YPScrckx28)
 - Silge, [Dimensionality reduction of UN voting patterns](https://youtu.be/ZByO3D7faPs) ([blog post](https://juliasilge.com/blog/un-voting/))
+- Hastie et al. ISL: https://www.dataschool.io/15-hours-of-expert-machine-learning-videos/
 
 ## Optional
 
