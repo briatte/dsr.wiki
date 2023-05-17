@@ -89,7 +89,8 @@ Later in the course, we will continue with R handbooks, but will also refer to m
 
 ## Videos
 
-- Hans Rosling, https://youtu.be/hVimVzgtD6w
+- Rosling, https://youtu.be/hVimVzgtD6w
+- Tierney: https://www.njtierney.com/post/2013/11/01/stats-for-journo/
 
 ## Optional
 
