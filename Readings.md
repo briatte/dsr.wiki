@@ -18,7 +18,7 @@ __Work in progress:__
 
 # Handbooks
 
-Early in the course, we will rely on R-focused handbooks, all of which are readable online:
+Early in the course, we will rely on R-focused handbooks, all of which are readable online, and with a single, short introductory statistics textbook:
 
 - Gerring and Christenson, _[Applied Social Science Methodology][assm]_ (Cambridge University Press, 2017)
 
@@ -70,11 +70,11 @@ Later in the course, we will continue with R handbooks, but will also refer to m
 
 - Rodrigues, _[Modern R with the tidyverse][rodrigues]_ (2022)
 
-  A useful complement to the Irizarry handbook. Cited in Sessions 1, 2 and 8.
+  R-focused, and a useful complement to the Irizarry handbook. Cited in Sessions 1, 2 and 8.
 
 - Sanchez and Marzban, _[All Models Are Wrong: Concepts of Statistical Learning][sanchez-marzban20]_ (2020)
 
-  Theory-only. Cited in Sessions 8, 9 and especially 11, mostly as an optional reading.
+  Theory-only, and harder than most other handbooks, but very clearly illustrated. Cited in Sessions 8, 9 and especially 11, mostly as an optional reading.
 
 [hanck23]: https://www.econometrics-with-r.org/
 [li18]: https://academic.oup.com/book/27134
