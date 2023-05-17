@@ -20,29 +20,29 @@ __Work in progress:__
 
 Early in the course, we will rely on R-focused handbooks, all of which are readable online:
 
+- Gerring and Christenson, _[Applied Social Science Methodology][assm]_ (Cambridge University Press, 2017)
+
+  This handbook does not contain any R code, but it provides the simplest and most concise introduction to all statistical topics up to linear regression. Cited in Session 5, 6, 7 and 8.
+
 - Irizarry, _[Introduction to Data Science][irizarry]_ (CRC Press, 2022)
 
-  Cited in Sessions 1, 2, 3, 4 and 5. Also available in Spanish.
+  This handbook will be our ‘primary’ R handbook in the first course sessions. Cited in Sessions 1, 2, 3, 4 and 5. Also available in Spanish.
 
 - Ismay and Kim, _[Statistical Inference via Data Science. A Modern Dive into R and the tidyverse][moderndive]_ (CRC Press, 2023)
 
-  Cited in Sessions 1, 2, 3, 4, 5 (both as compulsory and optional), 7 and 8 (???).
+  This handbook will be our ‘secondary’ R handbook in the first course sessions. Cited in Sessions 1, 2, 3, 4, 5 (both as compulsory and optional), 7 and 8 (???).
 
 - Healy, _[Data Visualization. A Practical Introduction][socviz]_ (Princeton University Press, 2019)
 
-  Cited in Session 4, 8 and 12.
-
-- (???) Rodrigues, _[Modern R with the tidyverse][rodrigues]_ (2022)
-
-  __REMOVE?__ Cited in 1, 2, 8.
+  This handbook will be cited when we will cover various aspects of plotting things with R and the {ggplot2} package. Cited in Session 4, 8 and 12.
 
 - Wickham _et al._, _[R for Data Science][r4ds]_ (2nd ed., O'Reilly, 2023)
 
-  A reference to use throughout the course when needed. Cited in Sessions 3 and 4.
+  This is the ‘master’ R handbook to use throughout the course whenever needed. Cited in Sessions 3 and 4.
 
+[assm]: https://www.cambridge.org/highereducation/books/applied-social-science-methodology/368D78FE1CEE1E11E559CC5427676E04
 [irizarry]: http://rafalab.dfci.harvard.edu/dsbook/
 [moderndive]: https://moderndive.com/
-[rodrigues]: https://modern-rstats.eu/
 [r4ds]: https://r4ds.hadley.nz/
 [socviz]: https://socviz.co/
 
@@ -51,10 +51,6 @@ Later in the course, we will continue with R handbooks, but will also refer to m
 - Baumer _et al._, _[Modern Data Science with R][mdsr]_ (2nd ed., CRC Press, 2021)
 
   A handbook that goes a bit deeper than we do, and which I will frequently recommend as an optional, more advanced read. Cited in Sessions 3 (SQL), 11 and 12.
-
-- Gerring and Christenson, _[Applied Social Science Methodology][assm]_ (Cambridge University Press, 2017)
-
-  Theory-only. Provides the simplest and most concise introduction to all statistical topics up to Session 8. Cited in Session 5, 6, 7 and 8.
 
 - Hanck _et al._, _[Introduction to Econometrics with R][hanck23]_ (2023)
 
@@ -72,16 +68,20 @@ Later in the course, we will continue with R handbooks, but will also refer to m
 
   With R examples. Cited in Session 9.
 
+- Rodrigues, _[Modern R with the tidyverse][rodrigues]_ (2022)
+
+  A useful complement to the Irizarry handbook. Cited in Sessions 1, 2 and 8.
+
 - Sanchez and Marzban, _[All Models Are Wrong: Concepts of Statistical Learning][sanchez-marzban20]_ (2020)
 
   Theory-only. Cited in Sessions 8, 9 and especially 11, mostly as an optional reading.
 
-[assm]: https://www.cambridge.org/highereducation/books/applied-social-science-methodology/368D78FE1CEE1E11E559CC5427676E04
 [hanck23]: https://www.econometrics-with-r.org/
 [li18]: https://academic.oup.com/book/27134
 [llaudet-imai22]: https://press.princeton.edu/books/hardcover/9780691199429/data-analysis-for-social-science
 [mdsr]: https://mdsr-book.github.io/mdsr2e/
 [qss]: https://press.princeton.edu/books/paperback/9780691175461/quantitative-social-science
+[rodrigues]: https://modern-rstats.eu/
 [sanchez-marzban20]: https://allmodelsarewrong.github.io/
 
 ## Videos
@@ -106,10 +106,12 @@ Some sessions will also recommend using [R cheatsheets](https://github.com/rstud
 
 ## Handbooks
 
-- Ismay and Kim, ch. 1: [‘Getting Started’][moderndive-1]
-- Irizarry, ch. 1: [‘Getting Started with R and RStudio’][ids-1]
-- Irizarry, ch. 2: [‘R Basics’][ids-2]
-- Rodrigues, ch. 1: [‘Getting to Know RStudio’][mrt-1]
+The chapters below cover essentially the same topics. Read at least one of them, and explore the contents of all handbooks if you are curious about what is to come.
+
+- Ismay and Kim, ch. 1: [‘Getting started’][moderndive-1]
+- Irizarry, ch. 1: [‘Getting started with R and RStudio’][ids-1]
+- Irizarry, ch. 2: [‘R basics’][ids-2]
+- Rodrigues, ch. 1: [‘Getting to know RStudio’][mrt-1]
 
 [moderndive-1]: https://moderndive.com/1-getting-started.html
 [ids-1]: https://rafalab.dfci.harvard.edu/dsbook/getting-started.html
@@ -120,11 +122,11 @@ Some sessions will also recommend using [R cheatsheets](https://github.com/rstud
 
 The videos for this session do not involve any R code.
 
-- Rosling, [The best stats you've ever seen](https://youtu.be/hVimVzgtD6w) (TED, 2007)
+- Rosling, [‘The best stats you’ve ever seen’](https://youtu.be/hVimVzgtD6w) (TED, 2007)
 
   An inspirational video that you should definitely watch to understand why some people like me love stats (and plots). Rest in peace, Hans.
 
-- Tierney, [Statistics for Journalists](https://www.njtierney.com/post/2013/11/01/stats-for-journo/)
+- Tierney, [‘Statistics for Journalists’](https://www.njtierney.com/post/2013/11/01/stats-for-journo/)
 
   A 30-minute video that covers the absolute basics about ’stats and numbers’ — big and little numbers, surveys (and polls), averages, uncertainty, _p_-values, correlation and causation, rare events, risk, and more. Should be compulsory watching for every student (journalist, policymaker, expert) around the world.
 
@@ -165,21 +167,27 @@ This course is 100% in English, but its wiki has a page with [stuff in French](h
 
 ## Handbooks
 
-- Irizarry, ch. 2: [‘R Basics’][ids-2] (again)
-- Irizarry, ch. 4: [‘The tidyverse’][ids-4] (up to Section 4.8)
-- Irizarry, ch. 5: [‘Importing Data’][ids-5]
-- Rodrigues, ch. 2: [‘Objects, ...’][mrt-2]
-- Rodrigues, ch. 3: [‘Reading and Writing Data’][mrt-3]
+- Irizarry, ch. 2: [‘R basics’][ids-2] (again)
+
+  This chapter covers basic R syntax, with all its oddities. Treat R as a language: do not expect to learn it in a single week!
 
 [ids-2]: https://rafalab.dfci.harvard.edu/dsbook/r-basics.html
+
+- Irizarry, ch. 4: [‘The tidyverse’][ids-4] (up to Section 4.8)
+
+  This chapter introduces the main bundle of packages that we will be using throughout the course.
+
 [ids-4]: https://rafalab.dfci.harvard.edu/dsbook/tidyverse.html
+
+- Irizarry, ch. 5: [‘Importing data’][ids-5]
+
+  This chapter anticipates on our next session. The essential concept that you should take out of it at that stage is that of setting the working directory, which is essential in order for R to find your files (your datasets).
+
 [ids-5]: https://rafalab.dfci.harvard.edu/dsbook/importing-data.html
-[mrt-2]: https://modern-rstats.eu/objects-their-classes-and-types-and-useful-r-functions-to-get-you-started.html
-[mrt-3]: https://modern-rstats.eu/reading-and-writing-data.html
 
 ## Videos
 
-- Bail: [‘R Basics’](https://youtu.be/vVcH_OvrLEM)
+- Bail: [‘R basics’](https://youtu.be/vVcH_OvrLEM)
 
 ## Cheatsheets
 
@@ -195,28 +203,38 @@ Optional:
 
 ## Optional
 
-- [StackOverflow](https://stackoverflow.com/questions/tagged/r).
+- Rodrigues, ch. 2: [‘Objects, ...’][mrt-2]
 
-  [CrossValidated](https://stats.stackexchange.com/unanswered), but better to use e.g. Statology.
+  This chapter covers basic R syntax and some specific data formats, like factors and dates. You will hear again about those data formats during our next session.
+
+[mrt-2]: https://modern-rstats.eu/objects-their-classes-and-types-and-useful-r-functions-to-get-you-started.html
 
 # 3 (Data)
 
 ## Handbooks
 
-- Ismay and Kim, ch. 3: [‘Data Wrangling’][moderndive-3]
+- Ismay and Kim, ch. 3: [‘Data wrangling’][moderndive-3]
+
+  ...
+
+[moderndive-3]: https://moderndive.com/3-wrangling.html
+
 - Irizarry, ch. 4: [‘The tidyverse’][ids-4] (up to Section 4.8)
 
-  This chapter was already assigned last week -- if you have not yet read it, do so now. It covers the `{tidyverse}` package bundle and shows how to subset (`filter`), aggregate (`group_by`) and summarise (`summarise`) your data, using functions from the `{dplyr}` package.
+  This chapter was already assigned last week -- if you have not yet read it, do so now! It covers the `{tidyverse}` package bundle and shows how to subset (`filter`), aggregate (`group_by`) and summarise (`summarise`) your data, using functions from the `{dplyr}` package.
+
+[ids-4]: https://rafalab.dfci.harvard.edu/dsbook/tidyverse.html
   
 - Irizarry, ch. 22: [‘Joining tables’][ids-22]
 
-  Read this chapter to learn everything you need to know about a very common data operation: merging, or 'joining', datasets. This will be very helpful, very soon. The chapter also uses the `{dplyr}` package and its 'join' functions, which are inspired by the [SQL](https://en.wikipedia.org/wiki/SQL) language.
+  Read this chapter to learn everything you need to know about a very common data operation: merging – or ’joining’ – datasets. This will be very helpful, very soon. The chapter also uses the `{dplyr}` package and its 'join' functions, which are inspired by the [SQL](https://en.wikipedia.org/wiki/SQL) language.
 
-[moderndive-3]: https://moderndive.com/3-wrangling.html
-[ids-4]: https://rafalab.dfci.harvard.edu/dsbook/tidyverse.html
 [ids-22]: https://rafalab.dfci.harvard.edu/dsbook/joining-tables.html
 
-The next handbook readings come from the _[R for Data Science](https://r4ds.hadley.nz/)_ handbook, by some of the authors of the `{tidyverse}` package bundle. I am listing them here primarily for future reference, by which I mean, know that those chapters exist if you need help later with data management:
+<!-- - Rodrigues, ch. 3: [‘Reading and writing data’][mrt-3] -->
+<!-- [mrt-3]: https://modern-rstats.eu/reading-and-writing-data.html -->
+
+The next handbook readings come from the _[R for Data Science](https://r4ds.hadley.nz/)_ handbook, by some of the authors of the `{tidyverse}` package bundle. I am listing them here primarily for future reference, by which I mean, know that those chapters exist if you need (or rather, when you will need) help later with data management:
 
 - Wickham _et al._, ch. 4: [‘Data transformation’](https://r4ds.hadley.nz/data-transform.html)
 - Wickham and Grolemund, ch. 10: [‘Tibbles’](https://r4ds.had.co.nz/tibbles.html) (from the 1st edition of the handbook)
@@ -232,21 +250,21 @@ Furthermore, the following chapters might also be useful, for dealing with speci
 
 ## Cheatsheets
 
-- [Data Import](https://github.com/rstudio/cheatsheets/raw/main/data-import.pdf)
-- [Data Transformation](https://github.com/rstudio/cheatsheets/raw/main/data-transformation.pdf)
+- [Data import](https://github.com/rstudio/cheatsheets/raw/main/data-import.pdf)
+- [Data transformation](https://github.com/rstudio/cheatsheets/raw/main/data-transformation.pdf)
 
 Some cheatsheets will come in handy when you face special data formats, such as:
 
 - [Dates](https://github.com/rstudio/cheatsheets/raw/main/lubridate.pdf)
-- [Labelled Data](https://github.com/rstudio/cheatsheets/raw/main/labelled.pdf) (used in surveys)
+- [Labelled data](https://github.com/rstudio/cheatsheets/raw/main/labelled.pdf) (used in surveys)
 
 ## Videos
 
-- Bail: [‘Data Wrangling’](https://youtu.be/sXVP9256JSQ)
+- Bail: [‘Data wrangling’](https://youtu.be/sXVP9256JSQ)
 
   This video will introduce you to some of the functions available via the `{dplyr}` package, which is part of the `{tidyverse}` package bundle. The video is simple enough to reinforce your understanding of R basics, e.g. loading packages.
 
-- Bail: [‘Data Visualization’](https://youtu.be/G2lMBNkbggg)
+- Bail: [‘Data visualization’](https://youtu.be/G2lMBNkbggg)
 
   You might have noticed that I have slipped a few plots in the course material. Usually, I build my plots with the `{ggplot2}` package. This video provides a good example of how to use this package to produce nice plots.
 
@@ -312,10 +330,10 @@ If you hear or read about Web scraping during this class and are interested in l
 
 ## Handbooks
 
-- Irizarry, ch. 7: [‘Introduction to Data Visualization’][ids-7]
-- Irizarry, ch. 10: [‘... in practice’][ids-10]
-- Irizarry, ch. 11: [‘... principles’][ids-11]
-- Ismay and Kim, ch. 2: [‘Data Visualization’][moderndive-2]
+- Irizarry, ch. 7: [‘Introduction to data visualization’][ids-7]
+- Irizarry, ch. 10: [‘Data visualization in practice’][ids-10]
+- Irizarry, ch. 11: [‘Data visualization principles’][ids-11]
+- Ismay and Kim, ch. 2: [‘Data visualization’][moderndive-2]
 
 [ids-7]: https://rafalab.dfci.harvard.edu/dsbook/introduction-to-data-visualization.html
 [ids-10]: https://rafalab.dfci.harvard.edu/dsbook/gapminder.html
@@ -345,11 +363,11 @@ Last, note that there is also an entire [‘Visualize’](https://r4ds.hadley.nz
 
 ## Videos
 
-- Bail: [‘Data Wrangling’](https://youtu.be/sXVP9256JSQ)
+- Bail: [‘Data wrangling’](https://youtu.be/sXVP9256JSQ)
 
   This video was also already assigned last week. It is still relevant to watch it now if you did not next week, as it covers the basics of data wrangling.
 
-- Bail: [’Data Visualization’](https://youtu.be/G2lMBNkbggg)
+- Bail: [’Data visualization’](https://youtu.be/G2lMBNkbggg)
 
   This video was also already assigned last week. It shows the same kind of operations that we did interactively ('live') in class.
 
@@ -357,15 +375,15 @@ Last, note that there is also an entire [‘Visualize’](https://r4ds.hadley.nz
 
 - Chang, _[R Graphics Cookbook][chang23]_ (O'Reilly, 2nd ed., 2023)
 
-  Free online.
+  Free online. A very good go-to reference handbook for producing common plots (bar plots, line graphs, etc.) with the `{ggplot2}` package, with dozens of examples.
 
 [chang23]: https://r-graphics.org/
 
-- Munzner, _[BOOK TITLE][munzner]_ (##, ####)
+- Munzner, _[BOOK TITLE...][munzner]_ (##, ####...)
 
 [munzner]: /
 
-- Tufte, _VDQI_ (##, ####)
+- Tufte, _VDQI_ (##..., ####...)
 
   A beautiful treaty on data visualization. The kind of book that you will make you fall in love with a topic, and that you will keep mentioning over the years on every possible occasion.
 
@@ -433,8 +451,8 @@ At that stage, however, I also want to introduce another handbook, Llaudet and I
 
 ## Optional
 
-- Gerring and Christenson, ch. 18: ’Univariate Statistics’
-- Gerring and Christenson, ch. 19: ’Probability Distributions’
+- Gerring and Christenson, ch. 18: ’Univariate statistics’
+- Gerring and Christenson, ch. 19: ’Probability distributions’
 
   A no-code introduction to descriptive statistics and distributions. Recommended if you are looking for something short: each chapter is less than 10 pages, with many graphs.
 
@@ -457,8 +475,8 @@ At that stage, however, I also want to introduce another handbook, Llaudet and I
 
 For this week, I want to recommend fewer readings, from two handbooks that I have not recommended so far:
 
-- Gerring and Christenson, ch. 20: ’Statistical Inference’
-- Gerring and Christenson, ch. 21: ‘Bivariate Statistics’ (up to p. 322)
+- Gerring and Christenson, ch. 20: ’Statistical inference’
+- Gerring and Christenson, ch. 21: ‘Bivariate statistics’ (up to p. 322)
 
   This is a theory-only handbook, with no R code. I have successfully assigned it in other courses, and am giving it a try in this one. Read it if you have never studied association tests before, or if you need a refresher on how they work. The chapters are very short, to the point, and well illustrated.
 
@@ -500,7 +518,7 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 
 [moderndive-5]: https://moderndive.com/5-regression.html
 
-- Gerring and Christenson, ch. 21: ’Bivariate Statistics’ (p. 322-sq.)
+- Gerring and Christenson, ch. 21: ’Bivariate statistics’ (p. 322-sq.)
 
   ...
 
@@ -529,7 +547,7 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 
 <!-- - ~~Bail: [Linear models](https://youtu.be/Ql_vfdAec2Y)~~ -->
 
-- El Khadir: [Linear Regression in 2 Minutes][vexpl-ols]
+- El Khadir: [‘Linear Regression in 2 Minutes’][vexpl-ols]
 
   From the _Visually Explained_ YouTube channel, which is more focused on machine learning than statistics, hence the language used in the video (e.g. ‘features’ instead of ‘variables’). Ignore the language: start with this, to get the ‘geometry’ behind linear regression.
 
@@ -552,9 +570,9 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 
   Everything that we do in this course is done through _frequentist_ inference, but this book will show you that there is another way to think statistically: go through it for an introduction to _Bayesian_ reasoning and inference, an advanced topic on which there is a [dedicated page on the course wiki](https://github.com/briatte/dsr/wiki/Going-Bayesian).
 
-- Hanck _et al._, ch. 4: [‘Linear Regression with One Regressor’][hanck-4]
-- Hanck _et al._, ch. 6: [‘Regression Models with Multiple Regressors’][hanck-6]
-- Hanck _et al._, ch. 9: [‘Assessing Studies Based on Multiple Regression’][hanck-9]
+- Hanck _et al._, ch. 4: [‘Linear Regression with one regressor’][hanck-4]
+- Hanck _et al._, ch. 6: [‘Regression models with multiple regressors’][hanck-6]
+- Hanck _et al._, ch. 9: [‘Assessing studies based on multiple regression’][hanck-9]
 
 [hanck-4]: https://www.econometrics-with-r.org/4-lrwor.html
 [hanck-6]: https://www.econometrics-with-r.org/6-rmwmr.html
@@ -612,13 +630,13 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 
 ## Handbooks
 
-- Hanck _et al._, ch. 8: [’Nonlinear Regression Functions’][hanck-8]
+- Hanck _et al._, ch. 8: [’Nonlinear regression functions’][hanck-8]
 
   This chapter goes back to nonlinearity as it was mentioned in Session 7, when we introduced linear and nonlinear correlation. It shows how to use the insights of that session into regression models, with polynomials and logarithms, and also covers interactions.
 
 [hanck-8]: https://www.econometrics-with-r.org/8-nrf.html
 
-- Hanck _et al._, ch. 11: [’Regression with a Binary Dependent Variable’][hanck-11]
+- Hanck _et al._, ch. 11: [’Regression with a binary dependent variable’][hanck-11]
 
   Covers the full spectrum of models that you need to read about: linear probability models (and their many issues), logit and probit models (focus on probit if you are an economist at heart), and maximum likelihood estimation (MLE).
 
@@ -650,7 +668,7 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 
 [zimmer]: https://tidy-survey-r.github.io/tidy-survey-book/
 
-- Fugard, _Using R for Social Research_, ch. 9: [‘Complex surveys’][fugard-9] (2022)
+- Fugard, _Using R for Social Research_ (2022), ch. 9: [‘Complex surveys’][fugard-9]
 
   A tutorial that got turned into an online book. The rest of the chapters are also very good, but this one is remarkably clear on how to use survey weights properly.
 
