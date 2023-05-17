@@ -4,13 +4,15 @@ __Introductions to the material:__ [Handbooks](#handbooks) · [Videos](#videos) 
 
 __Jump to a session:__ [1 (Software)](#1-software) · [2 (Workflow)](#2-workflow) · [3 (Data)](#3-data) · [4 (Visualization)](#4-visualization) · [5 (Description)](#5-description) · [6 (Association)](#6-association) · [7 (Correlation)](#7-correlation) · [8 (Regression)](#8-regression) · [9 (Nonlinearity)](#9-nonlinearity) · [10 (Surveys)](#10-surveys) · [11 (Classification)](#11-classification) · [12 (Extensions)](#12-extensions) · or use the sidebar → 
 
-__Special bonus sections:__ [SQL](#bonus-sql) · [Keeping up with R](#bonus-keeping-up-with-r) · [Learning R autonomously](#bonus-learning-R-autonomously) · [Various things](#bonus-various-things)
+__Special bonus sections:__ [SQL](#bonus-sql) · [Web scraping](#bonus-web-scraping) · [Learning R autonomously](#bonus-learning-R-autonomously) · [Keeping up with R](#bonus-keeping-up-with-r) · [Various things](#bonus-various-things)
 
 __Work in progress:__
 
 - [ ] Complete -- see https://github.com/briatte/dsr/issues/14
-- [ ] List all material mentioned in emails and slides
-- [ ] Establish session-per-session roadmap
+- [x] List (almost) all material mentioned in emails and slides
+  - [ ] Finalize: sync emails with list (working backwards…)
+- [x] Establish session-per-session roadmap
+  - [ ] __TODO: finalize Sessions 9, 10, 11__
 - [ ] Document readings in slides, with "(on Google Drive)" markers when relevant
 - [x] ~~Copy to syllabus~~ Link to wiki in syllabus
 
@@ -18,11 +20,25 @@ __Work in progress:__
 
 Early in the course, we will rely on R-focused handbooks, all of which are readable online:
 
-- Irizarry, _[Introduction to Data Science][irizarry]_, 2022
-- Ismay and Kim, _[Statistical Inference via Data Science. A Modern Dive into R and the tidyverse][moderndive]_, 2023
-- Healy, _[Data Visualization. A Practical Introduction][socviz]_, 2019
-- (???) [REMOVE?] Rodrigues, _[Modern R with the tidyverse][rodrigues]_, 2022
-- Wickham _et al._, _[R for Data Science][r4ds]_, 2nd ed., 2023
+- Irizarry, _[Introduction to Data Science][irizarry]_ (CRC Press, 2022)
+
+  Cited in Sessions 1, 2, 3, 4 and 5. Also available in Spanish.
+
+- Ismay and Kim, _[Statistical Inference via Data Science. A Modern Dive into R and the tidyverse][moderndive]_ (CRC Press, 2023)
+
+  Cited in Sessions 1, 2, 3, 4, 5 (both as compulsory and optional), 7 and 8 (???).
+
+- Healy, _[Data Visualization. A Practical Introduction][socviz]_ (Princeton University Press, 2019)
+
+  Cited in Session 4, 8 and 12.
+
+- (???) Rodrigues, _[Modern R with the tidyverse][rodrigues]_ (2022)
+
+  __REMOVE?__ Cited in 1, 2, 8.
+
+- Wickham _et al._, _[R for Data Science][r4ds]_ (2nd ed., O'Reilly, 2023)
+
+  A reference to use throughout the course when needed. Cited in Sessions 3 and 4.
 
 [irizarry]: http://rafalab.dfci.harvard.edu/dsbook/
 [moderndive]: https://moderndive.com/
@@ -34,22 +50,31 @@ Later in the course, we will continue with R handbooks, but will also refer to m
 
 - Baumer _et al._, _[Modern Data Science with R][mdsr]_ (2nd ed., CRC Press, 2021)
 
-  A handbook that goes a bit deeper than we do, and which I will frequently recommend as an optional, more advanced read.
+  A handbook that goes a bit deeper than we do, and which I will frequently recommend as an optional, more advanced read. Cited in Sessions 3 (SQL), 11 and 12.
 
-- Gerring and Christenson, _[Applied Social Science Methodology][assm]_ (2017)
+- Gerring and Christenson, _[Applied Social Science Methodology][assm]_ (Cambridge University Press, 2017)
 
-  Provides the simplest and most concise introduction to all statistical topics up to Week 8.
+  Theory-only. Provides the simplest and most concise introduction to all statistical topics up to Session 8. Cited in Session 5, 6, 7 and 8.
 
 - Hanck _et al._, _[Introduction to Econometrics with R][hanck23]_ (2023)
 
-  Adds to Week 8 and covers Week 9, along with Sanchez and Marzban, and the appendix to Li.
+  With R examples. Cited in Sessions 8 and 9. Also useful for students who are training in econometrics and need chapters on e.g. panel data, instrumental variables and time series (on that latter topic, you should really check Hyndman and Athanasopoulos, _[Forecasting: Principles and Practice](https://otexts.com/fpp3/)_, 2021).
 
-- Imai, _[Quantitative Social Science][qss]_ (2018)
-- Llaudet and Imai, _[Data Analysis for Social Science][llaudet-imai22]_ (2022)
+- Imai, _[Quantitative Social Science][qss]_ (Princeton University Press, 2018)
+
+  With R examples. Cited in Session 5 and 6.
+
+- Llaudet and Imai, _[Data Analysis for Social Science][llaudet-imai22]_ (Princeton University Press, 2022)
+
+  With R examples. Cited in Session 5.
+
 - Li, _[Using R for Data Analysis in Social Sciences. A Research Project-Oriented Approach][li18]_ (Oxford University Press, 2018)
+
+  With R examples. Cited in Session 9.
+
 - Sanchez and Marzban, _[All Models Are Wrong: Concepts of Statistical Learning][sanchez-marzban20]_ (2020)
 
-  Cited in Sessions 8 (regression), 9 (logit) and especially 11 (ML), although mostly an optional reading.
+  Theory-only. Cited in Sessions 8, 9 and especially 11, mostly as an optional reading.
 
 [assm]: https://www.cambridge.org/highereducation/books/applied-social-science-methodology/368D78FE1CEE1E11E559CC5427676E04
 [hanck23]: https://www.econometrics-with-r.org/
@@ -61,8 +86,10 @@ Later in the course, we will continue with R handbooks, but will also refer to m
 
 ## Videos
 
+All sessions will come with a handful of videos to watch, if that's something that works for you. The main sources that you will encounter are:
+
 - Bail, [SICSS Boot Camp](https://www.youtube.com/playlist?list=PL9UNgBC7ODr46RSz88DCelUdhkLSpRrfZ)
-- Rooduijn _et al._, _[Basic and Inferential Statistics](https://www.youtube.com/@researchmethodsandstatisti2134/playlists)_
+- Rooduijn _et al._, [Basic and Inferential Statistics](https://www.youtube.com/@researchmethodsandstatisti2134/playlists)
 - Pew Research Center, Methods 101
 - StatQuest
 - Visually Explained
@@ -71,18 +98,9 @@ Later in the course, we will continue with R handbooks, but will also refer to m
 
 ## Optional
 
-Each session has a list of optional resources that will often go further than what we covered in class.
+Each session has a list of optional resources that will often go further than what we covered in class. Many more helpful resources, in multiple languages, are listed on the [Rzine](https://rzine.fr/publication/) website.
 
-Some sessions also recommend using [R cheatsheets](https://github.com/rstudio/cheatsheets).
-
-- [[Stuff in French]]
-- Many more helpful resources, in multiple languages, are listed on the [Rzine](https://rzine.fr/publication/) website.
-- For a session on time series (suggested by Kim):
-  - Hyndman and Athanasopoulos, _[Forecasting: Principles and Practice](https://otexts.com/fpp3/)_, 2021
-- For a bonus session (or section) on Web scraping:
-  - Steve Pittard, [Web Scraping with R](https://steviep42.github.io/webscraping/book/), 2022 (suggested by Kim)
-  - Bail/SICSS, APIs: https://youtu.be/jde_c7pB5U8
-  - Bail/SICSS, Web scraping: https://youtu.be/LjTZNmBjC5Q
+Some sessions will also recommend using [R cheatsheets](https://github.com/rstudio/cheatsheets), although some students have reported that those can be overwhelming.
 
 # 1 (Software)
 
@@ -101,9 +119,13 @@ Some sessions also recommend using [R cheatsheets](https://github.com/rstudio/ch
 ## Videos
 
 - Rosling, https://youtu.be/hVimVzgtD6w
-- Tierney: https://www.njtierney.com/post/2013/11/01/stats-for-journo/
+- Tierney, https://www.njtierney.com/post/2013/11/01/stats-for-journo/
 
 ## Optional
+
+- [[Stuff in French]]
+
+  ...
 
 - McCullough and Yalta, [‘Spreadsheets in the Cloud – Not Ready Yet’][mccullough-yalta13] (_Journal of Statistical Software_, 2013)
 
@@ -245,7 +267,7 @@ Some cheatsheets will come in handy when you face special data formats, such as:
 
 [wickham14]: https://vita.had.co.nz/papers/tidy-data.html
 
-## Optional (SQL)
+## Bonus: SQL
 
 Special section for those of you who need to understand how to use SQL within R!
 
@@ -256,6 +278,14 @@ Special section for those of you who need to understand how to use SQL within R!
 [baumer-15]: https://mdsr-book.github.io/mdsr2e/ch-sql.html
 [baumer-16]: https://mdsr-book.github.io/mdsr2e/ch-sql2.html
 [rstudio-db]: https://solutions.posit.co/connections/db/
+
+## Bonus: Web scraping
+
+If you hear or read about Web scraping during this class and are interested in learning more on how to get data from the Web into R, start with the following:
+
+- Steve Pittard, _[Web Scraping with R](https://steviep42.github.io/webscraping/book/)_ (online book, 2022)
+- Bail: [APIs](https://youtu.be/jde_c7pB5U8) (video)
+- Bail: [Web scraping](https://youtu.be/LjTZNmBjC5Q) (video)
 
 # 4 (Visualization)
 
@@ -382,6 +412,11 @@ At that stage, however, I also want to introduce another handbook, Llaudet and I
 
 ## Optional
 
+- Gerring and Christenson, ch. 18: ’Univariate Statistics’
+- Gerring and Christenson, ch. 19: ’Probability Distributions’
+
+  A no-code introduction to descriptive statistics and distributions. Recommended if you are looking for something short: each chapter is less than 10 pages, with many graphs.
+
 - Ismay and Kim, ch. 7: [‘Sampling’][moderndive-7]
 
   A full dive into how sampling works, and what we can derive from it. Ends on an interesting section on polls, which is a bit more developed than what you might have read on that topic in Irizarry's handbook.
@@ -444,7 +479,7 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 
 [moderndive-5]: https://moderndive.com/5-regression.html
 
-- ...
+- Gerring and Christenson, ch. 21: ’Bivariate Statistics’ (p. 322-sq.)
 
   ...
 
@@ -460,7 +495,7 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 
 ## Handbooks
 
-- Gerring and Christenson, _Applied Social Science Methodology_, ch. 22: ’Regression’
+- Gerring and Christenson, ch. 22: ’Regression’
 - Imai, _Quantitative Social Science_, ch. 4: ‘Prediction’
 - (???) Ismay and Kim, ch. 6: [‘Multiple regression’][moderndive-6]
 - (???) Ismay and Kim, ch. 10: [‘Inference for regression’][moderndive-10]
@@ -556,7 +591,21 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 
 ## Handbooks
 
-...
+- Hanck _et al._, ch. 8: [’Nonlinear Regression Functions’][hanck-8]
+
+  This chapter goes back to nonlinearity as it was mentioned in Session 7, when we introduced linear and nonlinear correlation. It shows how to use the insights of that session into regression models, with polynomials and logarithms, and also covers interactions.
+
+[hanck-8]: https://www.econometrics-with-r.org/8-nrf.html
+
+- Hanck _et al._, ch. 11: [’Regression with a Binary Dependent Variable’][hanck-11]
+
+  Covers the full spectrum of models that you need to read about: linear probability models (and their many issues), logit and probit models (focus on probit if you are an economist at heart), and maximum likelihood estimation (MLE).
+
+[hanck-11]: https://www.econometrics-with-r.org/11-rwabdv.html
+
+- Li, Appendix: ‘...’
+
+  ...
 
 ## Videos
 
@@ -626,15 +675,13 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 
 # 11 (Classification)
 
-- PCA/MCA: `{explor}` (mentioned in slides, not used in class)
-
 ## Handbooks
 
 Core:
 
 - Baumer _et al._, ch. 12: [‘Unsupervised learning’][baumer-12]
 
-[baumer-12]: [Unsupervised learning](https://mdsr-book.github.io/mdsr2e/ch-learningII.html
+[baumer-12]: https://mdsr-book.github.io/mdsr2e/ch-learningII.html
 
 - (???) [Zumel and Mount 2019][zumel-mount19], ch. 9 (cited for data)
 
@@ -708,6 +755,10 @@ On maps:
 
 [baumer-17]: https://mdsr-book.github.io/mdsr2e/ch-spatial.html
 [baumer-18]: https://mdsr-book.github.io/mdsr2e/ch-spatial2.html
+
+- Healy, ch. 7: [‘Draw maps’](https://socviz.co/maps.html#maps)
+
+  Already mentioned in Week 4 (on visualization).
 
 - Pebesma and Bivand, _[Spatial Data Science](https://r-spatial.org/book/)_ (2022)
 - Lovelace _et al._, _[Geocomputation with R](https://r.geocompx.org/)_ (2022)
