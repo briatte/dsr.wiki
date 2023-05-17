@@ -1,11 +1,10 @@
-__Work in progress! Please refer to course emails, slides and draft syllabus.__
+__Work in progress.__ All readings, videos and recommended resources, as a single page. Those are sent, with comments, through course emails. I didn't find the time to write a short reading list, so I wrote a long one.
 
+- [ ] Complete -- see https://github.com/briatte/dsr/issues/14
 - [ ] List all material mentioned in emails and slides
-- [ ] Establish session-per-session [[roadmap]]
+- [ ] Establish session-per-session roadmap
 - [ ] Document readings in slides, with "(on Google Drive)" markers when relevant
-- [ ] ~~Copy roadmap to syllabus?~~ Link to wiki in syllabus
-
-Below is the 'master list' of handbooks and videos, plus extras.
+- [x] ~~Copy to syllabus~~ Link to wiki in syllabus
 
 # Handbooks
 
@@ -14,7 +13,7 @@ Early in the course, we will rely on R-focused handbooks, all of which are reada
 - Irizarry, _[Introduction to Data Science][irizarry]_, 2022
 - Ismay and Kim, _[Statistical Inference via Data Science. A Modern Dive into R and the tidyverse][moderndive]_, 2023
 - Healy, _[Data Visualization. A Practical Introduction][socviz]_, 2019
-- [REMOVE?] Rodrigues, _[Modern R with the tidyverse][rodrigues]_, 2022
+- (???) [REMOVE?] Rodrigues, _[Modern R with the tidyverse][rodrigues]_, 2022
 - Wickham _et al._, _[R for Data Science][r4ds]_, 2nd ed., 2023
 
 [irizarry]: http://rafalab.dfci.harvard.edu/dsbook/
@@ -59,12 +58,13 @@ Later in the course, we will continue with R handbooks, but will also refer to m
 - Pew Research Center, Methods 101
 - StatQuest
 - Visually Explained
+- Silge
+- Robinson
 
-## Extras
+## Optional
 
-- [R cheatsheets](https://github.com/rstudio/cheatsheets)
+- [R cheatsheets](https://github.com/rstudio/cheatsheets) (currently in their own section)
 - [[Stuff in French]]
-- [[Going with Python]]
 - Many more helpful resources, in multiple languages, are listed on the [Rzine](https://rzine.fr/publication/) website.
 - For a session on time series (suggested by Kim):
   - Hyndman and Athanasopoulos, _[Forecasting: Principles and Practice](https://otexts.com/fpp3/)_, 2021
@@ -72,3 +72,673 @@ Later in the course, we will continue with R handbooks, but will also refer to m
   - Steve Pittard, [Web Scraping with R](https://steviep42.github.io/webscraping/book/), 2022 (suggested by Kim)
   - Bail/SICSS, APIs: https://youtu.be/jde_c7pB5U8
   - Bail/SICSS, Web scraping: https://youtu.be/LjTZNmBjC5Q
+
+# 1 (Software)
+
+## Handbooks
+
+- Ismay and Kim, ch. 1: [‘Getting Started’][moderndive-1]
+- Irizarry, ch. 1: [‘Getting Started with R and RStudio’][ids-1]
+- Irizarry, ch. 2: [‘R Basics’][ids-2]
+- Rodrigues, ch. 1: [‘Getting to Know RStudio’][mrt-1]
+
+[moderndive-1]: https://moderndive.com/1-getting-started.html
+[ids-1]: https://rafalab.dfci.harvard.edu/dsbook/getting-started.html
+[ids-2]: https://rafalab.dfci.harvard.edu/dsbook/r-basics.html
+[mrt-1]: https://modern-rstats.eu/getting-to-know-rstudio.html
+
+## Videos
+
+- Hans Rosling, https://youtu.be/hVimVzgtD6w
+
+## Optional
+
+- McCullough and Yalta, [‘Spreadsheets in the Cloud – Not Ready Yet’][mccullough-yalta13] (_Journal of Statistical Software_, 2013)
+
+  This article explains one of the reasons why we are using statistical software for this course, instead of a spreadsheet editor. It's not just that spreadsheets are error-prone, that their workflows are mostly irreproducible, and that they have caused a huge amount of mistakes in the past: it's also that they have a history of being computationally inaccurate. Statistical software is more versatile, but also more numerically reliable, than spreadsheet editors. 
+
+[mccullough-yalta13]: https://doi.org/10.18637/jss.v052.i07
+
+- McNamara, [’Key Attributes of a Modern Statistical Computing Tool’][mcnamara19] (_The American Statistician_, 2019)
+
+  [Preprint available][mcnamara19-preprint]. This article lists the qualities that are gradually being built into statistical software like R. Note the importance of the learning curve for beginners, and the importance of visualization.
+
+[mcnamara19]: https://doi.org/10.1080/00031305.2018.1482784
+[mcnamara19-preprint]: https://arxiv.org/abs/1610.00985
+
+# 2 (Workflows)
+
+## Handbooks
+
+- Irizarry, ch. 2: [‘R Basics’][ids-2] (again)
+- Irizarry, ch. 4: [‘The tidyverse’][ids-4] (up to Section 4.8)
+- Irizarry, ch. 5: [‘Importing Data’][ids-5]
+- Rodrigues, ch. 2: [‘Objects, ...’][mrt-2]
+- Rodrigues, ch. 3: [‘Reading and Writing Data’][mrt-3]
+
+[ids-2]: https://rafalab.dfci.harvard.edu/dsbook/r-basics.html
+[ids-4]: https://rafalab.dfci.harvard.edu/dsbook/tidyverse.html
+[ids-5]: https://rafalab.dfci.harvard.edu/dsbook/importing-data.html
+[mrt-2]: https://modern-rstats.eu/objects-their-classes-and-types-and-useful-r-functions-to-get-you-started.html
+[mrt-3]: https://modern-rstats.eu/reading-and-writing-data.html
+
+## Videos
+
+- Bail: [‘R Basics’](https://youtu.be/vVcH_OvrLEM)
+
+## Cheatsheets
+
+Compulsory:
+
+- [RStudio IDE](https://github.com/rstudio/cheatsheets/raw/main/rstudio-ide.pdf)
+- [Base R](https://github.com/rstudio/cheatsheets/raw/main/base-r.pdf)
+
+Optional:
+
+- [Stata to R](https://github.com/rstudio/cheatsheets/raw/main/stata2r.pdf)
+- [The multiple syntaxes of R](https://github.com/rstudio/cheatsheets/raw/main/syntax.pdf)
+
+## Optional
+
+- (???) Cheatsheets
+
+- [StackOverflow](https://stackoverflow.com/questions/tagged/r).
+
+  [CrossValidated](https://stats.stackexchange.com/unanswered), but better to use e.g. Statology.
+
+# 3 (Data)
+
+## Handbooks
+
+- Ismay and Kim, ch. 3: [‘Data Wrangling’][moderndive-3]
+- Irizarry, ch. 4: [‘The tidyverse’][ids-4] (up to Section 4.8)
+
+  This chapter was already assigned last week -- if you have not yet read it, do so now. It covers the `{tidyverse}` package bundle and shows how to subset (`filter`), aggregate (`group_by`) and summarise (`summarise`) your data, using functions from the `{dplyr}` package.
+  
+- Irizarry, ch. 22: [‘Joining tables’][ids-22]
+
+  Read this chapter to learn everything you need to know about a very common data operation: merging, or 'joining', datasets. This will be very helpful, very soon. The chapter also uses the `{dplyr}` package and its 'join' functions, which are inspired by the [SQL](https://en.wikipedia.org/wiki/SQL) language.
+
+[moderndive-3]: https://moderndive.com/3-wrangling.html
+[ids-4]: https://rafalab.dfci.harvard.edu/dsbook/tidyverse.html
+[ids-22]: https://rafalab.dfci.harvard.edu/dsbook/joining-tables.html
+
+The next handbook readings come from the _[R for Data Science](https://r4ds.hadley.nz/)_ handbook, by some of the authors of the `{tidyverse}` package bundle. I am listing them here primarily for future reference, by which I mean, know that those chapters exist if you need help later with data management:
+
+- Wickham _et al._, ch. 4: [‘Data transformation’](https://r4ds.hadley.nz/data-transform.html)
+- Wickham and Grolemund, ch. 10: [‘Tibbles’](https://r4ds.had.co.nz/tibbles.html) (from the 1st edition of the handbook)
+- Wickham _et al._, ch. 8: [‘Data import’](https://r4ds.hadley.nz/data-import.html)
+- Wickham _et al._, ch. 21: [‘Joins’](https://r4ds.hadley.nz/joins.html) (on joining/merging)
+
+Furthermore, the following chapters might also be useful, for dealing with specific aspects of data management. All of them come from the [‘Transform’](https://r4ds.hadley.nz/transform.html) section of the handbook, which has even more to offer:
+
+- Wickham _et al._, ch. 6: [‘Data tidying’](https://r4ds.hadley.nz/data-tidy.html) (on pivoting/reshaping)
+- Wickham _et al._, ch. 16: [‘Strings’](https://r4ds.hadley.nz/strings.html)
+- Wickham _et al._, ch. 18: [‘Factors’](https://r4ds.hadley.nz/factors.html)
+- Wickham _et al._, ch. 23: [‘Databases’](https://r4ds.hadley.nz/databases.html) (on SQL and the like)
+
+## Cheatsheets
+
+- [Data Import](https://github.com/rstudio/cheatsheets/raw/main/data-import.pdf)
+- [Data Transformation](https://github.com/rstudio/cheatsheets/raw/main/data-transformation.pdf)
+
+Some cheatsheets will come in handy when you face special data formats, such as:
+
+- [Dates](https://github.com/rstudio/cheatsheets/raw/main/lubridate.pdf)
+- [Labelled Data](https://github.com/rstudio/cheatsheets/raw/main/labelled.pdf) (used in surveys)
+
+## Videos
+
+- Bail: [‘Data Wrangling’](https://youtu.be/sXVP9256JSQ)
+
+  This video will introduce you to some of the functions available via the `{dplyr}` package, which is part of the `{tidyverse}` package bundle. The video is simple enough to reinforce your understanding of R basics, e.g. loading packages.
+
+- Bail: [‘Data Visualization’](https://youtu.be/G2lMBNkbggg)
+
+  You might have noticed that I have slipped a few plots in the course material. Usually, I build my plots with the `{ggplot2}` package. This video provides a good example of how to use this package to produce nice plots.
+
+  As said in the previous section, visualization will be covered more at length in our next workshop.
+
+- There are a few more videos mentioned towards the end of my slides.
+
+  The total runtime of those videos is too high for you to be able to watch that many of them, but just like for the (many) readings above, you should note that they exist, that they are available for future reference, and that you will still be learning data wrangling by the end of this course.
+
+## Optional
+
+- Briatte, _[Quantitative Social Science Data][briatte23]_ (2023)
+
+  A Web page that lists many social science datasets.
+
+[briatte23]: https://f.briatte.org/teaching/quanti/data
+
+- Broman and Woo, [‘Data Organization in Spreadsheets’][broman-woo18] (_The American Statistician_, 2018)
+
+  While spreadsheet editors are not suitable for data science (see the McCullough and Yalta 2013 reading from Session 1), organising data within spreadsheets is a different topic. This article covers the basics of how to do so in order for the result to be machine-readable (i.e. understandable by a computer for import). The text is also [available outside of the paywall][broman-woo18-online].
+
+[broman-woo18]: https:://doi.org/10.1080/00031305.2017.1375989
+[broman-woo18-online]: https://kbroman.org/dataorg/
+
+- Elff, _[Data Management with R][elff20]_ (Sage, 2020)
+
+  A full book on the topic of data wrangling, with many ‘notebooks’ to illustrate how to handle survey, spatial and text data in R. Cited in the slides. I am citing this book for reference: it actually covers _more_ than we need (for now), and you have limited time, so you might prefer sticking to the other readings.
+
+[elff20]: https://www.elff.eu/book/data-management-r/
+
+- Ellis and Leek, [‘How to Share Data for Collaboration’][ellis-leek17] (_PeerJ Preprints_, 2017)
+
+  Open-access. Like the Broman and Woo 2018 reading above, part of a series of [preprints on data science][peerj-ds].
+
+[ellis-leek17]: https://doi.org/10.7287/peerj.preprints.3139v5
+[peerj-ds]: https://peerj.com/collections/50-practicaldatascistats
+
+- Wickham, [‘Tidy Data’][wickham14] (_Journal of Statistical Software_, 2014)
+
+[wickham14]: https://vita.had.co.nz/papers/tidy-data.html
+
+## Optional (SQL)
+
+Special section for those of you who need to understand how to use SQL within R!
+
+- Baumer _et al._, ch. 15: [‘Database querying using SQL’][baumer-15]
+- Baumer _et al._, ch. 16: [‘Database administration’][baumer-16]
+- Posit/RStudio, [Best Practices in Working with Databases][rstudio-db]
+
+[baumer-15]: https://mdsr-book.github.io/mdsr2e/ch-sql.html
+[baumer-16]: https://mdsr-book.github.io/mdsr2e/ch-sql2.html
+[rstudio-db]: https://solutions.posit.co/connections/db/
+
+# 4 (Visualization)
+
+## Handbooks
+
+- Irizarry, ch. 7: [‘Introduction to Data Visualization’][ids-7]
+- Irizarry, ch. 10: [‘... in practice’][ids-10]
+- Irizarry, ch. 11: [‘... principles’][ids-11]
+- Ismay and Kim, ch. 2: [‘Data Visualization’][moderndive-2]
+
+[ids-7]: https://rafalab.dfci.harvard.edu/dsbook/introduction-to-data-visualization.html
+[ids-10]: https://rafalab.dfci.harvard.edu/dsbook/gapminder.html
+[ids-11]: https://rafalab.dfci.harvard.edu/dsbook/data-visualization-principles.html
+[moderndive-2]: https://moderndive.com/2-viz.html
+
+An alternative to the chapters above is Healy's _[Data Visualization](https://socviz.co/)_ handbook, which goes a bit further into how to use `{ggplot2}` effectively:
+
+- Healy, ch. 3: [‘Make a plot’](https://socviz.co/makeplot.html#makeplot)
+- Healy, ch. 4: [‘Show the right numbers’](https://socviz.co/groupfacettx.html#groupfacettx)
+- Healy, ch. 5: [‘Graph tables, add labels, make notes’](https://socviz.co/workgeoms.html#workgeoms)
+
+The Healy handbook even has a chapter on maps, which we only touched upon and will come back to at the end of the course:
+
+- Healy, ch. 7: [‘Draw maps’](https://socviz.co/maps.html#maps)
+
+Last, note that there is also an entire [‘Visualize’](https://r4ds.hadley.nz/visualize.html) section in the Wickham and Grolemund handbook:
+
+- Wickham _et al._, ch. 11: [‘Layers’](https://r4ds.hadley.nz/layers.html)
+- Wickham _et al._, ch. 12: [‘Exploratory data analysis’](https://r4ds.hadley.nz/eda)
+- Wickham _et al._, ch. 13: [‘Communication’](https://r4ds.hadley.nz/communication.html)
+
+## Cheatsheets
+
+- [Data Transformation](https://github.com/rstudio/cheatsheets/raw/main/data-transformation.pdf) (again)
+- [Data Visualization](https://github.com/rstudio/cheatsheets/raw/main/data-visualization.pdf)
+
+## Videos
+
+- Bail: [‘Data Wrangling’](https://youtu.be/sXVP9256JSQ)
+
+  This video was also already assigned last week. It is still relevant to watch it now if you did not next week, as it covers the basics of data wrangling.
+
+- Bail: [’Data Visualization’](https://youtu.be/G2lMBNkbggg)
+
+  This video was also already assigned last week. It shows the same kind of operations that we did interactively ('live') in class.
+
+## Optional
+
+- Chang, _[R Graphics Cookbook][chang23]_ (O'Reilly, 2nd ed., 2023)
+
+  Free online.
+
+[chang23]: https://r-graphics.org/
+
+- Munzner, _[BOOK TITLE][munzner]_ (##, ####)
+
+[munzner]: /
+
+- Tufte, _VDQI_ (##, ####)
+
+  A beautiful treaty on data visualization. The kind of book that you will make you fall in love with a topic, and that you will keep mentioning over the years on every possible occasion.
+
+- Wickham, [‘A Layered Grammar of Graphics’][wickham10] (_Journal of Computational and Graphical Statistics_, 2010)
+
+  Hadley Wickham is the main author of the `{ggplot2}` package, which implements the ‘grammar of graphics’ logic in R. This article explains what that grammar, which was designed by [Leland Wilkinson](https://en.wikipedia.org/wiki/Leland_Wilkinson), actually is.
+
+[wickham10]: https://vita.had.co.nz/papers/layered-grammar.html
+
+- Wickham _et al._, _[ggplot2: Elegant Graphics for Data Analysis][ggplot2-book]_ (Springer, 3rd ed., 2023)
+
+  The book that explains the complete mechanics of `{ggplot2}`. Free online.
+
+[ggplot2-book]: https://ggplot2-book.org/
+
+- Wilke, _[Fundamentals of Data Visualization][wilke]_ (O'Reilly, ####)
+
+[wilke]: https://clauswilke.com/dataviz/
+
+# 5 (Description)
+
+## Handbooks
+
+- Irizarry, ch. 12: [‘Summary statistics’][ids-12]
+
+  This chapter covers summary statistics (mean, median, percentiles etc.) and their relationship to density curves, boxplots, and the normal distribution. It also explains methods to identify outliers.
+
+[ids-12]: https://rafalab.dfci.harvard.edu/dsbook/summary-statistics.html
+
+- Irizarry, ch. 14: [‘Random variables’][ids-14]
+
+  This chapter explains how the theoretical properties of random variables and probability distributions can be leveraged to estimate population statistics from samples. The key concept that connects them is the standard error (SE). The chapter covers the Central Limit Theorem (CLT) and the Law of Large Numbers (LLN), which explain why we strive for large sample sizes (large ‘N’) when we collect data.
+
+[ids-14]: https://rafalab.dfci.harvard.edu/dsbook/random-variables.html
+
+- Irizarry, ch. 15: [‘Statistical inference’][ids-15] (up to Section 15.7)
+
+  This chapter covers estimation (going from ‘sample’ to ’population’), confidence intervals, _p_-values, and two association tests: the Chi-square test, and odds ratios.
+
+[ids-15]: https://rafalab.dfci.harvard.edu/dsbook/inference.html
+
+- Ismay and Kim, Appendix A: [‘Statistical Background’][moderndive-a]
+
+  This reading is presented as a glossary. It covers basic summary statistics (mean, median, etc.), the normal distribution, and log10 transformations. We use log-transformations at several points in this course, so take a look at that part if you are not familiar with them.
+
+[moderndive-a]: https://moderndive.com/A-appendixA.html
+
+At that stage, however, I also want to introduce another handbook, Llaudet and Imai's _[Data Analysis for Social Science][llaudet-imai]_, which comes with more details on the statistical side of things, and which also includes lots of R code examples. I recommend reading the following chapters:
+
+- Llaudet and Imai, ch. 3: ‘Inferring population characteristics…’
+- Llaudet and Imai, ch. 6: ‘Probability’
+- Llaudet and Imai, ch. 7: ‘Quantifying uncertainty’
+
+[llaudet-imai]: https://press.princeton.edu/books/hardcover/9780691199429/data-analysis-for-social-science
+
+## Videos
+
+- Rooduijn _et al._, Basic Statistics Module 4: [‘Probability distributions’][rooduijn-b4]
+- Rooduijn _et al._, Basic Statistics Module 5: [‘Sampling distributions’][rooduijn-b5]
+- Rooduijn _et al._, Basic Statistics Module 6: [‘Confidence intervals’][rooduijn-b6]
+
+[rooduijn-b4]: https://www.youtube.com/playlist?list=PLyLpEs0x9BnlQ9yc8ZJd6KDm2TGxMYbLV
+[rooduijn-b5]: https://www.youtube.com/playlist?list=PLyLpEs0x9BnnhqKaehi7X42p-hET5Hu0w
+[rooduijn-b6]: https://www.youtube.com/playlist?list=PLyLpEs0x9Bnnq2P2jx8HvvBnUxqzBeXFr
+
+## Optional
+
+- Ismay and Kim, ch. 7: [‘Sampling’][moderndive-7]
+
+  A full dive into how sampling works, and what we can derive from it. Ends on an interesting section on polls, which is a bit more developed than what you might have read on that topic in Irizarry's handbook.
+
+[moderndive-7]: https://moderndive.com/7-sampling.html
+
+- Ismay and Kim, ch. 8: [‘Bootstrapping and confidence intervals’][moderndive-8]
+
+  This chapter goes deeper into the core topics of the session. It specifically covers bootstrapping, a method that involves resampling the data in order to produce ‘bootstrapped’ confidence intervals. To see how to use those in association tests, take a look at Appendix B of the book, [‘Inference Examples’][moderndive-b].
+
+[moderndive-8]: https://moderndive.com/8-confidence-intervals.html
+[moderndive-b]: https://moderndive.com/B-appendixB.html
+
+# 6 (Association)
+
+## Handbooks
+
+For this week, I want to recommend fewer readings, from two handbooks that I have not recommended so far:
+
+- Gerring and Christenson, ch. 20: ’Statistical Inference’
+- Gerring and Christenson, ch. 21: ‘Bivariate Statistics’ (up to p. 322)
+
+  This is a theory-only handbook, with no R code. I have successfully assigned it in other courses, and am giving it a try in this one. Read it if you have never studied association tests before, or if you need a refresher on how they work. The chapters are very short, to the point, and well illustrated.
+
+- Imai, _Quantitative Social Science_, ch. 7 -- ‘Uncertainty’
+
+  This chapter covers the same theoretical points as those above, and adds a bunch of useful examples with R code.
+
+## Videos
+
+- Rooduijn _et al._, Basic Statistics Module 7: [‘Significance tests’][rooduijn-b7]
+- Rooduijn _et al._, Inferential Statistics Module 1: [‘Comparing two groups’][rooduijn-i1]
+- Rooduijn _et al._, Inferential Statistics Module 2: [‘Categorical association’][rooduijn-i2]
+
+[rooduijn-b7]: https://www.youtube.com/playlist?list=PLyLpEs0x9BnkUdochj7JEC-2javLshojj
+[rooduijn-i1]: https://www.youtube.com/playlist?list=PLyLpEs0x9Bnl2e68nd7M6lecUqUNu2Sgn
+[rooduijn-i2]: https://www.youtube.com/playlist?list=PLyLpEs0x9BnkqWS0k674CckSeAeJ4A3W7
+
+(Also note that this ‘Inferential Statistics’ course has modules that we will not cover at all, e.g. [non-parametric tests](https://www.youtube.com/playlist?list=PLyLpEs0x9Bnmq_FhZ3HymLnTqA2ecHgnh), which are complementary to those that we are looking at in class, and [analysis of variance](https://www.youtube.com/playlist?list=PLyLpEs0x9BnkO9SHYqGBslnKGt7V8jp6O), which we will ignore entirely in order to focus on regression models.)
+
+## Optional
+
+- Gelman et al. _[Regression and Other Stories](https://avehtari.github.io/ROS-Examples/)_ (Cambridge University Press, 2020), ch. 3 (‘Some basic methods in mathematics and probability’) and 4 (‘Statistical inference’)
+
+  A fuller treatment of the basics: weighted averages, logarithms, probability distributions, standard errors, statistical significance and hypothesis testing. The authors are rightfully hostile to a lot of the language used to describe _p_-values and errors: read the second chapter to understand why. The rest of the book covers regression modelling in depth, using Bayesian inference: I will recommend it again (as an optional reading) in due time.
+
+- Ismay and Kim, ch. 9: [‘Hypothesis testing’][moderndive-9]
+
+  This chapter is interesting because it shows how to use the `{infer}` package to perform association tests from bootstrapped statistics (see the optional readings of the previous session for an introduction to those). The chapter also contains a helpful section on [interpreting hypothesis tests](https://moderndive.com/9-hypothesis-testing.html#ht-interpretation).
+
+[moderndive-9]: https://moderndive.com/9-hypothesis-testing.html
+
+# 7 (Correlation)
+
+## Handbooks
+
+- (???) Ismay and Kim, ch. 5: [‘Basic regression’][moderndive-5]
+
+  Anticipates on next week.
+
+[moderndive-5]: https://moderndive.com/5-regression.html
+
+## Videos
+
+...
+
+## Optional
+
+...
+
+# 8 (Regression)
+
+## Handbooks
+
+- Gerring and Christenson, _Applied Social Science Methodology_, ch. 22: ’Regression’
+- Imai, _Quantitative Social Science_, ch. 4: ‘Prediction’
+- (???) Ismay and Kim, ch. 6: [‘Multiple regression’][moderndive-6]
+- (???) Ismay and Kim, ch. 10: [‘Inference for regression’][moderndive-10]
+- (???) Rodrigues, ch. 6: [‘Statistical models’](https://modern-rstats.eu/statistical-models.html)
+
+[moderndive-6]: https://moderndive.com/6-multiple-regression.html
+[moderndive-10]: https://moderndive.com/10-inference-for-regression.html
+
+## Videos
+
+- ~~Bail: [Linear models](https://youtu.be/Ql_vfdAec2Y)~~
+- El Khadir: [Linear Regression in 2 Minutes][vexpl]
+
+  From the Visually Explained YouTube channel. Start with this. Uses ML language.
+
+- Rooduijn _et al._, Inferential Statistics Module 3: [‘Simple regression’][rooduijn-i3]
+- Rooduijn _et al._, Inferential Statistics Module 4: [‘Multiple regression’][rooduijn-i4]
+
+[rooduijn-i3]: https://www.youtube.com/playlist?list=PLyLpEs0x9BnmZFXpKpWgEUMmu1Fv-n_O9
+[rooduijn-i4]: https://www.youtube.com/playlist?list=PLyLpEs0x9BnnDik99xLBH1yxkUCL4E7jk
+[vexpl]: https://youtu.be/CtsRRUddV2s
+
+## Optional
+
+- (???) Caffo, _[Regression Models for Data Science in R](https://leanpub.com/regmods)_, all chapters until 'Generalized Linear Models'.
+
+  This handbook covers the basics in great detail, and comes with videos and coded examples. You can probably skip most of the mathematical explanations, or jump to the Hanck _et al._ handbook below for a more compact treatment.
+
+- Gelman et al. _[Regression and Other Stories](https://avehtari.github.io/ROS-Examples/)_ (Cambridge University Press, 2020)
+
+  Everything that we do in this course is done through Frequentist inference, but this book will show you that there is another way to think statistically: go through it for an introduction to Bayesian reasoning and inference, an advanced topic on which there is a [dedicated pge on the course wiki](https://github.com/briatte/dsr/wiki/Going-Bayesian).
+
+- Hanck _et al._, ch. 4: [‘Linear Regression with One Regressor’][hanck-4]
+- Hanck _et al._, ch. 6: [‘Regression Models with Multiple Regressors’][hanck-6]
+- Hanck _et al._, ch. 9: [‘Assessing Studies Based on Multiple Regression’][hanck-9]
+
+[hanck-4]: https://www.econometrics-with-r.org/4-lrwor.html
+[hanck-6]: https://www.econometrics-with-r.org/6-rmwmr.html
+[hanck-9]: https://www.econometrics-with-r.org/9-asbomr.html
+
+  This handbook covers a bit more ground, and also comes with coded examples. Chapter 9 is particularly useful to understand regression diagnostics.
+
+- Healy, ch. 7: [‘Work with models’][healy-7]
+
+  This chapter shows how to use the `{broom}` package to manipulate model results. You should, however, be able to get the same ideas from the code used in our last session.
+
+[healy-7]: https://socviz.co/modeling.html
+
+- Kam and Franzese, _[Modeling and Interpreting Interactive Hypotheses in Regression Analysis][kam-franzese07]_ (University of Michigan Press, 2007)
+
+  This book is all about interaction terms in regression models, when to use them, and how to interpret them. See esp. ch. 2 (‘Interactions in Social Science’) and 3 (‘Theory to Practice’).
+
+[kam-franzese07]: https://www.press.umich.edu//206920
+
+- Sanchez and Marzban, ch. 5: [‘Linear regression’][amaw-5]
+
+  This reading clearly shows what the intuition behind linear regression is, and also gives you its mathematical foundations in matrix algebra and a few equations. Skip those if you find them too challenging, and focus on the geometrical insights, which are perfectly understandable on their own.
+
+[amaw-5]: https://allmodelsarewrong.github.io/ols.html
+
+- Schrodt, [‘Seven Deadly Sins of Contemporary Quantitative Political Analysis’][schrodt14] (_Journal of Peace Research_, 2014)
+
+  [Preprint available.][schrodt10] Some hard truths about how (mostly linear) regression is misused in our academic discipline. Any scientific method that gets used a lot will suffer from overuse. This paper is a detailed critique of what form that overuse takes in political science research, and in similar research fields.
+
+[schrodt10]: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1661045
+[schrodt14]: https://doi.org/10.1177/0022343313499597
+
+- Shalizi, _[The Truth About Linear Regression][talr19]_ (2019)
+
+  Free to read online. Delivers exactly what it says on the tin: the truth about linear regression, in 406 detailed pages. A much longer version of the Sanchez and Marzban reading above, one might say, with much harder mathematical parts. Check chapter 13 on regression diagnostics in particular.
+
+[talr19]: https://www.stat.cmu.edu/~cshalizi/TALR/
+
+- Silge, [‘Predict childcare costs in US counties with `xgboost` and early stopping’][silge-xgboost] (2023)
+
+  A screencast video that shows how to perform regression within a machine learning workflow, using XGBoost (eXtreme Gradient Boosting). Watch this if you are curious about machine learning, which is performed here with functions from the `{tidymodels}` package bundle.
+
+[silge-xgboost]: https://youtu.be/OMn1WCNufo8
+
+- Wickham _et al._, [‘Visualizing Statistical Models’][wickham15] (_Statistical Analysis and Data Mining_, 2015)
+
+  [Preprint available.][wickham15-preprint] A paper on how to visualize models, and why doing so is crucial. The transition [from tables to graphs][kastellec-leoni07] is still very much an ongoing process in academic research.
+
+[wickham15]: https://vita.had.co.nz/papers/model-vis.html
+[wickham15-preprint]: https://doi.org/10.1002/sam.11271
+[kastellec-leoni07]: https://doi.org/10.1017/S1537592707072209
+
+# Week 9 (nonlinearity)
+
+## Handbooks
+
+...
+
+## Videos
+
+...
+
+## Optional
+
+- Sanchez and Marzban, ch. 25: [‘Logistic regression’][amaw-25]
+
+  This chapter explains the mathematical underpinnings of logistic regression. Read it to understand why logistic regression is a generalization of what we have covered earlier with linear regression, and to understand how the estimation of the model differs from OLS.
+
+[amaw-25]: https://allmodelsarewrong.github.io/logistic.html
+
+# 10 (Surveys)
+
+## Handbooks
+
+- Zimmer _et al._, [Tidy Survey Book][zimmer] (forthcoming)
+
+  An online handbook on survey analysis with the `{survey}` and `{srvyr}` packages. Not yet finished, but already very helpful in its currnt form.
+
+[zimmer]: https://tidy-survey-r.github.io/tidy-survey-book/
+
+- Fugard, _Using R for Social Research_, ch. 9: [‘Complex surveys’][fugard-9] (2022)
+
+  A tutorial turned into an online book. The rest of the book is also excellent.
+
+[fugard-9]: https://inductivestep.github.io/R-notes/complex-surveys.html
+
+- Vegetti
+
+  Actually a tutorial.
+
+## Videos
+
+- [x] Open University, [Opinion polls in a nutshell](https://www.youtube.com/playlist?list=PLhQpDGfX5e7DKIcSVHcrk3R3YuH7dmtxo), 2015
+- [x] Pew Research Center, [Survey Basics](https://www.pewresearch.org/topic/methodological-research/survey-basics/), 2018-2019
+  - [Can we still trust polls?](https://www.pewresearch.org/fact-tank/2018/05/14/can-we-still-trust-polls/)
+  - [Methods 101: How is polling done around the world?](https://www.pewresearch.org/methods/2019/07/16/video-how-is-polling-done-around-the-world/)
+  - [Methods 101: Random Sampling](https://www.pewresearch.org/methods/2017/05/12/methods-101-video-random-sampling/)
+  - [Methods 101: What are nonprobability surveys?](https://www.pewresearch.org/methods/2018/08/06/video-explainer-what-are-nonprobability-surveys/)
+  - [Methods 101: Survey Question Wording](https://www.pewresearch.org/methods/2018/03/21/methods-101-video-question-wording/)
+  - [Phone vs. online surveys: Why do respondents’ answers sometimes differ by mode?](https://www.pewresearch.org/methods/2019/02/07/methods-101-mode-effects/)
+
+## Optional
+
+- Damico, [’Transitioning to R: Replicating SAS, Stata, and SUDAAN Analysis Techniques in Health Policy Data’][damico09], _R Journal_, 2009
+
+  A detailed look at how to handle survey weights in different statistical software, with a focus on obtaining identical results in R and in other software packages. Free to read online.
+
+[damico09]: https://journal.r-project.org/archive/2009/RJ-2009-018/index.html
+[damico09-doi]: https://doi.org/10.32614/RJ-2009-018
+
+- Gelman, [’Struggles with Survey Weighting and Regression Modeling’][gelman07], _Statistical Science_, 2007
+
+  The first sentence of the article says it all: survey weighting is a mess, and it is hard to correctly use survey weights in any statistical software. The article explains why, and why it is still important to use them.
+
+[gelman07]: https://www.stat.columbia.edu/~gelman/research/published/STS226.pdf
+[gelman07-doi]: https://doi.org/10.1214/088342306000000691
+
+- McNamara and Horton, [’Wrangling Categorical Data in R’][mcnamara-horton18], _The American Statistician_, 2018
+
+  A lot of survey data come as categorical data. Handling that kind of data in R requires an understanding of factors. This paper covers the basics, using both base R and the `{forcats}` package, which offers a set of helpful functions to deal with that data type. The text is [available as a preprint][mcnamara-horton18-preprint].
+
+[mcnamara-horton18]: https://doi.org/10.1080/00031305.2017.1356375
+[mcnamara-horton18-preprint]: https://arxiv.org/abs/1610.00985
+
+# 11 (Classification)
+
+- PCA/MCA: `{explor}` (mentioned in slides, not used in class)
+
+## Handbooks
+
+Core:
+
+- Baumer _et al._, ch. 12: [‘Unsupervised learning’][baumer-12]
+
+[baumer-12]: [Unsupervised learning](https://mdsr-book.github.io/mdsr2e/ch-learningII.html
+
+- (???) [Zumel and Mount 2019][zumel-mount19], ch. 9 (cited for data)
+
+[zumel-mount19]: https://www.manning.com/books/practical-data-science-with-r-second-edition
+
+- Waggoner, _[Modern Dimension Reduction][mdr-book]_ (Cambridge University Press, 2021)
+
+  See ch. 2. The entire book is available as a [free preprint][mdr-preprint], and the [full code and data][mdr-github] are available on GitHub.
+
+[mdr-book]: https://www.cambridge.org/core/elements/abs/modern-dimension-reduction/D1506D1D7D51CC4EF375E4633D54F377
+[mdr-preprint]: https://arxiv.org/abs/2103.06885
+[mdr-github]: https://github.com/pdwaggoner/dimension-reduction-CUP/
+
+- Waggoner, _[Unsupervised Machine Learning for Clustering in Political and Social Research][waggoner20]_ (Cambridge University Press, 2020)
+
+  See ch. 2—4 in particular.
+
+[waggoner20]: https://www.cambridge.org/core/elements/unsupervised-machine-learning-for-clustering-in-political-and-social-research/BF62D1E8F6DB3237D5CE524FBFCBA33A
+
+Optional:
+
+- James _et al._, _[An Introduction to Statistical Learning][isl]_ (Springer, 2013), ch. 10: ‘Unsupervised Learning’
+
+  A one-chapter introduction to Principal Components Analysis (PCA) and clustering.
+
+[isl]: https://www.springer.com/de/book/9781461471370
+
+- Sanchez and Marzban, ch. 4: [‘Principal Components Analysis’][amaw-4]
+- Sanchez and Marzban, ch. 30: [‘Clustering’][amaw-30]
+- Sanchez and Marzban, ch. 31: [’_K_-Means’][amaw-31]
+- Sanchez and Marzban, ch. 32: [‘Hierarchical Clustering’][amaw-32]
+
+  More detailed chapters on the various methods covered in the James _et al._ reading. Those chapters are very well illustrated, not with R examples, with actual illustrations that explain the logic followed by the different methods and algorithms covered.
+
+[amaw-4]: https://allmodelsarewrong.github.io/pca.html
+[amaw-30]: https://allmodelsarewrong.github.io/clustering.html
+[amaw-31]: https://allmodelsarewrong.github.io/kmeans.html
+[amaw-32]: https://allmodelsarewrong.github.io/hclus.html
+
+## Videos
+
+- Pew Research Center, [Methods 101: What is machine learning, and how does it work?](https://www.pewresearch.org/methods/2020/06/04/video-what-is-machine-learning-and-how-does-it-work/), 2020
+- Savage on Bourdieu: https://www.youtube.com/watch?t=2229&v=EsUy3wV7O5A
+- Josh Starmer, [StatQuest videos on PCA et al.](https://www.youtube.com/c/joshstarmer/search?query=pca)
+- [Visually Explained](https://www.youtube.com/@VisuallyExplained/videos)
+  - [Principal Component Analysis (PCA)](https://www.youtube.com/watch?v=FD4DeN81ODY) (in 6 minutes)
+  - [Support Vector Machine (SVM) in 2 minutes](https://www.youtube.com/watch?v=_YPScrckx28)
+- Silge, [Dimensionality reduction of UN voting patterns](https://youtu.be/ZByO3D7faPs) ([blog post](https://juliasilge.com/blog/un-voting/))
+
+## Optional
+
+- Breiman, [‘Statistical Modeling: The Two Cultures’][breiman01] (_Statistical Science_, 2001)
+
+[breiman01]: https://doi.org/10.1214/ss/1009213726
+
+- Conlen and Hohman, _[The Beginner's Guide to Dimensionality Reduction][conlen-hohman]_ (2018)
+
+  A visual explanation of the topic. Cited in the slides.
+
+[conlen-hohman]: https://dimensionality-reduction-293e465c2a3443e8941b016d.vercel.app/
+
+# 12 (Extensions)
+
+## Handbooks
+
+On maps:
+
+- Baumer _et al._, ch. 17: [‘Working with geospatial data’][baumer-17]
+- Baumer _et al._, ch. 18: [‘Geospatial computations’][baumer-18]
+
+[baumer-17]: https://mdsr-book.github.io/mdsr2e/ch-spatial.html
+[baumer-18]: https://mdsr-book.github.io/mdsr2e/ch-spatial2.html
+
+- Pebesma and Bivand, _[Spatial Data Science](https://r-spatial.org/book/)_ (2022)
+- Lovelace _et al._, _[Geocomputation with R](https://r.geocompx.org/)_ (2022)
+- Jung, _[Spatial Analysis with R](https://chiajung-yeh.github.io/Spatial-Analysis/)_ (2023)
+
+On text:
+
+- Ornstein, _[Text as Data](https://joeornstein.github.io/text-as-data/)_ (course/book companion)
+- Silge and Robinson, _[Tidy Text Mining](https://www.tidytextmining.com/)_ (2022)
+- Hvitfeldt and Silge, _[Supervised Machine Learning for Text Analysis in R](https://smltar.com/)_ (2022)
+
+On going further with R:
+
+- Baumer _et al._, _[Modern Data Science with R](https://mdsr-book.github.io/mdsr2e/) (2nd ed., CRC Press, 2021)
+
+  A book that covers the same topics as the course, but pushes a bit deeper into each of them, with some bonus chapters on SQL databases, geospatial models and network data. If I had to recommend a single book to read after taking this course, it would likely be that one.
+
+- Kuhn and Silge, [Tidy Modeling with R](https://www.tmwr.org/) (O'Reilly, 2023)
+
+  A book that introduces the `{tidymodels}` package bundle, which allows to fit many statistical and machine learning models (as also shown through Julia Silge's excellent videos). Free to read online.
+
+## Videos
+
+- SICSS 2020, text analysis
+  - An Introduction to Text Analysis: https://youtu.be/pLsC4UyzX_U
+  - Text Analysis Basics: https://youtu.be/TAlO-5NJB7I
+  - Dictionary-Based Text Analysis (TF-IDF): https://youtu.be/wSIi2ZRKjaE
+  - Text Networks: https://youtu.be/-2dBI2ULcQw
+  - Topic Models: https://youtu.be/IUAHUEy1V0Q
+- David Robinson
+- [Julia Silge](https://www.youtube.com/@JuliaSilge/videos)
+
+## Optional
+
+- [CRAN Task Views](https://cran.r-project.org/web/views/)
+  - https://cran.r-project.org/web/views/Econometrics.html
+  - https://cran.r-project.org/web/views/Spatial.html
+  - https://cran.r-project.org/web/views/WebTechnologies.html
+- Jennifer Bryan _et al._, _[Happy Git with R](https://happygitwithr.com/)_, n.d.
+- RStudio/Posit, [R Markdown](https://rmarkdown.rstudio.com/)
+- RStudio/Posit, [Quarto](https://quarto.org/)
+- [[Going with Python]]
+- [[Going with Bayesian]]
+
+---
+
+# P.S. links
+
+Links for the final email:
+
+- Confidence intervals
+- APC effects
+- Spotify playlist
