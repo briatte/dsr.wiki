@@ -171,7 +171,7 @@ This course is 100% in English, but its wiki has a page with [stuff in French](h
 
 - McNamara, [’Key Attributes of a Modern Statistical Computing Tool’][mcnamara19] (_The American Statistician_, 2019)
 
-  [Preprint available][mcnamara19-preprint]. This article lists the qualities that are gradually being built into statistical software like R. Note the importance of the learning curve for beginners, and the importance of visualization.
+  [Free preprint.][mcnamara19-preprint] This article lists the qualities that are gradually being built into statistical software like R. Note the importance of the learning curve for beginners, and the importance of visualization.
 
 [mcnamara19]: https://doi.org/10.1080/00031305.2018.1482784
 [mcnamara19-preprint]: https://arxiv.org/abs/1610.00985
@@ -414,7 +414,7 @@ Last, note that there is also an entire [‘Visualize’](https://r4ds.hadley.nz
 
 - Wickham _et al._, [‘Visualizing Statistical Models’][wickham15] (_Statistical Analysis and Data Mining_, 2015)
 
-  [Preprint available.][wickham15-preprint] A paper on how to visualize various kinds of models, and why doing so is crucial. The transition [from tables to graphs][kastellec-leoni07] is still very much an ongoing process in academic research, and R is [helping with that][dotwhisker].
+  [Free preprint.][wickham15-preprint] A paper on how to visualize various kinds of models, and why doing so is crucial. The transition [from tables to graphs][kastellec-leoni07] is still very much an ongoing process in academic research, and R is [helping with that][dotwhisker].
 
 [wickham15]: https://doi.org/10.1002/sam.11271
 [wickham15-preprint]: https://vita.had.co.nz/papers/model-vis.html
@@ -627,10 +627,10 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 
 - Schrodt, [‘Seven Deadly Sins of Contemporary Quantitative Political Analysis’][schrodt14] (_Journal of Peace Research_, 2014)
 
-  [Preprint available.][schrodt10] Some hard truths about how (mostly linear) regression is misused in our academic discipline. Any scientific method that gets used a lot will suffer from overuse. This paper is a detailed critique of what form that overuse takes in political science research, and in similar research fields.
+  [Free preprint.][schrodt10] Some hard truths about how (mostly linear) regression is misused in our academic discipline. Any scientific method that gets used a lot will suffer from overuse. This paper is a detailed critique of what form that overuse takes in political science research, and in similar research fields.
 
-[schrodt10]: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1661045
 [schrodt14]: https://doi.org/10.1177/0022343313499597
+[schrodt10]: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1661045
 
 - Shalizi, _[The Truth About Linear Regression][talr19]_ (2019)
 
@@ -670,15 +670,24 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 
 ## Optional
 
-- Boehmke and Greenwell, _Hands-On Machine Learning with R_ (CRC Press, 2020), ch. 5: [‘Logistic regression’](https://bradleyboehmke.github.io/HOML/logistic-regression.html)
+- Boehmke and Greenwell, _Hands-On Machine Learning with R_ (CRC Press, 2020), ch. 5: [‘Logistic regression’][homl-5]
 
   As the title indicates, this chapter comes from a machine learning book, which means that the vocabulary used will be a bit different than what we have used in class so far. The text will still make sense, at least up to Section 5.5 (and read beyond that section if you are interested in the general logic of machine learning, which we will talk about again later on in the course).
+
+[homl-5]: https://bradleyboehmke.github.io/HOML/logistic-regression.html
 
 - Sanchez and Marzban, ch. 25: [‘Logistic regression’][amaw-25]
 
   This chapter explains the mathematical underpinnings of logistic regression. Read it to understand why logistic regression is a generalization of what we have covered earlier with linear regression, and to understand how the estimation of the model differs from OLS.
 
 [amaw-25]: https://allmodelsarewrong.github.io/logistic.html
+
+- Vegetti, _[Introduction to Generalized Linear Modeling (GLM)][vegetti17]_ (2017)
+
+  A short course that covers the basics that you will need for this course: logit and probit models (you can skip the parts on probit), Maximum Likelihood Estimation (MLE), and how to interpret (log-)odds, odds ratios and interaction terms. The last set of slides goes beyond our scope by also covering ordinal and multinomial logit. Very much recommended as a 'GLM 101' crash course. Comes with R lab sessions: check out [Day 3][vegetti18-lab3] in particular.
+
+[vegetti18]: https://federicovegetti.github.io/teaching/ecpr_glm/index.html
+[vegetti18-lab3]: https://federicovegetti.github.io/teaching/ecpr_glm/lab/Day3_lab.html
 
 # 10 (Surveys)
 
@@ -696,14 +705,20 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 
 [fugard-9]: https://inductivestep.github.io/R-notes/complex-surveys.html
 
-- Vegetti
+- Vegetti, _[Introduction to Survey Statistics][vegetti18]_ (2018)
 
-  A tutorial.
+  A short course that covers survey methods, survey weights and measurement, in 3 sets of compact slides. Very much recommended as a 'Survey 101' crash course. Comes with R lab sessions: check out [Day 2][vegetti18-lab2] in particular.
+
+[vegetti18]: https://federicovegetti.github.io/teaching/heidelberg_2018/
+[vegetti18-lab2]: https://federicovegetti.github.io/teaching/heidelberg_2018/lab/sst_lab_day2.html
 
 ## Videos
 
-- Open University, [Opinion polls in a nutshell](https://www.youtube.com/playlist?list=PLhQpDGfX5e7DKIcSVHcrk3R3YuH7dmtxo), 2015
-- Pew Research Center, [Survey Basics](https://www.pewresearch.org/topic/methodological-research/survey-basics/), 2018-2019
+- Open University, [Opinion polls in a nutshell](https://www.youtube.com/playlist?list=PLhQpDGfX5e7DKIcSVHcrk3R3YuH7dmtxo) (2015)
+
+  The shortest introduction to the topic that you will be able to watch: the total runtime is 10 minutes at most. Focuses on opinion polls and forecasting.
+
+- Pew Research Center, [Survey Basics](https://www.pewresearch.org/topic/methodological-research/survey-basics/) (2018-2019)
   - [Can we still trust polls?](https://www.pewresearch.org/fact-tank/2018/05/14/can-we-still-trust-polls/)
   - [Methods 101: How is polling done around the world?](https://www.pewresearch.org/methods/2019/07/16/video-how-is-polling-done-around-the-world/)
   - [Methods 101: Random Sampling](https://www.pewresearch.org/methods/2017/05/12/methods-101-video-random-sampling/)
@@ -711,28 +726,30 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
   - [Methods 101: Survey Question Wording](https://www.pewresearch.org/methods/2018/03/21/methods-101-video-question-wording/)
   - [Phone vs. online surveys: Why do respondents’ answers sometimes differ by mode?](https://www.pewresearch.org/methods/2019/02/07/methods-101-mode-effects/)
 
+  A more detailed series of excellent, very understandable videos, with many more details on survey methodology. From an institute that has extensive experience with running worldwide cross-country surveys.
+
 ## Optional
 
-- Damico, [’Transitioning to R: Replicating SAS, Stata, and SUDAAN Analysis Techniques in Health Policy Data’][damico09], _R Journal_, 2009
+- Damico, [’Transitioning to R: Replicating SAS, Stata, and SUDAAN Analysis Techniques in Health Policy Data’][damico09-doi] (_R Journal_, 2009)
 
-  A detailed look at how to handle survey weights in different statistical software, with a focus on obtaining identical results in R and in other software packages. Free to read online.
+  [Free to read online.][damico09] A detailed look at how to handle survey weights in different statistical software, with a focus on obtaining identical results in R and in other software packages. Free to read online.
 
-[damico09]: https://journal.r-project.org/archive/2009/RJ-2009-018/index.html
 [damico09-doi]: https://doi.org/10.32614/RJ-2009-018
+[damico09]: https://journal.r-project.org/archive/2009/RJ-2009-018/index.html
 
-- Gelman, [’Struggles with Survey Weighting and Regression Modeling’][gelman07], _Statistical Science_, 2007
+- Gelman, [’Struggles with Survey Weighting and Regression Modeling’][gelman07-doi] (_Statistical Science_, 2007)
 
-  The first sentence of the article says it all: survey weighting is a mess, and it is hard to correctly use survey weights in any statistical software. The article explains why, and why it is still important to use them.
+  [Free to read online.][gelman07] The first sentence of the article says it all: survey weighting is a mess, and it is hard to correctly use survey weights in any statistical software. The article explains why, and why it is still important to use them.
 
-[gelman07]: https://www.stat.columbia.edu/~gelman/research/published/STS226.pdf
 [gelman07-doi]: https://doi.org/10.1214/088342306000000691
+[gelman07]: https://www.stat.columbia.edu/~gelman/research/published/STS226.pdf
 
-- McNamara and Horton, [’Wrangling Categorical Data in R’][mcnamara-horton18], _The American Statistician_, 2018
+- McNamara and Horton, [’Wrangling Categorical Data in R’][mcnamara-horton18-doi] (_The American Statistician_, 2018)
 
-  A lot of survey data come as categorical data. Handling that kind of data in R requires an understanding of factors. This paper covers the basics, using both base R and the `{forcats}` package, which offers a set of helpful functions to deal with that data type. The text is [available as a preprint][mcnamara-horton18-preprint].
+  [Free preprint.][mcnamara-horton18] A lot of survey data come as categorical data. Handling that kind of data in R requires an understanding of factors. This paper covers the basics, using both base R and the `{forcats}` package, which offers a set of helpful functions to deal with that data type.
 
-[mcnamara-horton18]: https://doi.org/10.1080/00031305.2017.1356375
-[mcnamara-horton18-preprint]: https://arxiv.org/abs/1610.00985
+[mcnamara-horton18-doi]: https://doi.org/10.1080/00031305.2017.1356375
+[mcnamara-horton18]: https://arxiv.org/abs/1610.00985
 
 # 11 (Classification)
 
@@ -742,15 +759,16 @@ Core:
 
 - Baumer _et al._, ch. 12: [‘Unsupervised learning’][baumer-12]
 
+  This chapter covers almost the same topics as we did in class, and contains an interesting example that uses voting data from the Scottish Parliament, which was collected for a senior thesis.
+
 [baumer-12]: https://mdsr-book.github.io/mdsr2e/ch-learningII.html
 
-- (???) [Zumel and Mount 2019][zumel-mount19], ch. 9 (cited for data)
-
-[zumel-mount19]: https://www.manning.com/books/practical-data-science-with-r-second-edition
+<!-- - (???) [Zumel and Mount 2019][zumel-mount19], ch. 9 (cited for data) -->
+<!-- [zumel-mount19]: https://www.manning.com/books/practical-data-science-with-r-second-edition -->
 
 - Waggoner, _[Modern Dimension Reduction][mdr-book]_ (Cambridge University Press, 2021)
 
-  See ch. 2. The entire book is available as a [free preprint][mdr-preprint], and the [full code and data][mdr-github] are available on GitHub.
+  [Free preprint][mdr-preprint] of the entire book: see ch. 2, which focuses on PCA, in particular. The [full code and data][mdr-github] are also available on GitHub.
 
 [mdr-book]: https://www.cambridge.org/core/elements/abs/modern-dimension-reduction/D1506D1D7D51CC4EF375E4633D54F377
 [mdr-preprint]: https://arxiv.org/abs/2103.06885
@@ -758,7 +776,7 @@ Core:
 
 - Waggoner, _[Unsupervised Machine Learning for Clustering in Political and Social Research][waggoner20]_ (Cambridge University Press, 2020)
 
-  See ch. 2—4 in particular.
+  Another book on our last topic: see ch. 2—4 (on clustering, _k_means, and hierarchical clustering) in particular.
 
 [waggoner20]: https://www.cambridge.org/core/elements/unsupervised-machine-learning-for-clustering-in-political-and-social-research/BF62D1E8F6DB3237D5CE524FBFCBA33A
 
