@@ -122,11 +122,15 @@ The chapters below cover essentially the same topics. Read at least one of them,
 
 The videos for this session do not involve any R code.
 
+- Bail: [‘Installing R and RStudio’](https://youtu.be/ulIv0NiVTs4)
+
+  If needed. Also covers RStudio basics.
+
 - Rosling, [‘The best stats you’ve ever seen’](https://youtu.be/hVimVzgtD6w) (TED, 2007)
 
-  An inspirational video that you should definitely watch to understand why some people like me love stats (and plots). Rest in peace, Hans.
+  An inspirational video that you should definitely watch to understand why some people like me love stats (and plots). The screenshot in the slides is from [another, similar video](https://youtu.be/jbkSRLYSojo) (BBC Four, 2010). Rest in peace, Hans.
 
-- Tierney, [‘Statistics for Journalists’](https://www.njtierney.com/post/2013/11/01/stats-for-journo/)
+- Tierney, [‘Statistics for Journalists’](https://www.njtierney.com/post/2013/11/01/stats-for-journo/) (2013)
 
   A 30-minute video that covers the absolute basics about ’stats and numbers’ — big and little numbers, surveys (and polls), averages, uncertainty, _p_-values, correlation and causation, rare events, risk, and more. Should be compulsory watching for every student (journalist, policymaker, expert) around the world.
 
