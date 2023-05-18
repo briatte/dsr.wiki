@@ -666,13 +666,20 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 
 ## Videos
 
-...
+- Hastie and Tibshirani, Statistical Learning 4.2: [‘Logistic Regression’][statlearning-42]
+- Hastie and Tibshirani, Statistical Learning 4.3: [‘Multivariate Logistic Regression’][statlearning-43]
+
+  Two videos from an [online course on statistical learning](https://www.statlearning.com/online-course), by [two legends](https://www.youtube.com/watch?v=kr_Be9NVXOM&list=PLoROMvodv4rOzrYsAxzQyHb8n_RWNuS1e&index=17) in the field, whose [book](https://www.statlearning.com/) I will recommend when we come to the topic of classification. The videos are all about understanding the mathematics behind logistic regression, but the authors also have a [lab session][statlearning-4r1] with an example.
+
+[statlearning-42]: https://www.youtube.com/watch?v=kr_Be9NVXOM&list=PLoROMvodv4rOzrYsAxzQyHb8n_RWNuS1e&index=17
+[statlearning-43]: https://www.youtube.com/watch?v=1uJVE8bkabc&list=PLoROMvodv4rOzrYsAxzQyHb8n_RWNuS1e&index=18
+[statlearning-4r1]: https://www.youtube.com/watch?v=QEUtuHSipNE&list=PLoROMvodv4rOzrYsAxzQyHb8n_RWNuS1e&index=25
 
 ## Optional
 
 - Boehmke and Greenwell, _Hands-On Machine Learning with R_ (CRC Press, 2020), ch. 5: [‘Logistic regression’][homl-5]
 
-  As the title indicates, this chapter comes from a machine learning book, which means that the vocabulary used will be a bit different than what we have used in class so far. The text will still make sense, at least up to Section 5.5 (and read beyond that section if you are interested in the general logic of machine learning, which we will talk about again later on in the course).
+  As the title indicates, this chapter comes from a [machine learning book](https://bradleyboehmke.github.io/HOML/), which means that the vocabulary used will be a bit different than what we have used in class so far. The text will still make sense, at least up to Section 5.5 (and read beyond that section if you are interested in the general logic of machine learning, which we will talk about again later on in the course).
 
 [homl-5]: https://bradleyboehmke.github.io/HOML/logistic-regression.html
 
@@ -878,9 +885,11 @@ On going further with R:
 
   Free to read online. A book that covers the same topics as the course, but pushes a bit deeper into each of them, with some bonus chapters on SQL databases, geospatial models and network data. If I had to recommend a single book to read after taking this course, it would likely be that one.
 
-- Boehmke and Greenwell, _Hands-On Machine Learning with R_ (CRC Press, 2020)
+- Boehmke and Greenwell, _[Hands-On Machine Learning with R][homl]_ (CRC Press, 2020)
 
   Free to read online. A book that covers many of the topics that we covered in class (Sessions 8, 9 and 11 especially), plus many more, all from a machine learning perspective. Very much recommended if you are curious about ML methods and algorithms.
+
+[homl]: https://bradleyboehmke.github.io/HOML/
 
 - Kuhn and Silge, _[Tidy Modeling with R](https://www.tmwr.org/)_ (O'Reilly, 2023)
 
