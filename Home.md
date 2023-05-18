@@ -1,12 +1,10 @@
-# Readings
-
 # Course material
 
-- [[Readings]] (handbooks, videos, cheatsheets, tutorials)
+- __[[Readings]]__ (handbooks, videos, cheatsheets, tutorials)
 - [[Stuff in French]]
 - [[Going with Python]]
 - [[Going Bayesian]]
-- [[Advanced topics]] for a harder course
+- [[Advanced topics]] for one or two harder courses
 
 # Other courses
 
