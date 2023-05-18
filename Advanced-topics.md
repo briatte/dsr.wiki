@@ -1,8 +1,8 @@
 _Draft notes for an advanced version of the course. The syllabus already mentions some of the topics that were excluded due to time constraints._
 
 - 2 'intro' sessions to get started again
-- 3 more sessions on data
-- 4 more sessions on models (with refreshers in the first one)
+- 2 more sessions on data
+- 5 more sessions on models (with refreshers in the first one)
 - 3 'extra' session on text, networks and space
 
 See 'problems' at the end.
@@ -35,20 +35,26 @@ See 'problems' at the end.
   - Factors and labelled data with `{labelled}`
   - Time series with `{tsibble}` and windowed functions
   - Simple features with `{sf}`
+- Databases
+  - SQL etc. with `{dbplyr}` and friends
+  - Passing mentions of big data technology
 
-## 4. Databases
-
-- SQL etc. with `{dbplyr}` and friends
-- Passing mentions of big data technology
-
-## 5. APIs and Web scraping
+## 4. APIs and Web scraping
 
 - Example APIs with `{httr}`
 - Web scraping with `{rvest}`
 
 # Part 2. Models
 
-## 6. Linear and nonlinear models
+## 5. Linear and nonlinear models
+
+OLS and logit, plus ordinal, multinomial and count data, à la [Long and Freese][long-freese14], but using R instead of Stata.
+
+[long-freese14]: https://www.stata.com/bookstore/regression-models-categorical-dependent-variables/
+
+[Heiss 2020][heiss20] covers everything.
+
+[heiss20]: http://www.urfie.net/
 
 - Refresher on linear models
 - Refresher on logit and MLE
@@ -56,21 +62,50 @@ See 'problems' at the end.
 - Multinomial logit with `nnet::multinom` and `{mlogit}`
 - Count models, Beta regression
 
-## 7. Panel data
+## 6. Panel data, clustered standard errors, fixed and random effects
 
-- standard error corrections ([linear sandwiches](https://vgherard.github.io/posts/2023-05-14-model-misspecification-and-linear-sandwiches/))
+Fixed and random effects, standard error clustering, and other [Wooldrige-type econometrics][heiss20]. Use [Heiss 2020][heiss20] again.
+
+- [Linear sandwiches](https://vgherard.github.io/posts/2023-05-14-model-misspecification-and-linear-sandwiches/) and the like.
 - FE with `{fixest}`
 - RE with `{plm}`
 
+## 7. Natural experiments, causal inference etc.
+
+[Natural experiments][dunning12] and [causal inference][varian15]. [This course](https://github.com/UChicago-pol-methods/plsc-30600-causal-inference) has excellent slides and lots of interesting examples in the labs (and assignments). [This other one](https://github.com/UChicago-pol-methods/plsc-40502-statistical-models) might also have more.
+
+[dunning12]: https://www.cambridge.org/gb/academic/subjects/social-science-research-methods/qualitative-methods/natural-experiments-social-sciences-design-based-approach
+[varian15]: https://people.ischool.berkeley.edu/~hal/Papers/2015/cause03.pdf
+
+- Regression-discontinuity (RDD)
+- Differences-in-differences ('diff-in-diff')
+- Instrumental-variables designs
+- Synthetic controls ([`{gsynth}`](https://cran.r-project.org/package=gsynth))
+
 ## 8. Mixed models
+
+Hierarchical data (mixed/multilevel models), using [Gelman _et al._ 2022][raos] and Bayesian estimators
 
 - How it works
 - Estimation with `{lme4}`
 - Bayesian estimation with `{brms}`
 
+[raos]: https://avehtari.github.io/ROS-Examples/
+
 ## 9. Time series
 
+References:
+
+- Use [Heiss 2020][heiss20] again.
+- Hanck _et al._, _[Introduction to Econometrics with R][hanck23]_ (2023)
+- Hyndman and Athanasopoulos, _[Forecasting: Principles and Practice](https://otexts.com/fpp3/)_ (2021)
+
+Topics:
+
+- Basics, serial correlation and autoregression
 - Forecasting
+- GAMs with [`{gratia}`](https://cran.r-project.org/package=gratia)
+- Changepoint detection
 
 # Part 3. Extras
 
@@ -92,21 +127,38 @@ See 'problems' at the end.
 
 ---
 
-Problems:
+# Problems
 
-- Nothing on many interesting models
-  1. survival analysis
-  2. RDD
-  3. IV
-  4. Synthetic controls
-  5. PCA-style stuff -- CA, MCA, etc.
-- Nothing on ML (should probably be its own project, centred on `tidymodels`)
-  - learning via [L1/L2 regularization](https://mdsr-book.github.io/mdsr2e/ch-learningI.html#sec:regularization)
-  - random forests
-  - gradient-boosted trees
-  - etc.
-- Nothing on JS libraries (fair enough)
-  - interactive graphics
-  - Shiny
-  - maps with Leaflet
-  - 3D renderers
+Nothing on many interesting models:
+
+- Event/duration data through event history/survival analysis, using [Mills 2010][mills10] or something more recent
+- PCA-style stuff -- CA, MCA, etc.
+
+[mills10]: https://www.melindacmills.com/teaching-materials
+
+Nothing on ML (should probably be its own project, centred on `tidymodels`)
+
+- https://bradleyboehmke.github.io/HOML/
+- https://www.tmwr.org/
+
+In almost random order:
+
+1. Setup
+2. Workflow: training, CV
+3. Learning via [L1/L2 regularization](https://mdsr-book.github.io/mdsr2e/ch-learningI.html#sec:regularization)
+4. Random forests
+5. CART, gradient-boosted trees
+6. KNN
+7. SVM
+8. PCA
+9. ...
+10. ...
+11. ...
+12. ...
+
+~~Nothing on JS libraries~~ (fair enough):
+
+- interactive graphics
+- Shiny
+- maps with Leaflet
+- 3D renderers
