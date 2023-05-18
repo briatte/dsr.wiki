@@ -89,12 +89,21 @@ Later in the course, we will continue with R handbooks, but will also refer to m
 All sessions will come with a handful of videos to watch, if that's something that works for you. The main sources that you will encounter are:
 
 - Bail, [SICSS Boot Camp](https://www.youtube.com/playlist?list=PL9UNgBC7ODr46RSz88DCelUdhkLSpRrfZ)
+
+  Cited in Sessions 1, 2, 3 and 4.
+
 - Rooduijn _et al._, [Basic and Inferential Statistics](https://www.youtube.com/@researchmethodsandstatisti2134/playlists)
+
+  Cited in Sessions 5, 6 and 8. (???) 7?
+
 - Pew Research Center, Methods 101
-- StatQuest
-- Visually Explained
+
+  Cited in Sessions 10 and 11.
+
+- StatQuest (12)
+- Visually Explained (8, 12)
 - [David Robinson](https://www.youtube.com/user/safe4democracy/videos)
-- [Julia Silge](https://www.youtube.com/@JuliaSilge/videos)
+- [Julia Silge](https://www.youtube.com/@JuliaSilge/videos) (11, 12)
 
 ## Optional
 
