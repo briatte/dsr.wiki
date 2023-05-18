@@ -1,3 +1,5 @@
+__Work in progress.__
+
 Below are all course readings, videos and other recommended resources, as a single page. Those are sent, with comments, through course emails. I didn't find the time to write a short reading list, so I wrote a long one.
 
 __Introductions to the material:__ [Handbooks](#handbooks) · [Videos](#videos) · [Optional](#optional)
@@ -5,16 +7,6 @@ __Introductions to the material:__ [Handbooks](#handbooks) · [Videos](#videos) 
 __Jump to a session:__ [1 (Software)](#1-software) · [2 (Workflow)](#2-workflow) · [3 (Data)](#3-data) · [4 (Visualization)](#4-visualization) · [5 (Description)](#5-description) · [6 (Association)](#6-association) · [7 (Correlation)](#7-correlation) · [8 (Regression)](#8-regression) · [9 (Nonlinearity)](#9-nonlinearity) · [10 (Surveys)](#10-surveys) · [11 (Classification)](#11-classification) · [12 (Extensions)](#12-extensions) · or use the sidebar → 
 
 __Special bonus sections:__ [Help with R](#bonus-help-with-r) · [R stuff in French](#bonus-r-stuff-in-french) · [SQL](#bonus-sql) · [Web scraping](#bonus-web-scraping) · [Learning more R](#bonus-learning-more-r) · [Keeping up with R](#bonus-keeping-up-with-r) · [Varia](#bonus-various-things)
-
-__Work in progress:__
-
-- [ ] Complete -- see https://github.com/briatte/dsr/issues/14
-- [x] List (almost) all material mentioned in emails and slides
-  - [ ] Finalize: sync emails with list (working backwards…)
-- [x] Establish session-per-session roadmap
-  - [ ] __TODO: finalize Sessions 9, 10, 11__
-- [ ] Document readings in slides, with "(on Google Drive)" markers when relevant
-- [x] ~~Copy to syllabus~~ Link to wiki in syllabus
 
 # Handbooks
 
@@ -88,22 +80,40 @@ Later in the course, we will continue with R handbooks, but will also refer to m
 
 All sessions will come with a handful of videos to watch, if that's something that works for you. The main sources that you will encounter are:
 
-- Bail, [SICSS Boot Camp](https://www.youtube.com/playlist?list=PL9UNgBC7ODr46RSz88DCelUdhkLSpRrfZ)
+- Bail, [SICSS Boot Camp][sicss-boot] and [SICSS 2020][sicss-2020]
 
-  Cited in Sessions 1, 2, 3 and 4.
+  Videos from the Summer Institute in Computational Social Science ([SICSS](https://sicss.io/)). The 'Boot Camp' is a series of introductory videos on R and RStudio (cited in Sessions 1, 2, 3 and 4). The 'SICSS 2020' series is an entire summer school, which is cited in Session 12 for its introduction to text analysis.
 
-- Rooduijn _et al._, [Basic and Inferential Statistics](https://www.youtube.com/@researchmethodsandstatisti2134/playlists)
+[sicss-boot]: https://www.youtube.com/playlist?list=PL9UNgBC7ODr46RSz88DCelUdhkLSpRrfZ
+[sicss-2020]: https://www.youtube.com/playlist?list=PL9UNgBC7ODr4M1_4RLr4IYcXbHPUWYMrZ
 
-  Cited in Sessions 5, 6 and 8. (???) 7?
+- Rooduijn _et al._, [Basic and Inferential Statistics][rooduijn-yt]
 
-- Pew Research Center, Methods 101
+  An excellent introductory statistics online course, from the University of Amsterdam. Cited in Sessions 5, 6, 7 (???) and 8.
 
-  Cited in Sessions 10 and 11.
+[rooduijn-yt]: https://www.youtube.com/@researchmethodsandstatisti2134/playlists
 
-- StatQuest (12)
-- Visually Explained (8, 12)
-- [David Robinson](https://www.youtube.com/user/safe4democracy/videos)
-- [Julia Silge](https://www.youtube.com/@JuliaSilge/videos) (11, 12)
+- Pew Research Center, [Methodological Research][pew-methods]
+
+  This institute has published some very accessible 'Methods 101' videos on specific topics. Cited in Sessions 10, on surveys, and 11, on machine learning.
+
+[pew-methods]: https://www.pewresearch.org/topic/methodological-research/
+
+- Robinson, [Tidy Tuesday R Screencasts](https://www.youtube.com/playlist?list=PL19ev-r1GBwkuyiwnxoHTRC8TTqP8OEi8)
+
+  A series of live R-coded screencasts that show how to perform exploratory data analysis on real-world datasets, with lots of data visualization through the `{ggplot2}` package. Cited in Session 4.
+
+- Silge, [Tidy Tuesday R Screencasts](https://www.youtube.com/@JuliaSilge/videos)
+
+  Another series of screencasts showing how to analyse real-world datasets, with many examples of how to run machine learning algorithms through the `{tidymodels}` package bundle. Cited in Sessions 8, 9, 11 and 12.
+
+- StatQuest
+
+  ... Cited in Session 11.
+
+- Visually Explained
+
+  ... Cited in Sessions 8 and 12.
 
 ## Optional
 
@@ -384,6 +394,14 @@ Last, note that there is also an entire [‘Visualize’](https://r4ds.hadley.nz
 
   This video was also already assigned last week. It shows the same kind of operations that we did interactively ('live') in class.
 
+- Robinson: [‘Analyzing the Kenya census in R’](https://www.youtube.com/playlist?list=PL19ev-r1GBwkuyiwnxoHTRC8TTqP8OEi8)
+
+  A screencast example of how to use `{ggplot2}` to explore a dataset, including through maps.
+
+- Robinson: [‘Analyzing deforestation in R’](https://www.youtube.com/watch?v=dM_0zjj4TtM&list=PL19ev-r1GBwkuyiwnxoHTRC8TTqP8OEi8&index=13&t=634s)
+
+  Another good screencast example of how to explore a survey, including through maps.
+
 ## Optional
 
 - Chang, _[R Graphics Cookbook][chang23]_ (O'Reilly, 2nd ed., 2023)
@@ -581,6 +599,10 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 [rooduijn-i4]: https://www.youtube.com/playlist?list=PLyLpEs0x9BnnDik99xLBH1yxkUCL4E7jk
 [vexpl-ols]: https://youtu.be/CtsRRUddV2s
 
+- Silge: [‘Resampling to understand gender in art history textbooks’](https://youtu.be/Ac7V848uBuo)
+
+  A screencast example of how to use bootstrapped statistics in the context of a linear model. Recommended if you dug deep enough into the previous links to read on that topic.
+
 ## Optional
 
 - (???) Caffo, _[Regression Models for Data Science in R](https://leanpub.com/regmods)_, all chapters until 'Generalized Linear Models'.
@@ -674,6 +696,10 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 [statlearning-42]: https://www.youtube.com/watch?v=kr_Be9NVXOM&list=PLoROMvodv4rOzrYsAxzQyHb8n_RWNuS1e&index=17
 [statlearning-43]: https://www.youtube.com/watch?v=1uJVE8bkabc&list=PLoROMvodv4rOzrYsAxzQyHb8n_RWNuS1e&index=18
 [statlearning-4r1]: https://www.youtube.com/watch?v=QEUtuHSipNE&list=PLoROMvodv4rOzrYsAxzQyHb8n_RWNuS1e&index=25
+
+- Silge: [‘Fit and predict with logistic regression for bird bath observations in Australia’](https://youtu.be/Ac7V848uBuo)
+
+  A screencast example of how to use logistic regression within a machine learning (ML) workflow, which involves resampling and cross-validation. We do not go into those in class, but watch this if you are curious about ML in general.
 
 ## Optional
 
@@ -897,19 +923,25 @@ On going further with R:
 
 ## Videos
 
-All videos below are on text analysis.
+On text analysis:
 
-- SICSS: [An Introduction to Text Analysis](https://youtu.be/pLsC4UyzX_U)
-- SICSS: [Text Analysis Basics](https://youtu.be/TAlO-5NJB7I)
-- SICSS: [Dictionary-Based Text Analysis](https://youtu.be/wSIi2ZRKjaE) (covers TF-IDF)
-- SICSS: [Text Networks](https://youtu.be/-2dBI2ULcQw)
-- SICSS: [Topic Models](https://youtu.be/IUAHUEy1V0Q)
+- Bail: [An Introduction to Text Analysis](https://youtu.be/pLsC4UyzX_U)
+- Bail: [Text Analysis Basics](https://youtu.be/TAlO-5NJB7I)
+- Bail: [Dictionary-Based Text Analysis](https://youtu.be/wSIi2ZRKjaE) (covers TF-IDF)
+- Bail: [Text Networks](https://youtu.be/-2dBI2ULcQw)
+- Bail: [Topic Models](https://youtu.be/IUAHUEy1V0Q)
 
-  All videos above are from a short course offered by the Summer Institute in Computational Social Science, from which we got the ’R Boot Camp’ videos (by Chris Bail) from earlier in the course.
+  A short course offered by the Summer Institute in Computational Social Science ([SICSS](https://sicss.io/)), from which we got the ’R Boot Camp’ videos cited earlier in the course.
 
-- Silge: [Topic modeling with R and tidy data principles](https://youtu.be/evTuL-RcRpc)
+- Silge: [‘Topic modeling for Spice Girls lyrics’](https://youtu.be/2i0Cu8MMGRc)
 
-  One more excellent video by Julia Silge. Check [her other videos](https://www.youtube.com/@JuliaSilge/videos) too! I cannot recommend them enough.
+  A fun and accessible screencast example of topic modelling.
+
+On spatial analysis:
+
+- Silge: [‘Spatial resampling to understand drought in Texas’](https://youtu.be/l-CfniOBDBc)
+
+  A screencast that goes into a topic that not mentioned in class: spatial resampling, a method that aims at controlling for spatial correlation. Check out [her other videos](https://www.youtube.com/@JuliaSilge/videos) too! I cannot recommend them enough.
 
 ## Optional
 
