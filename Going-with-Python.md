@@ -42,6 +42,10 @@ Jake VanderPlas, _[Python Data Science Handbook](https://jakevdp.github.io/Pytho
 
 ## Courses
 
+- https://github.com/uc-python/intro-python-datasci (c. 2022)
+  - very easy to follow
+  - Binder, to view as notebooks: https://mybinder.org/v2/gh/uc-python/intro-python-datasci/master?urlpath=lab
+  - Slides: https://uc-python.github.io/intro-python-datasci/
 - Kim Antunez, [Python pour la data science](https://www.pythonds.linogaliana.fr/) (in French)
 - Ewen Gallic, [Python pour les économistes](http://egallic.fr/Enseignement/Python/propos-liminaires.html) (in French, 2018)
 - Stefan McCabe, https://sdmccabe.github.io/ds2001/
