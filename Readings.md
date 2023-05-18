@@ -827,7 +827,9 @@ Optional:
 
 ## Handbooks
 
-On maps:
+This section is split by topic.
+
+On spatial analysis:
 
 - Baumer _et al._, ch. 17: [‘Working with geospatial data’][baumer-17]
 - Baumer _et al._, ch. 18: [‘Geospatial computations’][baumer-18]
@@ -851,7 +853,7 @@ On maps:
 
   ...
 
-On text:
+On text analysis:
 
 - Ornstein, _[Text as Data][ornstein]_ (2022)
 
@@ -886,7 +888,7 @@ On going further with R:
 
 ## Videos
 
-On text:
+All videos below are on text analysis.
 
 - SICSS: [An Introduction to Text Analysis](https://youtu.be/pLsC4UyzX_U)
 - SICSS: [Text Analysis Basics](https://youtu.be/TAlO-5NJB7I)
