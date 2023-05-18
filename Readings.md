@@ -840,14 +840,35 @@ On maps:
   Already mentioned in Week 4 (on visualization).
 
 - Pebesma and Bivand, _[Spatial Data Science](https://r-spatial.org/book/)_ (2022)
+
+  A book coauthored by the author of the `{sf}` and `{stars}` packages that we used in class.
+
 - Lovelace _et al._, _[Geocomputation with R](https://r.geocompx.org/)_ (2022)
+
+  ...
+
 - Jung, _[Spatial Analysis with R](https://chiajung-yeh.github.io/Spatial-Analysis/)_ (2023)
+
+  ...
 
 On text:
 
-- Ornstein, _[Text as Data](https://joeornstein.github.io/text-as-data/)_ (course/book companion)
+- Ornstein, _[Text as Data][ornstein]_ (2022)
+
+  A course/book companion for Grimmer _et al._'s _[Text as Data][grimmer21]_ (Princeton University Press, 2021).
+
+[ornstein]: https://joeornstein.github.io/text-as-data/
+[grimmer21]: https://press.princeton.edu/books/hardcover/9780691207544/text-as-data
+
 - Silge and Robinson, _[Tidy Text Mining](https://www.tidytextmining.com/)_ (2022)
-- Hvitfeldt and Silge, _[Supervised Machine Learning for Text Analysis in R](https://smltar.com/)_ (2022)
+
+  The book that we kind of followed in class, except for the final chapter on topic models.
+
+- Hvitfeldt and Silge, _[Supervised Machine Learning for Text Analysis in R][smltar]_ (2022)
+
+  A machine learning approach to text mining, with an entire section on ‘deep learning’ through neural networks. Check it out if you are curious about large language models like ChatGPT, for instance: this is pretty much how they work. (On that topic, see also [this explainer](https://victorzhou.com/blog/intro-to-neural-networks/), and this [example of how to build such a model](https://mohitatgithub.github.io/2018-04-03-Introduction-to-Language-Models/). Both posts use Python.)
+
+[smltar]: https://smltar.com/
 
 On going further with R:
 
