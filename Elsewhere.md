@@ -118,6 +118,10 @@ Cosma R. Shalizi, [Undergraduate Advanced Data Analysis](https://www.stat.cmu.ed
 
 > A very detailed and in-depth course that led to a very detailed and in-depth handbook: _[Advanced Data Analysis from an Elementary Point of View](https://www.stat.cmu.edu/~cshalizi/ADAfaEPoV/)_. As the name indicates, it goes back to the statistical fundamentals, which require a solid background in statistical theory to make sense.
 
+Anton Strezhnev, [Causal Inference](https://github.com/UChicago-pol-methods/plsc-30600-causal-inference) (University of Chicago, 2023)
+
+> A full treatment of natural experiments and associated designs, including instrumental variables, differences-in-differences, and regression discontinuity designs. See also the [other courses](https://github.com/UChicago-pol-methods) in the same department.
+
 Omar Wasow, [Applied Quantitative Analysis](http://pol346.com/) (Princeton University, 2021)
 
 > The same topics that we cover, plus more on missing data, [matching](http://pol346.com/2021/week11_01.html) (Coarsened Exact Matching, Propensity Score Matching, Mahalanobis Matching), [panel data and fixed effects](http://pol346.com/2021/week12_01.html), and ['natural' experiments](http://pol346.com/2021/week12_02.html).
