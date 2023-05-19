@@ -169,11 +169,17 @@ I predict that there will be a point where the course material will feel like it
 
 - Google searches will often lead you to [Stack Overflow](https://stackoverflow.com/), where many users have asked [R-related questions](https://stackoverflow.com/questions/tagged/r).
 
+  Using the R code from the answers that you will find there might be a double-edged sword, as it might lead you to use more base R syntax than we will do in class, or even use different R packages (after installing them). This can be more overwhelming than helpful, but R is a language, and there are many ways to express yourself in it, so feel free to go that way if it helps you finding solutions to our exercises.
+
 ## Bonus: R stuff in French
 
 This course is 100% in English, but its wiki has a page with [stuff in French](https://github.com/briatte/dsr/wiki/Stuff-in-French). The [Rzine](https://rzine.fr/publication/) website also links to resources in other languages, like Spanish.
 
 ## Optional
+
+- Briatte, [Going with Python](https://github.com/briatte/dsr/wiki/Going-with-Python)
+
+  The wiki page where I provide a few pointers on how to learn data science with Python. We will _not_ use Python at all in class, but RStudio can run Python, and it might be useful to some of you to learn some Python later on, especially if you are interested in things like Machine Learning (ML), Natural Language Processing (NLP) or Web scraping. We will come back to that in our last session.
 
 - McCullough and Yalta, [‘Spreadsheets in the Cloud – Not Ready Yet’][mccullough-yalta13] (_Journal of Statistical Software_, 2013)
 
@@ -228,7 +234,7 @@ Optional:
 
 ## Optional
 
-- Rodrigues, ch. 2: [‘Objects, ...’][mrt-2]
+- Rodrigues, ch. 2: [‘Objects, their classes and types, and useful R functions to get you started’][mrt-2]
 
   This chapter covers basic R syntax and some specific data formats, like factors and dates. You will hear again about those data formats during our next session.
 
@@ -301,11 +307,11 @@ Some cheatsheets will come in handy when you face special data formats, such as:
 
 ## Optional
 
-- Briatte, _[Quantitative Social Science Data][briatte23]_ (2023)
+- Briatte, _[Quantitative Social Science Data][briatte-qssd]_ (2023)
 
   A Web page that lists many social science datasets.
 
-[briatte23]: https://f.briatte.org/teaching/quanti/data
+[briatte-qssd]: https://f.briatte.org/teaching/quanti/data
 
 - Broman and Woo, [‘Data Organization in Spreadsheets’][broman-woo18] (_The American Statistician_, 2018)
 
@@ -1008,15 +1014,30 @@ On spatial analysis:
 
 ## Optional
 
-- [CRAN Task Views](https://cran.r-project.org/web/views/)
-  - https://cran.r-project.org/web/views/Econometrics.html
-  - https://cran.r-project.org/web/views/Spatial.html
-  - https://cran.r-project.org/web/views/WebTechnologies.html
-- Jennifer Bryan _et al._, _[Happy Git with R](https://happygitwithr.com/)_, n.d.
+- Various authors, [CRAN Task Views](https://cran.r-project.org/web/views/)
+
+  Lists of carefully selected R packages to perform lots of tasks. Check the ones on e.g. [econometrics][cran-tv-econ], [spatial analysis][cran-tv-spatial], and [Web technologies][cran-tv-web] (the latter being especially useful for e.g. Web scraping).
+
+[cran-tv-econ]: https://cran.r-project.org/web/views/Econometrics.html
+[cran-tv-spatial]: https://cran.r-project.org/web/views/Spatial.html
+[cran-tv-web]: https://cran.r-project.org/web/views/WebTechnologies.html
+
+- Bryan _et al._, _[Happy Git with R](https://happygitwithr.com/)_ (n.d.)
+
+  Pretty much all you need to know to use Git (and GitHub) from R (and RStudio), in an easy-to-read online tutorial.
+
 - RStudio/Posit, [R Markdown](https://rmarkdown.rstudio.com/)
 - RStudio/Posit, [Quarto](https://quarto.org/)
-- [[Going with Python]]
-- [[Going Bayesian]]
+
+  Documentation pages for the two main technologies that will allow you to produce reports, slides and other documents with a mix of text, R code, figures and tables.
+
+- Briatte, [Going with Python](https://github.com/briatte/dsr/wiki/Going-with-Python)
+
+  The wiki page where I provide a few pointers on how to learn data science with Python. Already recommended in Session 1.
+
+- Briatte, [Going Bayesian](https://github.com/briatte/dsr/wiki/Going-Bayesian)
+
+  The wiki page where I provide a few pointers on how to learn Bayesian data analysis, using R. I might have mentioned Bayesian reasoning and Bayesian models at a few points during the course. There was no time for us to cover it, but it might ([just might](https://www.johndcook.com/blog/2023/04/23/confidence-interval/)) serve you well to learn about it if you go deeper into statistical analysis in the future.
 
 ## Bonus: Learning more R
 
@@ -1028,9 +1049,7 @@ Interested in learning more R, either through courses or by self-teaching it to 
 
 - Additional online data science course are offered through commercial providers, which can deliver course completion certificates. Take a look, for instance, at the [Google Data Analytics course at Coursera](https://www.coursera.org/professional-certificates/google-data-analytics), and at Jeff Leek's Advanced Data Science course, formerly offered [at DataCamp](http://jtleek.com/advdatasci/), now offered [at Coursera](https://www.coursera.org/specializations/data-science-foundations-r).
 
-- A trick that some of you discovered during the course is to use either [Stack Overflow](https://stackoverflow.com/) or [Cross Validated](https://stats.stackexchange.com/) to find answers to common (or not so common) questions about R and statistics. R-specific questions, or questions will come with the `r` tag.
-
-- For very focused/specific learning, and if you are comfortable with code, head over to [GitHub](https://github.com/), which I mentioned in class, and search for example R code using specific packages. The trick is to use the [`language:r`](https://github.com/search?q=language%3Ar) search term.
+- For very focused/specific learning, and if you are comfortable with code, head over to [GitHub](https://github.com/), which I mentioned in class, and search for example R code using specific packages. The trick is to use the [`language:r`](https://github.com/search?q=language%3Ar) search term. This is a more advanced way to find real-world examples of how to use very specific functions/models.
 
 ## Bonus: Keeping up with R
 
@@ -1044,8 +1063,21 @@ Interested in following R news outside of a classroom environment? Try the follo
 
 Just a bunch of extra stuff that was mentioned in class or in the emails, often more than once:
 
-- Cohen, [What is life expectancy](https://www.youtube.com/watch?v=i8Fkr-1S6Ac)
-- Confidence intervals (NYT)
-- [Age-Period-Cohort (APC) effects](https://doi.org/10.1093/poq/nfab061)
+- Cohen, [‘What is life expectancy’](https://youtu.be/i8Fkr-1S6Ac) (2021)
+
+  We mentioned life expectancy several times in class, but you might still be confused about what it really is -- most people are. The very short answer is that life expectancy is… a _model_, built out of something called _cohorts_ and _life tables_. Watch this video, which lasts less than 7 minutes, for a perfect explanation.
+
+- Hout, [‘America’s Liberal Social Climate and Trends: Change in 283 General Social Survey Variables between and within US Birth Cohorts, 1972–2018’][hout21] (_Public Opinion Quarterly_, 2021)
+
+  Free to read online. I mention Age-Period-Cohort (APC) effects in almost all of my courses. Read this paper to understand why there are so important. It focuses on the US, but APC effects are just as important [in France][tiberj17] and elsewhere.
+
+[hout21]: https://doi.org/10.1093/poq/nfab061
+[tiberj17]: https://www.cairn.info/les-citoyens-qui-viennent--9782130785552.htm
+
+- Zimmer and Collins, [‘What Do Vaccine Efficacy Numbers Actually Mean?’][nyt-ci] (_New York Times_, 2021)
+
+  Will this course help you to better understand the news? Yes it will. Here's an example. (Link found thanks to Lucy d'Agostino McGowan, [on Twitter](https://twitter.com/LucyStats/status/1367629174672928770).)
+
+[nyt-ci]: https://www.nytimes.com/interactive/2021/03/03/science/vaccine-efficacy-coronavirus.html
 
 P.S. Oh, and here's the [Spotify playlist](https://open.spotify.com/playlist/5fIdvhP7CWyBc8xz6iMBXh) for the course.
