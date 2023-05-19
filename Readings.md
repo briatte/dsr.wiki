@@ -22,7 +22,7 @@ Early in the course, we will rely on R-focused handbooks, all of which are reada
 
 - Ismay and Kim, _[Statistical Inference via Data Science. A Modern Dive into R and the tidyverse][moderndive]_ (CRC Press, 2023)
 
-  This handbook will be our ‘secondary’ R handbook in the first course sessions. Cited in Sessions 1, 2, 3, 4, 5 (both as compulsory and optional), 7 and 8 (???).
+  This handbook will be our ‘secondary’ R handbook in the first course sessions. Cited in Sessions 1, 2, 3, 4, 5 (both as compulsory and optional), 7 (???) and 8 (???).
 
 - Healy, _[Data Visualization. A Practical Introduction][socviz]_ (Princeton University Press, 2019)
 
@@ -89,7 +89,7 @@ All sessions will come with a handful of videos to watch, if that's something th
 
 - Rooduijn _et al._, [Basic and Inferential Statistics][rooduijn-yt]
 
-  An excellent introductory statistics online course, from the University of Amsterdam. Cited in Sessions 5, 6, 7 (???) and 8.
+  An excellent introductory statistics online course, from the University of Amsterdam. Cited in Sessions 5, 6, 7 and 8.
 
 [rooduijn-yt]: https://www.youtube.com/@researchmethodsandstatisti2134/playlists
 
@@ -529,7 +529,7 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 - Gerring and Christenson, ch. 20: ’Statistical inference’
 - Gerring and Christenson, ch. 21: ‘Bivariate statistics’ (up to p. 322)
 
-  This is a theory-only handbook, with no R code. I have successfully assigned it in other courses, and am giving it a try in this one. Read it if you have never studied association tests before, or if you need a refresher on how they work. The chapters are very short, to the point, and well illustrated.
+  This is a theory-only handbook, with no R code. I have successfully assigned it in other courses, and am giving it a try in this one. Read it if you have never studied association tests before, or if you need a refresher on how they work. The chapters are very short, to the point, and well illustrated. Focus on understanding what statistical significance really means.
 
 - Imai, ch. 7: ‘Uncertainty’
 
@@ -562,19 +562,23 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 
 [moderndive-9]: https://moderndive.com/9-hypothesis-testing.html
 
+- Lindeløv, [Common statistical tests are linear models][lindelov] (2019)
+
+  This link shows you that what we are covering right now in class can in fact be completely subsumed into our later topics: linear (and nonlinear) models. This is why, next week, I will _very_ briefly cover linear correlation, and then skip directly to simple linear regression: because correlation is just the standardized coefficient in a bivariate regression model.
+
+[lindelov]: https://lindeloev.github.io/tests-as-linear/
+
 # 7 (Correlation)
 
 ## Handbooks
 
-- (???) Ismay and Kim, ch. 5: [‘Basic regression’][moderndive-5]
-
-  Anticipates on next week.
+I will only recommend reading a few handbook pages this week:
 
 [moderndive-5]: https://moderndive.com/5-regression.html
 
 - Gerring and Christenson, ch. 21: ’Bivariate statistics’ (p. 322-sq.)
 
-  ...
+  You really do not need to read more on the topic than this, as we will very soon delve into something much more powerful and interesting. The important thing to take away from that part of the course is the logic behind statistical significance, which you already got last week from reading some earlier pages out of Gerring and Christenson’s handbook.
 
 ## Videos
 
@@ -592,7 +596,11 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 
 ## Optional
 
-...
+- Hijmans, [Spatial autocorrelation][rspatial-corr] (c. 2023)
+
+  Very optional reading. It seems to me that it is very often the case that people speak of correlation when looking at either time series (serial correlation, or autocorrelation) or maps (spatial correlation). You might know the former from studying econometrics. This tutorial briefly mentions both, with a focus on the latter, and shows one way to measure it, Moran’s _I_. We will not cover time series at any point in this course, but we will briefly come back to the topic of spatial analysis later on, even though we will probably not have the time to come back to the specific topic of spatial dependence.
+
+[rspatial-corr]: https://rspatial.org/analysis/3-spauto.html
 
 # 8 (Regression)
 
