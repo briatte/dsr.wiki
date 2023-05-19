@@ -618,7 +618,9 @@ I will only recommend reading a few handbook pages this week:
 # 8 (Regression)
 
 ## Handbooks
-xxx
+
+Note that regression models are a _vast_ topic, and that the handbook chapters below will almost certainly not suffice for a full understanding of how it works, and how to perform all the required operations for them (e.g. dummies, interactions, diagnostics and marginal effects). For those, dig into the optional readings of this session.
+
 - Gerring and Christenson, ch. 22: ’Regression’
 
   (On Google Drive.) The shortest introduction on the topic that I could find. Definitely recommended for everyone.
