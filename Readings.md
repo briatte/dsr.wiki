@@ -246,7 +246,7 @@ Optional:
 
 - Ismay and Kim, ch. 3: [‘Data wrangling’][moderndive-3]
 
-  ...
+  A simple introduction to the main ‘verbs’ (functions) of the `{dplyr}` package, in very similar fashion to what we did in class.
 
 [moderndive-3]: https://moderndive.com/3-wrangling.html
 
@@ -414,17 +414,19 @@ Last, note that there is also an entire [‘Visualize’](https://r4ds.hadley.nz
 
 - Chang, _[R Graphics Cookbook][chang23]_ (O'Reilly, 2nd ed., 2023)
 
-  Free online. A very good go-to reference handbook for producing common plots (bar plots, line graphs, etc.) with the `{ggplot2}` package, with dozens of examples.
+  Free to read online. A very good go-to reference handbook for producing common plots (bar plots, line graphs, etc.) with the `{ggplot2}` package, with dozens of examples.
 
 [chang23]: https://r-graphics.org/
 
-- Munzner, _[BOOK TITLE...][munzner]_ (##, ####...)
+- Munzner, _[Visualization Analysis and Design][munzner14]_ (CRC Press, 2014)
 
-[munzner]: /
+  An excellent book on visualization ‘theory’ -- the fundamentals on how data abstraction works. The website linked to above has an entire online course on the topic, plus many sorter talks, all of which are like the book, extremely clear and well-illustrated. Tangential to the course, but highly recommended.
 
-- Tufte, _VDQI_ (##..., ####...)
+[munzner14]: https://www.cs.ubc.ca/~tmm/vadbook/
 
-  A beautiful treaty on data visualization. The kind of book that you will make you fall in love with a topic, and that you will keep mentioning over the years on every possible occasion.
+- Tufte, _The Visual Display of Quantitative Information_ (2nd ed., Graphics Press, 2001)
+
+  A beautiful treaty on data visualization. ‘VDQI’ is the kind of book that you will make you fall in love with a topic, and that you will keep mentioning over the years on every possible occasion. Tangential to the course, but highly recommended.
 
 - Wickham, [‘A Layered Grammar of Graphics’][wickham10] (_Journal of Computational and Graphical Statistics_, 2010)
 
@@ -434,7 +436,7 @@ Last, note that there is also an entire [‘Visualize’](https://r4ds.hadley.nz
 
 - Wickham _et al._, _[ggplot2: Elegant Graphics for Data Analysis][ggplot2-book]_ (Springer, 3rd ed., 2023)
 
-  The book that explains the complete mechanics of `{ggplot2}`. Free online.
+  Free to read online. The book that explains the complete mechanics of `{ggplot2}`.
 
 [ggplot2-book]: https://ggplot2-book.org/
 
@@ -447,9 +449,11 @@ Last, note that there is also an entire [‘Visualize’](https://r4ds.hadley.nz
 [kastellec-leoni07]: https://doi.org/10.1017/S1537592707072209
 [dotwhisker]: https://fsolt.org/dotwhisker/articles/kl2007_examples.html
 
-- Wilke, _[Fundamentals of Data Visualization][wilke]_ (O'Reilly, ####)
+- Wilke, _[Fundamentals of Data Visualization][wilke19]_ (O'Reilly, 2019)
 
-[wilke]: https://clauswilke.com/dataviz/
+  Free to read online. Yet another great book on the principles of data visualization.
+
+[wilke19]: https://clauswilke.com/dataviz/
 
 # 5 (Description)
 
@@ -481,7 +485,7 @@ Last, note that there is also an entire [‘Visualize’](https://r4ds.hadley.nz
 
 At that stage, however, I also want to introduce another handbook, Llaudet and Imai's _[Data Analysis for Social Science][llaudet-imai]_, which comes with more details on the statistical side of things, and which also includes lots of R code examples. I recommend reading the following chapters:
 
-- Llaudet and Imai, ch. 3: ‘Inferring population characteristics…’
+- Llaudet and Imai, ch. 3: ‘Inferring population characteristics via survey research’
 - Llaudet and Imai, ch. 6: ‘Probability’
 - Llaudet and Imai, ch. 7: ‘Quantifying uncertainty’
 
@@ -722,9 +726,9 @@ There are a lot of optional readings for this session, but they each cover diffe
 
 [hanck-11]: https://www.econometrics-with-r.org/11-rwabdv.html
 
-- Li, Appendix: ‘...’
+- Li, Appendix: ‘A Brief Introduction to Analyzing Categorical Data and Finding More Data’
 
-  ...
+  A 20-page case study of how to perform logistic regression in R, using data from the World Values Survey. The next pages focus on finding more data online: you can skip those.
 
 ## Videos
 
@@ -851,7 +855,7 @@ Note that some of the ‘handbook’ readings below are not from the course hand
 
 - James _et al._, _[An Introduction to Statistical Learning][isl]_ (Springer, 2013), ch. 10: ‘Unsupervised Learning’
 
-  A one-chapter introduction to Principal Components Analysis (PCA) and clustering, from an excellent, seminal book that you can [get for free online](https://www.statlearning.com/) (2nd edition, 2021). Each chapter comes with a notebook that shows the R code and examples featured in the chapter: here's the [notebook for chapter 12](https://hastie.su.domains/ISLR2/Labs/Rmarkdown_Notebooks/Ch12-unsup-lab.html), which used to be chapter 10 in the first edition (I will distribute the first edition chapter because it is a bit shorter). There is also a [translation of the code with the {`tidymodels`} package bundle](https://emilhvitfeldt.github.io/ISLR-tidymodels-labs/).
+  A one-chapter introduction to Principal Components Analysis (PCA) and clustering, from an excellent, seminal book that you can [get for free online](https://www.statlearning.com/) (2nd edition, Springer, 2021). Each chapter comes with a notebook that shows the R code and examples featured in the chapter: here's the [notebook for chapter 12](https://hastie.su.domains/ISLR2/Labs/Rmarkdown_Notebooks/Ch12-unsup-lab.html), which used to be chapter 10 in the first edition (I will distribute the first edition chapter because it is a bit shorter). There is also a [translation of the code with the {`tidymodels`} package bundle](https://emilhvitfeldt.github.io/ISLR-tidymodels-labs/).
 
 [isl]: https://link.springer.com/book/10.1007/978-1-4614-7138-7
 
@@ -897,9 +901,13 @@ Note that some of the ‘handbook’ readings below are not from the course hand
 
   A screencast example. [Related blog post.](https://juliasilge.com/blog/un-voting/)
 
-- Hastie _et al._ ISL: https://www.dataschool.io/15-hours-of-expert-machine-learning-videos/
+- Hastie and Tibshirani, [‘In-depth introduction to machine learning in 15 hours of expert videos’][islr-course]
 
-  ...
+  The James _et al._ book that I recommended earlier (_[An Introduction to Statistical Learning][islr-book]_) actually comes with an entire [online course][islr-course], from which it emerged. Here's an index for the videos, which might possibly be better than the one [on the original website](https://www.statlearning.com/online-course), or the one [from YouTube](https://www.youtube.com/playlist?list=PLoROMvodv4rOzrYsAxzQyHb8n_RWNuS1e).
+
+[islr-book]: https://statlearning.com/
+[islr-course]: https://www.statlearning.com/online-course
+[islr-course]: https://www.dataschool.io/15-hours-of-expert-machine-learning-videos/
 
 ## Optional
 
@@ -949,19 +957,19 @@ On spatial analysis:
 
 - Lovelace _et al._, _[Geocomputation with R](https://r.geocompx.org/)_ (2022)
 
-  ...
+  A fairly advanced book on spatial analysis, with useful chapters on its application in e.g. ecology and transportation.
 
 - Jung, _[Spatial Analysis with R](https://chiajung-yeh.github.io/Spatial-Analysis/)_ (2023)
 
-  ...
+  A tutorial that covers every aspect of manipulating spatial data in R, through the `{sf}` package.
 
 On text analysis:
 
-- Ornstein, _[Text as Data][ornstein]_ (2022)
+- Ornstein, _[Text as Data][ornstein22]_ (2022)
 
   A course/book companion for Grimmer _et al._'s _[Text as Data][grimmer21]_ (Princeton University Press, 2021).
 
-[ornstein]: https://joeornstein.github.io/text-as-data/
+[ornstein22]: https://joeornstein.github.io/text-as-data/
 [grimmer21]: https://press.princeton.edu/books/hardcover/9780691207544/text-as-data
 
 - Silge and Robinson, _[Tidy Text Mining](https://www.tidytextmining.com/)_ (2022)
@@ -1065,7 +1073,7 @@ Just a bunch of extra stuff that was mentioned in class or in the emails, often 
 
 - Cohen, [‘What is life expectancy’](https://youtu.be/i8Fkr-1S6Ac) (2021)
 
-  We mentioned life expectancy several times in class, but you might still be confused about what it really is -- most people are. The very short answer is that life expectancy is… a _model_, built out of something called _cohorts_ and _life tables_. Watch this video, which lasts less than 7 minutes, for a perfect explanation.
+  We mentioned life expectancy several times in class, but you might still be confused about what it really is -- most people are. The very short answer is that life expectancy is a _model_, built out of something called _cohorts_ and _life tables_. Watch this video, which lasts less than 7 minutes, for a perfect explanation.
 
 - Hout, [‘America’s Liberal Social Climate and Trends: Change in 283 General Social Survey Variables between and within US Birth Cohorts, 1972–2018’][hout21] (_Public Opinion Quarterly_, 2021)
 
