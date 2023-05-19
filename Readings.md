@@ -107,13 +107,15 @@ All sessions will come with a handful of videos to watch, if that's something th
 
   Another series of screencasts showing how to analyse real-world datasets, with many examples of how to run machine learning algorithms through the `{tidymodels}` package bundle. Cited in Sessions 8, 9, 11 and 12.
 
-- StatQuest
+- Starmer, [StatQuest](https://www.youtube.com/@statquest/playlists)
 
-  ... Cited in Session 11.
+  Hundreds (literally) of very understandable videos on [basic statistics][starmer-stats] and machine learning. Cited in Sessions 5, 7, 9 and 11.
 
-- Visually Explained
+[starmer-stats]: https://www.youtube.com/playlist?list=PLblh5JKOoLUK0FLuzwntyYI10UQFUhsY9
 
-  ... Cited in Sessions 8 and 12.
+- El Khadir, [Visually Explained](https://www.youtube.com/@VisuallyExplained/videos)
+
+  Short explanatory videos that show the logic behind many machine learning techniques. Cited in Sessions 8 and 12.
 
 ## Optional
 
@@ -485,9 +487,18 @@ At that stage, however, I also want to introduce another handbook, Llaudet and I
 - Rooduijn _et al._, Basic Statistics Module 5: [‘Sampling distributions’][rooduijn-b5]
 - Rooduijn _et al._, Basic Statistics Module 6: [‘Confidence intervals’][rooduijn-b6]
 
+  Use the three modules above to catch up on (or revise) your introductory statistics course -- you know, the one you took as an undergraduate, but which you then quickly forgot almost everything about. I am not recommending [Module 1 on variables, distributions and descriptive statistics][rooduijn-b1], but it might also help if you cannot even remember e.g. what a median is.
+
 [rooduijn-b4]: https://www.youtube.com/playlist?list=PLyLpEs0x9BnlQ9yc8ZJd6KDm2TGxMYbLV
 [rooduijn-b5]: https://www.youtube.com/playlist?list=PLyLpEs0x9BnnhqKaehi7X42p-hET5Hu0w
 [rooduijn-b6]: https://www.youtube.com/playlist?list=PLyLpEs0x9Bnnq2P2jx8HvvBnUxqzBeXFr
+[rooduijn-b1]: https://www.youtube.com/playlist?list=PLyLpEs0x9Bnkdzf7bx1J3hMZwZfBhan0e
+
+- Starmer: [‘Statistics Fundamentals’][starmer-fundamentals]
+
+  Throughout this course, I will mostly recommend watching the Rooduijn _et al._ videos on various topics. However, if those do not work for you for any reason, you might be able to ‘fall back’ on this other source, which covers very similar grounds. Make a note of it, as I will not systematically link to it in the next few weeks.
+
+[starmer-fundamentals]: https://www.youtube.com/playlist?list=PLblh5JKOoLUK0FLuzwntyYI10UQFUhsY9
 
 ## Optional
 
@@ -534,7 +545,10 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 [rooduijn-i1]: https://www.youtube.com/playlist?list=PLyLpEs0x9Bnl2e68nd7M6lecUqUNu2Sgn
 [rooduijn-i2]: https://www.youtube.com/playlist?list=PLyLpEs0x9BnkqWS0k674CckSeAeJ4A3W7
 
-(Also note that this ‘Inferential Statistics’ course has modules that we will not cover at all, e.g. [non-parametric tests](https://www.youtube.com/playlist?list=PLyLpEs0x9Bnmq_FhZ3HymLnTqA2ecHgnh), which are complementary to those that we are looking at in class, and [analysis of variance](https://www.youtube.com/playlist?list=PLyLpEs0x9BnkO9SHYqGBslnKGt7V8jp6O), which we will ignore entirely in order to focus on regression models.)
+  Pretty much everything you need to know about association tests and statistical asignificance. This is a very broad topic, and the ‘Inferential Statistics’ course has modules that we will not cover at all, e.g. [non-parametric tests][rooduijn-nptests], which are complementary to those that we are looking at in class, and [analysis of variance (ANOVA)][rooduijn-anova], which we will ignore entirely in order to focus on regression models.
+
+[rooduijn-nptests]: https://www.youtube.com/playlist?list=PLyLpEs0x9Bnmq_FhZ3HymLnTqA2ecHgnh
+[rooduijn-anova]: https://www.youtube.com/playlist?list=PLyLpEs0x9BnkO9SHYqGBslnKGt7V8jp6O
 
 ## Optional
 
@@ -564,7 +578,17 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 
 ## Videos
 
-...
+- Rooduijn _et al._, Basic Statistics Module 2: [‘Correlation and regression’][rooduijn-b2]
+
+  Like our class, this module quickly jumps from linear correlation to (simple) linear regression, which we will come back to next week. Video 2.2 is the one that focuses strictly on correlation, in 7 minutes.
+
+[rooduijn-b2]: https://www.youtube.com/playlist?list=PLyLpEs0x9BnkNHZ8RV9BKRnRSjm_l5jDZ
+
+- Starmer: [‘Pearson’s correlation, clearly explained’][starmer-corr]
+
+  A 20-minute treatment of linear correlation. Longer than the Rooduijn _et al._ one, but possibly easier to follow.
+
+[starmer-corr]: https://www.youtube.com/watch?v=xZ_z8KWkhXE&list=PLblh5JKOoLUK0FLuzwntyYI10UQFUhsY9&index=20
 
 ## Optional
 
@@ -605,27 +629,29 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 
 ## Optional
 
-- (???) Caffo, _[Regression Models for Data Science in R](https://leanpub.com/regmods)_, all chapters until 'Generalized Linear Models'.
+There are a lot of optional readings for this session, but they each cover different grounds. Go through the list, and choose one or two at most, depending on your level of familiarity with linear models and interests.
 
-  This handbook covers the basics in great detail, and comes with videos and coded examples. You can probably skip most of the mathematical explanations, or jump to the Hanck _et al._ handbook below for a more compact treatment.
+- Caffo, _[Regression Models for Data Science in R](https://leanpub.com/regmods)_ (Leanpub, 2019)
+
+  Free to download. This handbook covers pretty much everything you need to know on regression models, and comes with videos and coded examples. It contains all essential equations, and two chapters on models with binary and count ‘responses’ (dependent variables), which is why I recommend it if you are already familiar enough with linear models but want to revise them and push it a bit further by the same occasion. Otherwise, go with the Hanck _et al._ handbook below for a more compact treatment.
 
 - Gelman et al. _[Regression and Other Stories](https://avehtari.github.io/ROS-Examples/)_ (Cambridge University Press, 2020)
 
-  Everything that we do in this course is done through _frequentist_ inference, but this book will show you that there is another way to think statistically: go through it for an introduction to _Bayesian_ reasoning and inference, an advanced topic on which there is a [dedicated page on the course wiki](https://github.com/briatte/dsr/wiki/Going-Bayesian).
+  Everything that we do in this course is done through _frequentist_ inference, but this book will show you that there is another way to think statistically: go through it for an introduction to _Bayesian_ reasoning and inference, an advanced topic on which there is also a [dedicated page on the course wiki](https://github.com/briatte/dsr/wiki/Going-Bayesian).
 
-- Hanck _et al._, ch. 4: [‘Linear Regression with one regressor’][hanck-4]
+- Hanck _et al._, ch. 4: [‘Linear regression with one regressor’][hanck-4]
 - Hanck _et al._, ch. 6: [‘Regression models with multiple regressors’][hanck-6]
 - Hanck _et al._, ch. 9: [‘Assessing studies based on multiple regression’][hanck-9]
+
+  This handbook covers a bit more ground, and also comes with coded examples. Chapter 9 is particularly useful to understand regression diagnostics. I recommend checking the handbook if you are also taking econometrics, and/or are interested in more advanced modelling than what we manage to do in class.
 
 [hanck-4]: https://www.econometrics-with-r.org/4-lrwor.html
 [hanck-6]: https://www.econometrics-with-r.org/6-rmwmr.html
 [hanck-9]: https://www.econometrics-with-r.org/9-asbomr.html
 
-  This handbook covers a bit more ground, and also comes with coded examples. Chapter 9 is particularly useful to understand regression diagnostics. I recommend checking the handbook if you are also taking econometrics, and/or are interested in more advanced modelling than what we manage to do in class.
-
 - Healy, ch. 7: [‘Work with models’][healy-7]
 
-  This chapter shows how to use the `{broom}` package to manipulate model results, as we do in class.
+  This chapter shows how to use the `{broom}` package to manipulate model results, as we do in class, and shows how to plot their results in great detail. For more ways to plot regression coefficients in R, also take a look at the [`{ggstats}`](https://larmarange.github.io/ggstats/) and [`{dotwhisker}`](https://cran.r-project.org/package=dotwhisker) packages.
 
 [healy-7]: https://socviz.co/modeling.html
 
@@ -701,6 +727,16 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 
   A screencast example of how to use logistic regression within a machine learning (ML) workflow, which involves resampling and cross-validation. We do not go into those in class, but watch this if you are curious about ML in general.
 
+- Starmer: [‘Logistic regression’][starmer-logit] (2020)
+
+  A 2-hour treatment of logistic regression, broken down into digestible videos, and complete with a [final one][starmer-logit-r] on how to perform it in R. Highly recommended, especially to beginners: at least watch [the introduction][starmer-logit-intro], which is less than 10 minutes. If you want to go even deeper into the topic, also check the video on [ROC and AUC][starmer-roc], and [how to do it in R][starmer-roc-r] (you can skip the parts on random forests).
+
+[starmer-logit]: https://www.youtube.com/playlist?list=PLblh5JKOoLUKxzEP5HA2d-Li7IJkHfXSe
+[starmer-logit-r]: https://www.youtube.com/watch?v=C4N3_XJJ-jU&list=PLblh5JKOoLUKxzEP5HA2d-Li7IJkHfXSe&index=7&t=268s&pp=iAQB
+[starmer-logit-intro]: https://www.youtube.com/watch?v=yIYKR4sgzI8&list=PLblh5JKOoLUKxzEP5HA2d-Li7IJkHfXSe&index=1&t=448s&pp=iAQB
+[starmer-roc]: https://www.youtube.com/watch?v=4jRBRDbJemM&list=PLblh5JKOoLUICTaGLRoHQDuF_7q2GfuJF&index=8
+[starmer-roc-r]: https://www.youtube.com/watch?v=qcvAqAH60Yw&list=PLblh5JKOoLUICTaGLRoHQDuF_7q2GfuJF&index=9
+
 ## Optional
 
 - Boehmke and Greenwell, _Hands-On Machine Learning with R_ (CRC Press, 2020), ch. 5: [‘Logistic regression’][homl-5]
@@ -717,10 +753,10 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 
 - Vegetti, _[Introduction to Generalized Linear Modeling (GLM)][vegetti17]_ (2017)
 
-  A short course that covers the basics that you will need for this course: logit and probit models (you can skip the parts on probit), Maximum Likelihood Estimation (MLE), and how to interpret (log-)odds, odds ratios and interaction terms. The last set of slides goes beyond our scope by also covering ordinal and multinomial logit. Very much recommended as a 'GLM 101' crash course. Comes with R lab sessions: check out [Day 3][vegetti18-lab3] in particular.
+  A short course that covers the basics that you will need for this course: logit and probit models (you can skip the parts on probit), Maximum Likelihood Estimation (MLE), and how to interpret (log-)odds, odds ratios and interaction terms. The last set of slides goes beyond our scope by also covering ordinal and multinomial logit. Very much recommended as a 'GLM 101' crash course. Comes with R lab sessions: check out [Day 3][vegetti17-lab3] in particular.
 
-[vegetti18]: https://federicovegetti.github.io/teaching/ecpr_glm/index.html
-[vegetti18-lab3]: https://federicovegetti.github.io/teaching/ecpr_glm/lab/Day3_lab.html
+[vegetti17]: https://federicovegetti.github.io/teaching/ecpr_glm/index.html
+[vegetti17-lab3]: https://federicovegetti.github.io/teaching/ecpr_glm/lab/Day3_lab.html
 
 # 10 (Surveys)
 
@@ -788,7 +824,7 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 
 ## Handbooks
 
-Core:
+Note that some of the ‘handbook’ readings below are not from the course handbooks, but from other sources.
 
 - Baumer _et al._, ch. 12: [‘Unsupervised learning’][baumer-12]
 
@@ -799,9 +835,15 @@ Core:
 <!-- - (???) [Zumel and Mount 2019][zumel-mount19], ch. 9 (cited for data) -->
 <!-- [zumel-mount19]: https://www.manning.com/books/practical-data-science-with-r-second-edition -->
 
+- James _et al._, _[An Introduction to Statistical Learning][isl]_ (Springer, 2013), ch. 10: ‘Unsupervised Learning’
+
+  A one-chapter introduction to Principal Components Analysis (PCA) and clustering, from an excellent, seminal book that you can [get for free online](https://www.statlearning.com/) (2nd edition, 2021). Each chapter comes with a notebook that shows the R code and examples featured in the chapter: here's the [notebook for chapter 12](https://hastie.su.domains/ISLR2/Labs/Rmarkdown_Notebooks/Ch12-unsup-lab.html), which used to be chapter 10 in the first edition (I will distribute the first edition chapter because it is a bit shorter). There is also a [translation of the code with the {`tidymodels`} package bundle](https://emilhvitfeldt.github.io/ISLR-tidymodels-labs/).
+
+[isl]: https://link.springer.com/book/10.1007/978-1-4614-7138-7
+
 - Waggoner, _[Modern Dimension Reduction][mdr-book]_ (Cambridge University Press, 2021)
 
-  [Free preprint][mdr-preprint] of the entire book: see ch. 2, which focuses on PCA, in particular. The [full code and data][mdr-github] are also available on GitHub.
+  [Free preprint][mdr-preprint] of the entire book: see ch. 2, which focuses on PCA, in particular. The [full code and data][mdr-github] are also available on GitHub. Cited in the slides.
 
 [mdr-book]: https://www.cambridge.org/core/elements/abs/modern-dimension-reduction/D1506D1D7D51CC4EF375E4633D54F377
 [mdr-preprint]: https://arxiv.org/abs/2103.06885
@@ -809,40 +851,41 @@ Core:
 
 - Waggoner, _[Unsupervised Machine Learning for Clustering in Political and Social Research][waggoner20]_ (Cambridge University Press, 2020)
 
-  Another book on our last topic: see ch. 2—4 (on clustering, _k_means, and hierarchical clustering) in particular.
+  Another book with lots of well-coded examples: see ch. 2—4 (on clustering, _k_means, and hierarchical clustering) in particular. Cited in the slides.
 
 [waggoner20]: https://www.cambridge.org/core/elements/unsupervised-machine-learning-for-clustering-in-political-and-social-research/BF62D1E8F6DB3237D5CE524FBFCBA33A
 
-Optional:
-
-- James _et al._, _[An Introduction to Statistical Learning][isl]_ (Springer, 2013), ch. 10: ‘Unsupervised Learning’
-
-  A one-chapter introduction to Principal Components Analysis (PCA) and clustering, from an excellent, seminal book that you can [get for free online](https://www.statlearning.com/) (2nd edition, 2021). Each chapter comes with a notebook that shows the R code and examples featured in the chapter: here's the [notebook for chapter 12](https://hastie.su.domains/ISLR2/Labs/Rmarkdown_Notebooks/Ch12-unsup-lab.html), which used to be chapter 10 in the first edition (I will distribute the first edition chapter because it is a bit shorter). There is also a [translation of the code with the {`tidymodels`} package bundle](https://emilhvitfeldt.github.io/ISLR-tidymodels-labs/).
-
-[isl]: https://link.springer.com/book/10.1007/978-1-4614-7138-7
-
-- Sanchez and Marzban, ch. 4: [‘Principal Components Analysis’][amaw-4]
-- Sanchez and Marzban, ch. 30: [‘Clustering’][amaw-30]
-- Sanchez and Marzban, ch. 31: [’_K_-Means’][amaw-31]
-- Sanchez and Marzban, ch. 32: [‘Hierarchical Clustering’][amaw-32]
-
-  More detailed chapters on the various methods covered in the James _et al._ reading. Those chapters are very well illustrated, not with R examples, with actual illustrations that explain the logic followed by the different methods and algorithms covered.
-
-[amaw-4]: https://allmodelsarewrong.github.io/pca.html
-[amaw-30]: https://allmodelsarewrong.github.io/clustering.html
-[amaw-31]: https://allmodelsarewrong.github.io/kmeans.html
-[amaw-32]: https://allmodelsarewrong.github.io/hclus.html
-
 ## Videos
 
-- Pew Research Center, [Methods 101: What is machine learning, and how does it work?](https://www.pewresearch.org/methods/2020/06/04/video-what-is-machine-learning-and-how-does-it-work/), 2020
-- Savage on Bourdieu: https://www.youtube.com/watch?t=2229&v=EsUy3wV7O5A
-- Josh Starmer, [StatQuest videos on PCA et al.](https://www.youtube.com/c/joshstarmer/search?query=pca)
-- [Visually Explained](https://www.youtube.com/@VisuallyExplained/videos)
-  - [Principal Component Analysis (PCA)](https://www.youtube.com/watch?v=FD4DeN81ODY) (in 6 minutes)
-  - [Support Vector Machine (SVM) in 2 minutes](https://www.youtube.com/watch?v=_YPScrckx28)
-- Silge, [Dimensionality reduction of UN voting patterns](https://youtu.be/ZByO3D7faPs) ([blog post](https://juliasilge.com/blog/un-voting/))
-- Hastie et al. ISL: https://www.dataschool.io/15-hours-of-expert-machine-learning-videos/
+- Pew Research Center, [Methods 101: What is machine learning, and how does it work?][pew-ml] (2020)
+
+  A short and very acessible introduction to machine learning, which was mentioned a lot during class.
+
+[pew-ml]: https://www.pewresearch.org/methods/2020/06/04/video-what-is-machine-learning-and-how-does-it-work/
+
+- Savage, [‘The Importance of Class in an Age of Inequality’](https://www.youtube.com/watch?t=2229&v=EsUy3wV7O5A)
+
+  This conference is mentioned in my slides because it goes through a classic graph from Bourdieu’s _Distinction_. The graph is an example of Multiple Correspondence Analysis (MCA), a technique that is useful to reveal latent dimensions, such as social class, in highly dimensional data like survey data on cultural consumption.
+  
+- Starmer: [Principal Component Analysis (PCA), Step-by-Step][starmer-pca]
+
+  A clear 20-minute explainer on what principal components are. The same channel has [lots of other videos on the topic][starmer-pca-more], as well as on many other techniques that are commonly used in machine learning for dimensionality reduction.
+
+[starmer-pca]: https://www.youtube.com/watch?v=FgakZw6K1QQ&list=PLblh5JKOoLUICTaGLRoHQDuF_7q2GfuJF&index=31
+[starmer-pca-more]: https://www.youtube.com/c/joshstarmer/search?query=pca
+
+- El Khadir, _Visually Explained_: [Principal Component Analysis (PCA)](https://www.youtube.com/watch?v=FD4DeN81ODY) (in 6 minutes)
+- El Khadir, _Visually Explained_: [Support Vector Machine (SVM) in 2 minutes](https://www.youtube.com/watch?v=_YPScrckx28)
+
+  Shorter treatments of two common topics in dimensionality reduction and machine learning. The [rest of the channel](https://www.youtube.com/@VisuallyExplained/videos) has more to offer in the same vein.
+
+- Silge: [‘Dimensionality reduction of UN voting patterns’](https://youtu.be/ZByO3D7faPs)
+
+  A screencast example. [Related blog post.](https://juliasilge.com/blog/un-voting/)
+
+- Hastie _et al._ ISL: https://www.dataschool.io/15-hours-of-expert-machine-learning-videos/
+
+  ...
 
 ## Optional
 
@@ -855,6 +898,18 @@ Optional:
   A visual explanation of the topic. Cited in the slides.
 
 [conlen-hohman]: https://dimensionality-reduction-293e465c2a3443e8941b016d.vercel.app/
+
+- Sanchez and Marzban, ch. 4: [‘Principal Components Analysis’][amaw-4]
+- Sanchez and Marzban, ch. 30: [‘Clustering’][amaw-30]
+- Sanchez and Marzban, ch. 31: [’_K_-Means’][amaw-31]
+- Sanchez and Marzban, ch. 32: [‘Hierarchical Clustering’][amaw-32]
+
+  More detailed chapters on the various methods covered in the James _et al._ reading. Those chapters are very well illustrated, not with R examples, but with actual illustrations that explain the logic followed by the different methods and algorithms covered.
+
+[amaw-4]: https://allmodelsarewrong.github.io/pca.html
+[amaw-30]: https://allmodelsarewrong.github.io/clustering.html
+[amaw-31]: https://allmodelsarewrong.github.io/kmeans.html
+[amaw-32]: https://allmodelsarewrong.github.io/hclus.html
 
 # 12 (Extensions)
 
