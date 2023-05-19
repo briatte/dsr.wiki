@@ -22,7 +22,7 @@ Early in the course, we will rely on R-focused handbooks, all of which are reada
 
 - Ismay and Kim, _[Statistical Inference via Data Science. A Modern Dive into R and the tidyverse][moderndive]_ (CRC Press, 2023)
 
-  This handbook will be our ‘secondary’ R handbook in the first course sessions. Cited in Sessions 1, 2, 3, 4, 5 (both as compulsory and optional), 7 (???) and 8 (???).
+  This handbook will be our ‘secondary’ R handbook in the first course sessions. Cited in Sessions 1, 2, 3, 4 and 5 (both as compulsory and optional).
 
 - Healy, _[Data Visualization. A Practical Introduction][socviz]_ (Princeton University Press, 2019)
 
@@ -459,6 +459,8 @@ Last, note that there is also an entire [‘Visualize’](https://r4ds.hadley.nz
 
 ## Handbooks
 
+The next sessions will feature more handbook readings than the previous ones. Here are a few relevant chapters from the handbooks that we have already used:
+
 - Irizarry, ch. 12: [‘Summary statistics’][ids-12]
 
   This chapter covers summary statistics (mean, median, percentiles etc.) and their relationship to density curves, boxplots, and the normal distribution. It also explains methods to identify outliers.
@@ -483,13 +485,15 @@ Last, note that there is also an entire [‘Visualize’](https://r4ds.hadley.nz
 
 [moderndive-a]: https://moderndive.com/A-appendixA.html
 
-At that stage, however, I also want to introduce another handbook, Llaudet and Imai's _[Data Analysis for Social Science][llaudet-imai]_, which comes with more details on the statistical side of things, and which also includes lots of R code examples. I recommend reading the following chapters:
+At that stage, I also want to introduce another handbook, Llaudet and Imai's _[Data Analysis for Social Science][llaudet-imai]_, which comes with more details on the statistical side of things, and which also includes lots of R code examples. I recommend reading the following chapters:
 
 - Llaudet and Imai, ch. 3: ‘Inferring population characteristics via survey research’
 - Llaudet and Imai, ch. 6: ‘Probability’
 - Llaudet and Imai, ch. 7: ‘Quantifying uncertainty’
 
 [llaudet-imai]: https://press.princeton.edu/books/hardcover/9780691199429/data-analysis-for-social-science
+
+(The chapters are on Google Drive.)
 
 ## Videos
 
@@ -515,7 +519,7 @@ At that stage, however, I also want to introduce another handbook, Llaudet and I
 - Gerring and Christenson, ch. 18: ’Univariate statistics’
 - Gerring and Christenson, ch. 19: ’Probability distributions’
 
-  A no-code introduction to descriptive statistics and distributions. Recommended if you are looking for something short: each chapter is less than 10 pages, with many graphs.
+  (On Google Drive.) A no-code introduction to descriptive statistics and distributions. Recommended if you are looking for something short: each chapter is less than 10 pages, with many graphs.
 
 - Ismay and Kim, ch. 7: [‘Sampling’][moderndive-7]
 
@@ -539,7 +543,7 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 - Gerring and Christenson, ch. 20: ’Statistical inference’
 - Gerring and Christenson, ch. 21: ‘Bivariate statistics’ (up to p. 322)
 
-  This is a theory-only handbook, with no R code. I have successfully assigned it in other courses, and am giving it a try in this one. Read it if you have never studied association tests before, or if you need a refresher on how they work. The chapters are very short, to the point, and well illustrated. Focus on understanding what statistical significance really means.
+  (On Google Drive.) Read those if you have never studied association tests before, or if you need a refresher on how they work. The chapters are very short, to the point, and well illustrated. Focus on understanding what statistical significance really means.
 
 - Imai, ch. 7: ‘Uncertainty’
 
@@ -551,12 +555,11 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 - Rooduijn _et al._, Inferential Statistics Module 1: [‘Comparing two groups’][rooduijn-i1]
 - Rooduijn _et al._, Inferential Statistics Module 2: [‘Categorical association’][rooduijn-i2]
 
+  Pretty much everything you need to know about association tests and statistical significance. This is a very broad topic, and the ‘Inferential Statistics’ course has modules that we will not cover at all, e.g. [non-parametric tests][rooduijn-nptests], which are complementary to those that we are looking at in class, and [analysis of variance (ANOVA)][rooduijn-anova], which we will ignore entirely in order to focus on regression models.
+
 [rooduijn-b7]: https://www.youtube.com/playlist?list=PLyLpEs0x9BnkUdochj7JEC-2javLshojj
 [rooduijn-i1]: https://www.youtube.com/playlist?list=PLyLpEs0x9Bnl2e68nd7M6lecUqUNu2Sgn
 [rooduijn-i2]: https://www.youtube.com/playlist?list=PLyLpEs0x9BnkqWS0k674CckSeAeJ4A3W7
-
-  Pretty much everything you need to know about association tests and statistical asignificance. This is a very broad topic, and the ‘Inferential Statistics’ course has modules that we will not cover at all, e.g. [non-parametric tests][rooduijn-nptests], which are complementary to those that we are looking at in class, and [analysis of variance (ANOVA)][rooduijn-anova], which we will ignore entirely in order to focus on regression models.
-
 [rooduijn-nptests]: https://www.youtube.com/playlist?list=PLyLpEs0x9Bnmq_FhZ3HymLnTqA2ecHgnh
 [rooduijn-anova]: https://www.youtube.com/playlist?list=PLyLpEs0x9BnkO9SHYqGBslnKGt7V8jp6O
 
@@ -588,7 +591,7 @@ I will only recommend reading a few handbook pages this week:
 
 - Gerring and Christenson, ch. 21: ’Bivariate statistics’ (p. 322-sq.)
 
-  You really do not need to read more on the topic than this, as we will very soon delve into something much more powerful and interesting. The important thing to take away from that part of the course is the logic behind statistical significance, which you already got last week from reading some earlier pages out of Gerring and Christenson’s handbook.
+   (On Google Drive.) You really do not need to read more on the topic than this, as we will very soon delve into something much more powerful and interesting. The important thing to take away from that part of the course is the logic behind statistical significance, which you already got last week from reading some earlier pages out of Gerring and Christenson’s handbook.
 
 ## Videos
 
@@ -615,14 +618,28 @@ I will only recommend reading a few handbook pages this week:
 # 8 (Regression)
 
 ## Handbooks
-
+xxx
 - Gerring and Christenson, ch. 22: ’Regression’
-- Imai, _Quantitative Social Science_, ch. 4: ‘Prediction’
-- (???) Ismay and Kim, ch. 6: [‘Multiple regression’][moderndive-6]
-- (???) Ismay and Kim, ch. 10: [‘Inference for regression’][moderndive-10]
 
-[moderndive-6]: https://moderndive.com/6-multiple-regression.html
-[moderndive-10]: https://moderndive.com/10-inference-for-regression.html
+  (On Google Drive.) The shortest introduction on the topic that I could find. Definitely recommended for everyone.
+
+- Healy, ch. 7: [‘Work with models’][healy-7]
+
+  This chapter shows how to use the `{broom}` package to manipulate model results, as we do in class, and shows how to plot their results in great detail. The end covers working with complex survey data, which we will come back to later. For more ways to plot regression coefficients in R, also take a look at the [`{ggstats}`](https://larmarange.github.io/ggstats/) and [`{dotwhisker}`](https://cran.r-project.org/package=dotwhisker) packages.
+
+[healy-7]: https://socviz.co/modeling.html
+
+- Imai, _Quantitative Social Science_, ch. 4: ‘Prediction’
+
+  (On Google Drive.) A similar one-chapter treatment of linear regression, with slightly different vocabulary, and some R examples. This is very long chapter that spans over 60 pages, but you can focus on the key parts, Sections 4.2, 4.3.2 and 4.3.3, which also cover linear correlation, and interaction terms.
+
+<!-- - Irizarry, ch. 17: -->
+<!-- - Irizarry, ch. 18: -->
+<!-- A good treatment of simple and multiple linear regression, but you will have to endure baseball statistics in the second chapter. -->
+<!-- - (???) Ismay and Kim, ch. 6: [‘Multiple regression’][moderndive-6] -->
+<!-- - (???) Ismay and Kim, ch. 10: [‘Inference for regression’][moderndive-10] -->
+<!-- [moderndive-6]: https://moderndive.com/6-multiple-regression.html -->
+<!-- [moderndive-10]: https://moderndive.com/10-inference-for-regression.html -->
 
 ## Videos
 
@@ -666,12 +683,6 @@ There are a lot of optional readings for this session, but they each cover diffe
 [hanck-4]: https://www.econometrics-with-r.org/4-lrwor.html
 [hanck-6]: https://www.econometrics-with-r.org/6-rmwmr.html
 [hanck-9]: https://www.econometrics-with-r.org/9-asbomr.html
-
-- Healy, ch. 7: [‘Work with models’][healy-7]
-
-  This chapter shows how to use the `{broom}` package to manipulate model results, as we do in class, and shows how to plot their results in great detail. For more ways to plot regression coefficients in R, also take a look at the [`{ggstats}`](https://larmarange.github.io/ggstats/) and [`{dotwhisker}`](https://cran.r-project.org/package=dotwhisker) packages.
-
-[healy-7]: https://socviz.co/modeling.html
 
 - Kam and Franzese, _[Modeling and Interpreting Interactive Hypotheses in Regression Analysis][kam-franzese07]_ (University of Michigan Press, 2007)
 
