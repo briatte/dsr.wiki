@@ -608,7 +608,7 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 
 ## Handbooks
 
-I will only recommend reading a few handbook pages this week:
+I am going to assume that you have some late readings to do from the past few weeks (such as passive-aggressive way to tell you to do your homework…), and will therefore only recommend reading a few handbook pages for this session:
 
 [moderndive-5]: https://moderndive.com/5-regression.html
 
@@ -637,6 +637,14 @@ I will only recommend reading a few handbook pages this week:
   Very optional reading. It seems to me that it is very often the case that people speak of correlation when looking at either time series (serial correlation, or autocorrelation) or maps (spatial correlation). You might know the former from studying econometrics. This tutorial briefly mentions both, with a focus on the latter, and shows one way to measure it, Moran’s _I_. We will not cover time series at any point in this course, but we will briefly come back to the topic of spatial analysis later on, even though we will probably not have the time to come back to the specific topic of spatial dependence.
 
 [rspatial-corr]: https://rspatial.org/analysis/3-spauto.html
+
+- Hirschman, [‘Stylized Facts in the Social Sciences’][hirschman16] (_Sociological Science_, 2016)
+
+  Free to read online. Let’s pause at that stage of the course: why are we interested in relationships between things, and what are we actually looking to extract from those relationships? Read the article, and possibly [this comment][gelman-sf] on the text (and its [related article][gelman-imbens11]), to get some answers. Trigger warning: contains causal language and some implicit philosophy of science (as do my slides for this session).
+
+[hirschman16]: https://doi.org/10.15195/v3.a26
+[gelman-sf]: https://statmodeling.stat.columbia.edu/2022/05/24/stylized-facts-in-the-social-sciences/
+[gelman-imbens11]: http://www.stat.columbia.edu/~gelman/research/unpublished/reversecausal_13oct05.pdf
 
 # 8 (Regression)
 
