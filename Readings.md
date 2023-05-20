@@ -8,6 +8,8 @@ __Jump to a session:__ [1 (Software)](#1-software) · [2 (Workflow)](#2-workflo
 
 __Special bonus sections:__ [Help with R](#bonus-help-with-r) · [R stuff in French](#bonus-r-stuff-in-french) · [SQL](#bonus-sql) · [Web scraping](#bonus-web-scraping) · [Learning more R](#bonus-learning-more-r) · [Keeping up with R](#bonus-keeping-up-with-r) · [Varia](#bonus-various-things)
 
+__Note on availability:__ almost all resources below are free to read online, in one form or another. In a few exceptional cases, I will supply the readings on Google Drive.
+
 # Handbooks
 
 Early in the course, we will rely on R-focused handbooks, all of which are readable online, and with a single, short introductory statistics textbook:
@@ -220,17 +222,29 @@ This course is 100% in English, but its wiki has a page with [stuff in French](h
 
 - Bail: [‘R basics’](https://youtu.be/vVcH_OvrLEM)
 
+  A very easy-to-follow introduction to the core mechanics of R. Think of it as the ‘greetings’ lesson that every language course starts with: ‘hello, my name is, I am _x_ years-old, what is your name?’ and so on.
+
 ## Cheatsheets
 
 Compulsory:
 
 - [RStudio IDE](https://github.com/rstudio/cheatsheets/raw/main/rstudio-ide.pdf)
+
+  This cheatsheet will show you the many different parts of RStudio. You will not need to use even 10% of the software in class: just focus on setting the working directory, opening scripts, and executing code. Some keyboard shortcuts will be very useful for that: learn them as soon as possible.
+
 - [Base R](https://github.com/rstudio/cheatsheets/raw/main/base-r.pdf)
+
+  This cheatsheet documents the ‘base R’ syntax, which you will need to understand well enough to manipulate R objects like data frames. This course will teach you the basics. Remember to ask for explanations in class if you do not understand the syntax of a function: I need you to tell me when you need help!
 
 Optional:
 
-- [Stata to R](https://github.com/rstudio/cheatsheets/raw/main/stata2r.pdf)
 - [The multiple syntaxes of R](https://github.com/rstudio/cheatsheets/raw/main/syntax.pdf)
+
+  This cheatsheet will show that R actually has three subsyntaxes: ‘base R’ (with lots of `[hard brackets]` and `$` signs), ‘formula’ syntax (of the `y ~ x1 + x2:x3` form), and ‘tidy’ syntax, with lots of `%>%` pipes. We will use all three syntaxes in class, but will give priority to tidy syntax when possible.
+
+- [Stata to R](https://github.com/rstudio/cheatsheets/raw/main/stata2r.pdf)
+
+  A cheatsheet for Stata users. Obviously recommended only if you are proficient enough in Stata to find this useful. See also [stata2r.github.io](https://stata2r.github.io/), which explains how to translate Stata into R using the `{data.table}` (for data manipulation) and `{fixest}` (for regression models) packages.
 
 ## Optional
 
@@ -277,12 +291,16 @@ Furthermore, the following chapters might also be useful, for dealing with speci
 - Wickham _et al._, ch. 6: [‘Data tidying’](https://r4ds.hadley.nz/data-tidy.html) (on pivoting/reshaping)
 - Wickham _et al._, ch. 16: [‘Strings’](https://r4ds.hadley.nz/strings.html)
 - Wickham _et al._, ch. 18: [‘Factors’](https://r4ds.hadley.nz/factors.html)
-- Wickham _et al._, ch. 23: [‘Databases’](https://r4ds.hadley.nz/databases.html) (on SQL and the like)
 
 ## Cheatsheets
 
 - [Data import](https://github.com/rstudio/cheatsheets/raw/main/data-import.pdf)
+
+  An overview of how to read common data formats into R. Do not worry too much about this: most of the data that we will use in class will come from CSV and TSV datasets, which are easy to read with the `{readr}` package. We will also use Stata and possibly SPSS datasets, which can be read with the `{haven}` package. Last, we will very occasionally read spatial data formats with the `{sf}` package.
+
 - [Data transformation](https://github.com/rstudio/cheatsheets/raw/main/data-transformation.pdf)
+
+  An overview of ‘tidyverse’ functions to perform data wrangling. Do not feel overwhelmed: you will learn many of those on the fly, as we go. Just remember this cheatsheet exists if you need a quick guide to ‘how to do _x_ to a dataset’ (or more precisely, a ‘data frame’ or a ‘tibble’) in R.
 
 Some cheatsheets will come in handy when you face special data formats, such as:
 
@@ -309,16 +327,16 @@ Some cheatsheets will come in handy when you face special data formats, such as:
 
 - Briatte, _[Quantitative Social Science Data][briatte-qssd]_ (2023)
 
-  A Web page that lists many social science datasets.
+  A Web page that lists many social science datasets, in case you need some for other research projects.
 
 [briatte-qssd]: https://f.briatte.org/teaching/quanti/data
 
 - Broman and Woo, [‘Data Organization in Spreadsheets’][broman-woo18] (_The American Statistician_, 2018)
 
-  While spreadsheet editors are not suitable for data science (see the McCullough and Yalta 2013 reading from Session 1), organising data within spreadsheets is a different topic. This article covers the basics of how to do so in order for the result to be machine-readable (i.e. understandable by a computer for import). The text is also [available outside of the paywall][broman-woo18-online].
+  [Free to read online.][broman-woo18-online] While spreadsheet editors are not suitable for analysing data (see the McCullough and Yalta 2013 reading from Session 1), organising data within spreadsheets is a different topic. This article covers the basics of how to do so in order for the result to be ‘machine-readable’ (i.e. understandable by a computer for import).
 
-[broman-woo18]: https:://doi.org/10.1080/00031305.2017.1375989
 [broman-woo18-online]: https://kbroman.org/dataorg/
+[broman-woo18]: https:://doi.org/10.1080/00031305.2017.1375989
 
 - Elff, _[Data Management with R][elff20]_ (Sage, 2020)
 
@@ -328,14 +346,18 @@ Some cheatsheets will come in handy when you face special data formats, such as:
 
 - Ellis and Leek, [‘How to Share Data for Collaboration’][ellis-leek17] (_PeerJ Preprints_, 2017)
 
-  Open-access. Like the Broman and Woo 2018 reading above, part of a series of [preprints on data science][peerj-ds].
+  Free to read online. Like the Broman and Woo 2018 reading above, part of a series of [preprints on data science][peerj-ds], and a useful read if you end up working in e.g. a research team and need to learn about good practices in data sharing.
 
 [ellis-leek17]: https://doi.org/10.7287/peerj.preprints.3139v5
 [peerj-ds]: https://peerj.com/collections/50-practicaldatascistats
 
 - Wickham, [‘Tidy Data’][wickham14] (_Journal of Statistical Software_, 2014)
 
+  Free to read online. A paper that explains why it makes sense to strive for ‘tidy’ data, which we will cover in class. (A related argument is that ‘tidy’ data allows for [‘split-apply-combine’][wickham11-doi] operations, but that's less central to our goals right now.)
+
 [wickham14]: https://vita.had.co.nz/papers/tidy-data.html
+[wickham14-doi]: https://doi.org/10.18637/jss.v059.i10
+[wickham11-doi]: https://doi.org/10.18637/jss.v040.i01
 
 ## Bonus: SQL
 
@@ -344,6 +366,7 @@ Special section for those of you who need to understand how to use SQL within R!
 - Baumer _et al._, ch. 15: [‘Database querying using SQL’][baumer-15]
 - Baumer _et al._, ch. 16: [‘Database administration’][baumer-16]
 - Posit/RStudio, [Best Practices in Working with Databases][rstudio-db]
+- Wickham _et al._, ch. 23: [‘Databases’](https://r4ds.hadley.nz/databases.html)
 
 [baumer-15]: https://mdsr-book.github.io/mdsr2e/ch-sql.html
 [baumer-16]: https://mdsr-book.github.io/mdsr2e/ch-sql2.html
@@ -389,8 +412,8 @@ Last, note that there is also an entire [‘Visualize’](https://r4ds.hadley.nz
 
 ## Cheatsheets
 
-- [Data Transformation](https://github.com/rstudio/cheatsheets/raw/main/data-transformation.pdf) (again)
-- [Data Visualization](https://github.com/rstudio/cheatsheets/raw/main/data-visualization.pdf)
+- [Data transformation](https://github.com/rstudio/cheatsheets/raw/main/data-transformation.pdf) (again)
+- [Data visualization](https://github.com/rstudio/cheatsheets/raw/main/data-visualization.pdf)
 
 ## Videos
 
@@ -545,9 +568,9 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 
   (On Google Drive.) Read those if you have never studied association tests before, or if you need a refresher on how they work. The chapters are very short, to the point, and well illustrated. Focus on understanding what statistical significance really means.
 
-- Imai, ch. 7: ‘Uncertainty’
+- Imai, _Quantitative Social Science_, ch. 7: ‘Uncertainty’
 
-  This chapter covers the same theoretical points as those above, and adds a bunch of useful examples with R code.
+  (On Google Drive.) This chapter covers the same theoretical points as those above, and adds a bunch of useful examples with R code.
 
 ## Videos
 
@@ -735,13 +758,13 @@ There are a lot of optional readings for this session, but they each cover diffe
 
 - Hanck _et al._, ch. 11: [’Regression with a binary dependent variable’][hanck-11]
 
-  Covers the full spectrum of models that you need to read about: linear probability models (and their many issues), logit and probit models (focus on probit if you are an economist at heart), and maximum likelihood estimation (MLE).
+  Covers the full spectrum of models that you need to read about: linear probability models (and their many issues), logit and probit models (focus on probit if you are an economist, ignore it otherwise), and maximum likelihood estimation (MLE).
 
 [hanck-11]: https://www.econometrics-with-r.org/11-rwabdv.html
 
 - Li, Appendix: ‘A Brief Introduction to Analyzing Categorical Data and Finding More Data’
 
-  A 20-page case study of how to perform logistic regression in R, using data from the World Values Survey. The next pages focus on finding more data online: you can skip those.
+  (On Google Drive.) A 20-page case study of how to perform logistic regression in R, using data from the World Values Survey. The next pages focus on finding more data online: you can skip those.
 
 ## Videos
 
@@ -793,12 +816,6 @@ There are a lot of optional readings for this session, but they each cover diffe
 
 ## Handbooks
 
-- Zimmer _et al._, _[Tidy Survey Book][zimmer]_ (forthcoming)
-
-  An online handbook on survey analysis with the `{survey}` and `{srvyr}` packages. Not yet finished, but already very helpful in its current form.
-
-[zimmer]: https://tidy-survey-r.github.io/tidy-survey-book/
-
 - Fugard, _Using R for Social Research_ (2022), ch. 9: [‘Complex surveys’][fugard-9]
 
   A tutorial that got turned into an online book. The rest of the chapters are also very good, but this one is remarkably clear on how to use survey weights properly.
@@ -812,19 +829,25 @@ There are a lot of optional readings for this session, but they each cover diffe
 [vegetti18]: https://federicovegetti.github.io/teaching/heidelberg_2018/
 [vegetti18-lab2]: https://federicovegetti.github.io/teaching/heidelberg_2018/lab/sst_lab_day2.html
 
+- Zimmer _et al._, _[Tidy Survey Book][zimmer]_ (forthcoming)
+
+  An online handbook on survey analysis with the `{survey}` and `{srvyr}` packages. Not yet finished, but already very helpful in its current form.
+
+[zimmer]: https://tidy-survey-r.github.io/tidy-survey-book/
+
 ## Videos
 
-- Open University, [Opinion polls in a nutshell](https://www.youtube.com/playlist?list=PLhQpDGfX5e7DKIcSVHcrk3R3YuH7dmtxo) (2015)
+- Open University, [‘Opinion polls in a nutshell’](https://www.youtube.com/playlist?list=PLhQpDGfX5e7DKIcSVHcrk3R3YuH7dmtxo) (2015)
 
   The shortest introduction to the topic that you will be able to watch: the total runtime is 10 minutes at most. Focuses on opinion polls and forecasting.
 
-- Pew Research Center, [Survey Basics](https://www.pewresearch.org/topic/methodological-research/survey-basics/) (2018-2019)
-  - [Can we still trust polls?](https://www.pewresearch.org/fact-tank/2018/05/14/can-we-still-trust-polls/)
-  - [Methods 101: How is polling done around the world?](https://www.pewresearch.org/methods/2019/07/16/video-how-is-polling-done-around-the-world/)
-  - [Methods 101: Random Sampling](https://www.pewresearch.org/methods/2017/05/12/methods-101-video-random-sampling/)
-  - [Methods 101: What are nonprobability surveys?](https://www.pewresearch.org/methods/2018/08/06/video-explainer-what-are-nonprobability-surveys/)
-  - [Methods 101: Survey Question Wording](https://www.pewresearch.org/methods/2018/03/21/methods-101-video-question-wording/)
-  - [Phone vs. online surveys: Why do respondents’ answers sometimes differ by mode?](https://www.pewresearch.org/methods/2019/02/07/methods-101-mode-effects/)
+- Pew Research Center, [‘Survey basics’](https://www.pewresearch.org/topic/methodological-research/survey-basics/) (2018-2019)
+  - [‘Can we still trust polls?’](https://www.pewresearch.org/fact-tank/2018/05/14/can-we-still-trust-polls/)
+  - [‘Methods 101: How is polling done around the world?’](https://www.pewresearch.org/methods/2019/07/16/video-how-is-polling-done-around-the-world/)
+  - [‘Methods 101: Random sampling’](https://www.pewresearch.org/methods/2017/05/12/methods-101-video-random-sampling/)
+  - [‘Methods 101: What are nonprobability surveys?’](https://www.pewresearch.org/methods/2018/08/06/video-explainer-what-are-nonprobability-surveys/)
+  - [‘Methods 101: Survey question wording’](https://www.pewresearch.org/methods/2018/03/21/methods-101-video-question-wording/)
+  - [‘Phone vs. online surveys: Why do respondents’ answers sometimes differ by mode?’](https://www.pewresearch.org/methods/2019/02/07/methods-101-mode-effects/)
 
   A more detailed series of excellent, very understandable videos, with many more details on survey methodology. From an institute that has extensive experience with running worldwide cross-country surveys.
 
@@ -868,13 +891,13 @@ Note that some of the ‘handbook’ readings below are not from the course hand
 
 - James _et al._, _[An Introduction to Statistical Learning][isl]_ (Springer, 2013), ch. 10: ‘Unsupervised Learning’
 
-  A one-chapter introduction to Principal Components Analysis (PCA) and clustering, from an excellent, seminal book that you can [get for free online](https://www.statlearning.com/) (2nd edition, Springer, 2021). Each chapter comes with a notebook that shows the R code and examples featured in the chapter: here's the [notebook for chapter 12](https://hastie.su.domains/ISLR2/Labs/Rmarkdown_Notebooks/Ch12-unsup-lab.html), which used to be chapter 10 in the first edition (I will distribute the first edition chapter because it is a bit shorter). There is also a [translation of the code with the {`tidymodels`} package bundle](https://emilhvitfeldt.github.io/ISLR-tidymodels-labs/).
+  (On Google Drive.) A one-chapter introduction to Principal Components Analysis (PCA) and clustering, from an excellent, seminal book that you can [get for free online](https://www.statlearning.com/) (2nd edition, Springer, 2021). Each chapter comes with a notebook that shows the R code and examples featured in the chapter: here's the [notebook for chapter 12](https://hastie.su.domains/ISLR2/Labs/Rmarkdown_Notebooks/Ch12-unsup-lab.html), which used to be chapter 10 in the first edition (I will distribute the first edition chapter because it is a bit shorter). There is also a [translation of the code with the {`tidymodels`} package bundle](https://emilhvitfeldt.github.io/ISLR-tidymodels-labs/).
 
 [isl]: https://link.springer.com/book/10.1007/978-1-4614-7138-7
 
 - Waggoner, _[Modern Dimension Reduction][mdr-book]_ (Cambridge University Press, 2021)
 
-  [Free preprint][mdr-preprint] of the entire book: see ch. 2, which focuses on PCA, in particular. The [full code and data][mdr-github] are also available on GitHub. Cited in the slides.
+  [Free preprint.][mdr-preprint] A short book on the topic: see ch. 2, which focuses on PCA, in particular. The [full code and data][mdr-github] are also available on GitHub. Cited in the slides.
 
 [mdr-book]: https://www.cambridge.org/core/elements/abs/modern-dimension-reduction/D1506D1D7D51CC4EF375E4633D54F377
 [mdr-preprint]: https://arxiv.org/abs/2103.06885
@@ -924,13 +947,16 @@ Note that some of the ‘handbook’ readings below are not from the course hand
 
 ## Optional
 
-- Breiman, [‘Statistical Modeling: The Two Cultures’][breiman01] (_Statistical Science_, 2001)
+- Breiman, [‘Statistical Modeling: The Two Cultures’][breiman01-doi] (_Statistical Science_, 2001)
 
-[breiman01]: https://doi.org/10.1214/ss/1009213726
+  [Free to read online.][breiman01] An article that I will mention in order to explain the different ‘logics’ behind the models that we look at in class.
 
-- Conlen and Hohman, _[The Beginner's Guide to Dimensionality Reduction][conlen-hohman]_ (2018)
+[breiman01-doi]: https://doi.org/10.1214/ss/1009213726
+[breiman01]: https://projecteuclid.org/journals/statistical-science/volume-16/issue-3/Statistical-Modeling--The-Two-Cultures-with-comments-and-a/10.1214/ss/1009213726.full
 
-  A visual explanation of the topic. Cited in the slides.
+- Conlen and Hohman, _[The Beginner’s Guide to Dimensionality Reduction][conlen-hohman]_ (2018)
+
+  An excellent interactive visual explanation of the topic. Cited in the slides.
 
 [conlen-hohman]: https://dimensionality-reduction-293e465c2a3443e8941b016d.vercel.app/
 
@@ -966,32 +992,32 @@ On spatial analysis:
 
 - Pebesma and Bivand, _[Spatial Data Science](https://r-spatial.org/book/)_ (2022)
 
-  A book coauthored by the author of the `{sf}` and `{stars}` packages that we used in class.
+  An online book coauthored by the author of the `{sf}` and `{stars}` packages that we used in class.
 
-- Lovelace _et al._, _[Geocomputation with R](https://r.geocompx.org/)_ (2022)
+- Lovelace _et al._, _[Geocomputation with R](https://r.geocompx.org/)_ (CRC Press, 2022)
 
-  A fairly advanced book on spatial analysis, with useful chapters on its application in e.g. ecology and transportation.
+  Free to read online. A fairly advanced book on spatial analysis, with useful chapters on its application in e.g. ecology and transportation.
 
 - Jung, _[Spatial Analysis with R](https://chiajung-yeh.github.io/Spatial-Analysis/)_ (2023)
 
-  A tutorial that covers every aspect of manipulating spatial data in R, through the `{sf}` package.
+  An online tutorial that covers every aspect of manipulating spatial data in R, through the `{sf}` package.
 
 On text analysis:
 
 - Ornstein, _[Text as Data][ornstein22]_ (2022)
 
-  A course/book companion for Grimmer _et al._'s _[Text as Data][grimmer21]_ (Princeton University Press, 2021).
+  An online course/book companion for Grimmer _et al._'s _[Text as Data][grimmer21]_ (Princeton University Press, 2021).
 
 [ornstein22]: https://joeornstein.github.io/text-as-data/
 [grimmer21]: https://press.princeton.edu/books/hardcover/9780691207544/text-as-data
 
-- Silge and Robinson, _[Tidy Text Mining](https://www.tidytextmining.com/)_ (2022)
+- Silge and Robinson, _[Tidy Text Mining](https://www.tidytextmining.com/)_ (O'Reilly, 2022)
 
-  The book that we kind of followed in class, except for the final chapter on topic models.
+  Free to read online. The book that we kind of followed in class, except for the final chapter on topic models.
 
-- Hvitfeldt and Silge, _[Supervised Machine Learning for Text Analysis in R][smltar]_ (2022)
+- Hvitfeldt and Silge, _[Supervised Machine Learning for Text Analysis in R][smltar]_ (CRC Press, 2022)
 
-  A machine learning approach to text mining, with an entire section on ‘deep learning’ through neural networks. Check it out if you are curious about large language models like ChatGPT, for instance: this is pretty much how they work. (On that topic, see also [this explainer](https://victorzhou.com/blog/intro-to-neural-networks/), and this [example of how to build such a model](https://mohitatgithub.github.io/2018-04-03-Introduction-to-Language-Models/). Both posts use Python.)
+  Free to read online. A machine learning approach to text mining, with an entire section on ‘deep learning’ through neural networks. Check it out if you are curious about large language models like ChatGPT, for instance: this is pretty much how they work. (On that topic, see also [this explainer](https://victorzhou.com/blog/intro-to-neural-networks/), and this [example of how to build such a model](https://mohitatgithub.github.io/2018-04-03-Introduction-to-Language-Models/). Both posts use Python.)
 
 [smltar]: https://smltar.com/
 
@@ -1009,7 +1035,7 @@ On going further with R:
 
 - Kuhn and Silge, _[Tidy Modeling with R](https://www.tmwr.org/)_ (O'Reilly, 2023)
 
-  A book that introduces the `{tidymodels}` package bundle, which allows to fit many statistical and machine learning models (as also shown through Julia Silge's excellent videos). Free to read online.
+  Free to read online. A book that introduces the `{tidymodels}` package bundle, which allows to fit many statistical and machine learning models (as also shown through Julia Silge's excellent videos). Free to read online.
 
 ## Videos
 
@@ -1086,7 +1112,7 @@ Just a bunch of extra stuff that was mentioned in class or in the emails, often 
 
 - Cohen, [‘What is life expectancy’](https://youtu.be/i8Fkr-1S6Ac) (2021)
 
-  We mentioned life expectancy several times in class, but you might still be confused about what it really is -- most people are. The very short answer is that life expectancy is a _model_, built out of something called _cohorts_ and _life tables_. Watch this video, which lasts less than 7 minutes, for a perfect explanation.
+  We looked at life expectancy several times in class, but you might still be confused about what it really is -- most people are. The very short answer is that life expectancy is a _model_, built out of something called _cohorts_ and _life tables_. Watch this video, which lasts less than 7 minutes, for a perfect explanation.
 
 - Hout, [‘America’s Liberal Social Climate and Trends: Change in 283 General Social Survey Variables between and within US Birth Cohorts, 1972–2018’][hout21] (_Public Opinion Quarterly_, 2021)
 
