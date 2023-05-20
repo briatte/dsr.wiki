@@ -151,7 +151,7 @@ The videos for this session do not involve any R code.
 
 - Rosling, [‘The best stats you’ve ever seen’](https://youtu.be/hVimVzgtD6w) (TED, 2007)
 
-  An inspirational video that you should definitely watch to understand why some people like me love stats (and plots). The screenshot in the slides is from [another, similar video](https://youtu.be/jbkSRLYSojo) (BBC Four, 2010). Rest in peace, Hans.
+  An inspirational video that you should definitely watch to understand why some people like me love stats (and plots). The screenshot in the slides is from [another, similar video](https://youtu.be/jbkSRLYSojo) (BBC Four, 2010). You can also check the [Gapminder](https://www.gapminder.org/) website, and the related book, _[Factfulness](https://www.gapminder.org/factfulness-book/)_. Rest in peace, Hans.
 
 - Tierney, [‘Statistics for Journalists’](https://www.njtierney.com/post/2013/11/01/stats-for-journo/) (2013)
 
