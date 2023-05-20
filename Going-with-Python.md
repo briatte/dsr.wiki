@@ -16,6 +16,10 @@ Sam Lau, Joey Gonzalez, and Deb Nolan, _[Learning Data Science](https://learning
 
 > Forthcoming book based on the [Principles and Techniques of Data Science](https://ds100.org/) ('Data 100') course at UC Berkeley. Assumes you know Python already, which you will, if you take the course, and before you do, also take the 'Data 8' course mentioned above.
 
+Andreas C. Müller, Sarah Guido, _[Introduction to Machine Learning with Python](https://www.oreilly.com/library/view/introduction-to-machine/9781449369880/)_ (2016)
+
+> All the essentials, in just one book.
+
 Sebastian Raschka and Vahid Mirjalili, _[Python Machine Learning](https://github.com/rasbt/python-machine-learning-book-3rd-edition)_ (2019)
 
 > Extensive book. The first author also has a full course for you: [Machine Learning](https://github.com/rasbt/stat479-machine-learning-fs18) (University Wisconsin-Madison, 2018).
