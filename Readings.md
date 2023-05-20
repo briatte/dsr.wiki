@@ -642,7 +642,7 @@ I will only recommend reading a few handbook pages this week:
 
 ## Handbooks
 
-Note that regression models are a _vast_ topic, and that the handbook chapters below will almost certainly not suffice for a full understanding of how it works, and how to perform all the required operations for them (e.g. dummies, interactions, diagnostics and marginal effects). For those, dig into the optional readings of this session.
+Note that regression models are a _vast_ topic, and that the handbook chapters below will almost certainly not suffice for a full understanding of how it works, and how to perform all the required operations for them, e.g. dummies, interactions, diagnostics and marginal effects. For those, dig into the optional readings of this session.
 
 - Gerring and Christenson, ch. 22: ’Regression’
 
@@ -708,6 +708,17 @@ There are a lot of optional readings for this session, but they each cover diffe
 [hanck-4]: https://www.econometrics-with-r.org/4-lrwor.html
 [hanck-6]: https://www.econometrics-with-r.org/6-rmwmr.html
 [hanck-9]: https://www.econometrics-with-r.org/9-asbomr.html
+
+- Huntington-Klein, _The Effect_ (CRC Press, 2022), ch. 13: [‘Regression’][hk-reg]
+
+  Free to read online. An attempt to cover all of linear (and nonlinear) regression in a single chapter, complete with an extra section on standard error correction, and code for R but also Stata and Python. From an [excellent book][hk-book] that also covers a lot of econometrics (e.g. [fixed effects][hk-fe]) and causal inference (e.g. [instrumental variables][hk-iv], [differences-in-differences][hk-did] and [regression discontinuity designs][hk-rdd]). It goes further than we need for class, but like the Hanck _et al._ handbook, I recommend it for economists especially.
+
+[hk-reg]: https://theeffectbook.net/ch-StatisticalAdjustment.html
+[hk-book]: https://theeffectbook.net/ch-StatisticalAdjustment.html
+[hk-fe]: https://theeffectbook.net/ch-FixedEffects.html
+[hk-did]: https://theeffectbook.net/ch-DifferenceinDifference.html
+[hk-iv]: https://theeffectbook.net/ch-InstrumentalVariables.html
+[hk-rdd]: https://theeffectbook.net/ch-RegressionDiscontinuity.html
 
 - Kam and Franzese, _[Modeling and Interpreting Interactive Hypotheses in Regression Analysis][kam-franzese07]_ (University of Michigan Press, 2007)
 
