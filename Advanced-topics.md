@@ -159,6 +159,6 @@ In almost random order:
 ~~Nothing on JS libraries~~ (fair enough):
 
 - interactive graphics
-- Shiny
+- Shiny ([cool example](https://github.com/gastonstat/wellness-correspondence-analysis/blob/main/app.R))
 - maps with Leaflet
 - 3D renderers
