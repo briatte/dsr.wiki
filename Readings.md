@@ -1031,12 +1031,14 @@ On spatial analysis:
 - Baumer _et al._, ch. 17: [‘Working with geospatial data’][baumer-17]
 - Baumer _et al._, ch. 18: [‘Geospatial computations’][baumer-18]
 
+  Two very efficient chapters to get familiar with the basics.
+
 [baumer-17]: https://mdsr-book.github.io/mdsr2e/ch-spatial.html
 [baumer-18]: https://mdsr-book.github.io/mdsr2e/ch-spatial2.html
 
 - Healy, ch. 7: [‘Draw maps’](https://socviz.co/maps.html#maps)
 
-  Already mentioned in Week 4 (on visualization).
+  This chapter was already mentioned in Week 4 (on visualization). Contains many very well-coded examples.
 
 - Pebesma and Bivand, _[Spatial Data Science](https://r-spatial.org/book/)_ (2022)
 
