@@ -244,11 +244,11 @@ Optional:
 
 - [The multiple syntaxes of R](https://github.com/rstudio/cheatsheets/raw/main/syntax.pdf)
 
-  This cheatsheet will show that R actually has three subsyntaxes: ‘base R’ (with lots of `[hard brackets]` and `$` signs), ‘formula’ syntax (of the `y ~ x1 + x2:x3` form), and ‘tidy’ syntax, with lots of `%>%` pipes. We will use all three syntaxes in class, but will give priority to tidy syntax when possible.
+  This cheatsheet will show that R actually has three sub-syntaxes: ‘base R’ (with lots of `hard[brackets]` and `$` signs), ‘formula’ syntax (of the `y ~ x1 + x2:x3` form), and ‘tidy’ syntax, with lots of `%>%` pipes. We will use all three syntaxes in class, but will give priority to tidy syntax when possible.
 
 - [Stata to R](https://github.com/rstudio/cheatsheets/raw/main/stata2r.pdf)
 
-  A cheatsheet for Stata users. Obviously recommended only if you are proficient enough in Stata to find this useful. See also [stata2r.github.io](https://stata2r.github.io/), which explains how to translate Stata into R using the `{data.table}` (for data manipulation) and `{fixest}` (for regression models) packages.
+  A cheatsheet for Stata users. Obviously recommended only if you are proficient enough in Stata to find this useful. For more advanced users: see also [stata2r.github.io](https://stata2r.github.io/), which explains how to translate Stata into R using the `{data.table}` (for data manipulation) and `{fixest}` (for regression models) packages.
 
 ## Optional
 
