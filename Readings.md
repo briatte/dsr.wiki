@@ -2,11 +2,11 @@ __Work in progress.__
 
 Below are all course readings, videos and other recommended resources, as a single page. Those are sent, with comments, through weekly course emails. I did not find the time to write a short reading list, so I wrote a long one.
 
-__Introductions to the material →__ [Handbooks](#handbooks) · [Videos](#videos) · [Optional](#optional)
+__Introductions to how the material is organised →__ [Handbooks](#handbooks) · [Videos](#videos) · [Optional](#optional)
 
 __Jump to a session:__  
 [1 (Software)](#1-software) · [2 (Workflow)](#2-workflow) · [3 (Data)](#3-data) · [4 (Visualization)](#4-visualization) · [5 (Description)](#5-description) · [6 (Association)](#6-association)  
-[7 (Correlation)](#7-correlation) · [8 (Regression)](#8-regression) · [9 (Nonlinearity)](#9-nonlinearity) · [10 (Surveys)](#10-surveys) · [11 (Classification)](#11-classification) · [12 (Extensions)](#12-extensions)
+[7 (Correlation)](#7-correlation) · [8 (Regression)](#8-regression) · [9 (Nonlinearity)](#9-nonlinearity) · [10 (Surveys)](#10-surveys) · [11 (Classification)](#11-classification) · [12 (Extensions)](#12-extensions)  
 (You can also use the sidebar on the right to reach specific sections.)
 
 __Special bonus sections:__  
