@@ -4,9 +4,11 @@ Below are all course readings, videos and other recommended resources, as a sing
 
 __Introductions to the material:__ [Handbooks](#handbooks) · [Videos](#videos) · [Optional](#optional)
 
-__Jump to a session:__ [1 (Software)](#1-software) · [2 (Workflow)](#2-workflow) · [3 (Data)](#3-data) · [4 (Visualization)](#4-visualization) · [5 (Description)](#5-description) · [6 (Association)](#6-association) · [7 (Correlation)](#7-correlation) · [8 (Regression)](#8-regression) · [9 (Nonlinearity)](#9-nonlinearity) · [10 (Surveys)](#10-surveys) · [11 (Classification)](#11-classification) · [12 (Extensions)](#12-extensions) · or use the sidebar → 
+__Jump to a session:__ (you can also use the sidebar for that)  
+[1 (Software)](#1-software) · [2 (Workflow)](#2-workflow) · [3 (Data)](#3-data) · [4 (Visualization)](#4-visualization) · [5 (Description)](#5-description) · [6 (Association)](#6-association) · [7 (Correlation)](#7-correlation) · [8 (Regression)](#8-regression) · [9 (Nonlinearity)](#9-nonlinearity) · [10 (Surveys)](#10-surveys) · [11 (Classification)](#11-classification) · [12 (Extensions)](#12-extensions)
 
-__Special bonus sections:__ [Help with R](#bonus-help-with-r) · [R stuff in French](#bonus-r-stuff-in-french) · [SQL](#bonus-sql) · [Web scraping](#bonus-web-scraping) · [Learning more R](#bonus-learning-more-r) · [Keeping up with R](#bonus-keeping-up-with-r) · [Varia](#bonus-various-things)
+__Special bonus sections:__  
+[Help with R](#bonus-help-with-r) · [R stuff in French](#bonus-r-stuff-in-french) · [SQL](#bonus-sql) · [Web scraping](#bonus-web-scraping) · [Learning more R](#bonus-learning-more-r) · [Keeping up with R](#bonus-keeping-up-with-r) · [Varia](#bonus-various-things)
 
 __Note on availability:__ almost all resources below are free to read online, in one form or another. In a few exceptional cases, I will supply the readings on Google Drive.
 
