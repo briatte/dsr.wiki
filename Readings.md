@@ -366,6 +366,12 @@ Special section for those of you who need to understand how to use SQL within R!
 - Baumer _et al._, ch. 15: [‘Database querying using SQL’][baumer-15]
 - Baumer _et al._, ch. 16: [‘Database administration’][baumer-16]
 - Posit/RStudio, [Best Practices in Working with Databases][rstudio-db]
+- Weidmann, _[Data Management for Social Scientists][weidmann23]_ (Cambridge University Press, 2023)
+
+  Free to download. Covers SQL and the PostgreSQL relational database system in particular.
+
+[weidmann23]: https://www.cambridge.org/core/books/data-management-for-social-scientists/33356BF6DE034B25239DCF7C436CBFCD
+
 - Wickham _et al._, ch. 23: [‘Databases’](https://r4ds.hadley.nz/databases.html)
 
 [baumer-15]: https://mdsr-book.github.io/mdsr2e/ch-sql.html
