@@ -392,17 +392,18 @@ Special section for those of you who want to understand how to use SQL, within R
 
 If you hear or read about Web scraping during this class and are interested in learning more on how to get data from the Web into R, start with the following:
 
-- Steve Pittard, _[Web Scraping with R][pittard22]_ (online book, 2022)
+- Bail: [APIs](https://youtu.be/jde_c7pB5U8)
+- Bail: [Web scraping](https://youtu.be/LjTZNmBjC5Q)
+
+  Two short videos that introduce their respective topics very well, in case you just want a very quick overview of what lies ahead.
+
+- Pittard, _[Web Scraping with R][pittard22]_ (online book, 2022)
 
   An online book that covers the essentials, including [working with APIs][pittard22-api]. Very well-illustrated, but fairly limited on [a key topic][pittard22-hb], ‘headless browsing’ with packages like `{RSelenium}`, which is a way to use a Web browser programmatically in order to render JavaScript and get data from complex Web pages.
 
 [pittard22]: https://steviep42.github.io/webscraping/book/
 [pittard22-api]: https://steviep42.github.io/webscraping/book/APIs.html
 [pittard22-hb]: https://steviep42.github.io/webscraping/book/APIs.html#rselenium
-
-- Bail: [APIs](https://youtu.be/jde_c7pB5U8) and [Web scraping](https://youtu.be/LjTZNmBjC5Q)
-
-  Two short videos that introduce their respective topics very well, in case you just want a very quick overview of what lies ahead.
 
 # 4 (Visualization)
 
