@@ -361,11 +361,22 @@ Some cheatsheets will come in handy when you face special data formats, such as:
 
 ## Bonus: SQL
 
-Special section for those of you who need to understand how to use SQL within R!
+Special section for those of you who want to understand how to use SQL, within R or on its own.
 
 - Baumer _et al._, ch. 15: [‘Database querying using SQL’][baumer-15]
 - Baumer _et al._, ch. 16: [‘Database administration’][baumer-16]
+
+  The two chapters above cover a lot of SQL basics, and how to implement them from within R. The first chapter uses its own SQL source, but the second one explains how to create database connections.
+
+[baumer-15]: https://mdsr-book.github.io/mdsr2e/ch-sql.html
+[baumer-16]: https://mdsr-book.github.io/mdsr2e/ch-sql2.html
+
 - Posit/RStudio, [Best Practices in Working with Databases][rstudio-db]
+
+  An absolute must-read if you are going to use databases (DBs) through RStudio, which has been extended with many features with DB users in mind.
+
+[rstudio-db]: https://solutions.posit.co/connections/db/
+
 - Weidmann, _[Data Management for Social Scientists][weidmann23-website]_ (Cambridge University Press, 2023)
 
   [Free to download from the publisher's website.][weidmann23] Explains how to use SQL, and the PostgreSQL relational database system in particular, from within R. Comes with a useful set of additional chapters on spatial, network and text data.
@@ -375,17 +386,23 @@ Special section for those of you who need to understand how to use SQL within R!
 
 - Wickham _et al._, ch. 23: [‘Databases’](https://r4ds.hadley.nz/databases.html)
 
-[baumer-15]: https://mdsr-book.github.io/mdsr2e/ch-sql.html
-[baumer-16]: https://mdsr-book.github.io/mdsr2e/ch-sql2.html
-[rstudio-db]: https://solutions.posit.co/connections/db/
+  From the handbook that you have already started reading a lot from. Introduces the two key packages beyond `{dplyr}` to work with databases in R, the `{DBI}` package, which contains ‘drivers’ to handle database connections, and the `{dbplyr}` package.
 
 ## Bonus: Web scraping
 
 If you hear or read about Web scraping during this class and are interested in learning more on how to get data from the Web into R, start with the following:
 
-- Steve Pittard, _[Web Scraping with R](https://steviep42.github.io/webscraping/book/)_ (online book, 2022)
-- Bail: [APIs](https://youtu.be/jde_c7pB5U8) (video)
-- Bail: [Web scraping](https://youtu.be/LjTZNmBjC5Q) (video)
+- Steve Pittard, _[Web Scraping with R][pittard22]_ (online book, 2022)
+
+  An online book that covers the essentials, including [working with APIs][pittard22-api]. Very well-illustrated, but fairly limited on [a key topic][pittard22-hb], ‘headless browsing’ with packages like `{RSelenium}`, which is a way to use a Web browser programmatically in order to render JavaScript and get data from complex Web pages.
+
+[pittard22]: https://steviep42.github.io/webscraping/book/
+[pittard22-api]: https://steviep42.github.io/webscraping/book/APIs.html
+[pittard22-hb]: https://steviep42.github.io/webscraping/book/APIs.html#rselenium
+
+- Bail: [APIs](https://youtu.be/jde_c7pB5U8) and [Web scraping](https://youtu.be/LjTZNmBjC5Q)
+
+  Two short videos that introduce their respective topics very well, in case you just want a very quick overview of what lies ahead.
 
 # 4 (Visualization)
 
