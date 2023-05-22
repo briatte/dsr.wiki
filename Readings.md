@@ -183,9 +183,20 @@ This course is 100% in English, but its wiki has a page with [stuff in French](h
 
 ## Optional
 
-- Briatte, [Going with Python](https://github.com/briatte/dsr/wiki/Going-with-Python)
+- Briatte, [Going with Python](https://github.com/briatte/dsr/wiki/Going-with-Python) (2023)
 
-  The wiki page where I provide a few pointers on how to learn data science with Python. We will _not_ use Python at all in class, but RStudio can run Python, and it might be useful to some of you to learn some Python later on, especially if you are interested in things like Machine Learning (ML), Natural Language Processing (NLP) or Web scraping. We will come back to that in our last session.
+  The wiki page where I provide a few pointers on how to learn data science with Python. We will not use Python at all in class, but RStudio can run Python, and it might be useful to some of you to learn some Python later on, especially if you are interested in things like Machine Learning (ML), Natural Language Processing (NLP) or Web scraping. We will come back to that in our last session.
+
+- Huntington-Klein, [Library of Statistical Techniques (LOST)][lost] (c. 2023)
+
+  A website that shows you how to code various things in Python, R and Stata. Useful as a reference guide, and as an introduction to the main topics that we will cover together in this course, namely: [data manipulation][lost-data], [data visualization][lost-viz] and [linear regression][lost-ols] (ordinary least squares), plus a quick look at [logistic regression][lost-logit], [geospatial tools][lost-spatial] and a few more things.
+
+[lost]: https://lost-stats.github.io/
+[lost-data]: https://lost-stats.github.io/Data_Manipulation/data_manipulation.html
+[lost-viz]: https://lost-stats.github.io/Presentation/Figures/Figures.html
+[lost-ols]: https://lost-stats.github.io/Model_Estimation/OLS/OLS.html
+[lost-logit]: https://lost-stats.github.io/Model_Estimation/GLS/logit_model.html
+[lost-spatial]: https://lost-stats.github.io/Geo-Spatial/Geo-spatial.html
 
 - McCullough and Yalta, [‘Spreadsheets in the Cloud – Not Ready Yet’][mccullough-yalta13] (_Journal of Statistical Software_, 2013)
 
