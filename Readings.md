@@ -412,9 +412,15 @@ If you hear or read about Web scraping during this class and are interested in l
 
   Two short videos that introduce their respective topics very well, in case you just want a very quick overview of what lies ahead.
 
+- McCrain, [RSelenium Tutorial][mccrain] (2020)
+
+  An online tutorial on how to use the `{rvest}` package to scrape complex Web pages, where the user needs to click on elements of the Web page to access some of its content. This aspect of Web scraping relies on ‘headless browsing’ (see the description of the resource below).
+
+[mccrain]: https://joshuamccrain.com/tutorials/web_scraping_R_selenium.html
+
 - Pittard, _[Web Scraping with R][pittard22]_ (online book, 2022)
 
-  An online book that covers the essentials, including [working with APIs][pittard22-api]. Very well-illustrated, but fairly limited on [a key topic][pittard22-hb], ‘headless browsing’ with packages like `{RSelenium}`, which is a way to use a Web browser programmatically in order to render JavaScript and get data from complex Web pages.
+  An online book that covers the essentials, including [working with APIs][pittard22-api]. Very well-illustrated, but fairly limited on [a key topic][pittard22-hb], ‘headless browsing’ with packages like `{RSelenium}`, which is a way to use a Web browser programmatically in order to render JavaScript and get data from complex Web pages (see [this example](https://gist.github.com/yjunechoe/0b828df2cd2a48ccc35d6c0973013872) for a demo, as well as the McCrain tutorial above).
 
 [pittard22]: https://steviep42.github.io/webscraping/book/
 [pittard22-api]: https://steviep42.github.io/webscraping/book/APIs.html
