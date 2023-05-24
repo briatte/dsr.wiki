@@ -678,7 +678,13 @@ I am going to assume that you have some late readings to do from the past few we
 
 ## Optional
 
-- Hijmans, [Spatial autocorrelation][rspatial-corr] (c. 2023)
+- Bueno de Mesquita and Fowler, _[Thinking Clearly with Data. A Guide to Quantitative Reasoning and Analysis][tcwd]_ (Princeton University, 2021)
+
+  (On Google Drive.) If you have to read a single book on the topic of correlation and causation, read this one. Correlation is the topic of only three (excellent) chapters. The rest of the book covers 90% of what you might want to learn about causal inference: regression, samples, (randomised) experiments, regression discontinuity designs, and differences-in-differences. Oh, and there's a bonus section on measurement and quantification at the end.
+
+[tcwd]: https://press.princeton.edu/books/hardcover/9780691214368/thinking-clearly-with-data
+
+- Hijmans, [‘Spatial autocorrelation’][rspatial-corr]
 
   Very optional reading. It seems to me that it is very often the case that people speak of correlation when looking at either time series (serial correlation, or autocorrelation) or maps (spatial correlation). You might know the former from studying econometrics. This tutorial briefly mentions both, with a focus on the latter, and shows one way to measure it, Moran’s _I_. We will not cover time series at any point in this course, but we will briefly come back to the topic of spatial analysis later on, even though we will probably not have the time to come back to the specific topic of spatial dependence.
 
