@@ -1,7 +1,16 @@
+- [Strong views](#strong-views)
 - [Principles](#principles)
 - [References](#references)
 - [Axioms](#axioms)
 - [Claims](#claims)
+
+# Strong views
+
+I will die on those hills
+
+1. Report as few precision digits as necessary. Most of the time, [that's one](https://web.archive.org/web/20150912014852/http://politics.as.nyu.edu/docs/IO/2576/sj_driver.pdf). There are [receivable counter-views](http://www.boydetective.net/wp-content/uploads/2015/05/Freese_SocSci_2014.pdf).
+
+2. Anything that looks like stepwise regression is [a bad idea](https://www.stata.com/support/faqs/statistics/stepwise-regression-problems/).
 
 # Principles
 
