@@ -487,6 +487,14 @@ Last, note that there is also an entire [‘Visualize’](https://r4ds.hadley.nz
 
 [chang23]: https://r-graphics.org/
 
+- Emaasit, [`ggplot2` extensions](https://exts.ggplot2.tidyverse.org/gallery/) (c. 2023)
+
+  A gallery of `{ggplot2}` extensions, that is, R packages that have been built on top of `{ggplot2}` to facilitate various types of plots. See also Erik Gahner Larsen's [awesome `{ggplot2}`](https://github.com/erikgahner/awesome-ggplot2) list for a nice selection of [`{ggplot2}` themes and color palettes](https://github.com/erikgahner/awesome-ggplot2#themes-and-aesthetics).
+
+- Holtz, [R Graph Gallery](https://r-graph-gallery.com/) (c. 2023)
+
+  Many different types of plots, all coded in R, mostly with the `{ggplot2}` package. Cited in the slides.
+
 - Munzner, _[Visualization Analysis and Design][munzner14]_ (CRC Press, 2014)
 
   An excellent book on visualization ‘theory’ -- the fundamentals on how data abstraction works. The website linked to above has an entire online course on the topic, plus many sorter talks, all of which are like the book, extremely clear and well-illustrated. Tangential to the course, but highly recommended.
