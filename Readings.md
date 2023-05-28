@@ -56,7 +56,7 @@ Later in the course, we will continue with R handbooks, but will also refer to m
 
 - Imai, _[Quantitative Social Science][qss]_ (Princeton University Press, 2018)
 
-  With R examples. Cited in Session 5 and 6.
+  With R examples. Cited in Session 6 and 8.
 
 - Llaudet and Imai, _[Data Analysis for Social Science][llaudet-imai22]_ (Princeton University Press, 2022)
 
@@ -72,7 +72,7 @@ Later in the course, we will continue with R handbooks, but will also refer to m
 
 - Sanchez and Marzban, _[All Models Are Wrong: Concepts of Statistical Learning][sanchez-marzban20]_ (2020)
 
-  Theory-only, and harder than most other handbooks, but very clearly illustrated. Cited in Sessions 8, 9 and especially 11, mostly as an optional reading.
+  Theory-only, and harder than most of our other handbooks, but highly insightful and _very_ clearly illustrated. Cited in Sessions 8, 9 and especially 11, mostly as an optional reading.
 
 [hanck23]: https://www.econometrics-with-r.org/
 [li18]: https://academic.oup.com/book/27134
