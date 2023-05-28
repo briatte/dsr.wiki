@@ -1,6 +1,6 @@
 Below are all course readings, videos and other recommended resources, as a single list. Those are sent, with comments, through weekly course emails. I did not find the time to write a short reading list, so I wrote a 22-page one.
 
-__Introductions to how the material is organised →__ [Handbooks](#handbooks) · [Videos](#videos) · [Optional](#optional)
+__Introductions to the material (read those first) →__ [Handbooks](#handbooks) · [Videos](#videos) · [Optional](#optional)
 
 __Jump to a session:__  
 [1 (Software)](#1-software) · [2 (Workflow)](#2-workflow) · [3 (Data)](#3-data) · [4 (Visualization)](#4-visualization) · [5 (Description)](#5-description) · [6 (Association)](#6-association)  
@@ -123,9 +123,13 @@ All sessions will come with a handful of videos to watch, if that's something th
 
 ## Optional
 
-Each session has a list of optional resources that will often go further than what we covered in class. Many more helpful resources, in multiple languages, are listed on the [Rzine](https://rzine.fr/publication/) website.
+Each session has a list of optional resources that will often go further than what we covered in class.
 
 Some sessions will also recommend using [R cheatsheets](https://github.com/rstudio/cheatsheets), although some students have reported that those can be overwhelming.
+
+Many more helpful resources, in multiple languages, are listed on the [Rzine](https://rzine.fr/publication/) website, and the final session contains bonus sections of where to find more R resources.
+
+---
 
 # 1 (Software)
 
