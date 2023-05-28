@@ -1,6 +1,4 @@
-__Work in progress.__
-
-Below are all course readings, videos and other recommended resources, as a single page. Those are sent, with comments, through weekly course emails. I did not find the time to write a short reading list, so I wrote a long one.
+Below are all course readings, videos and other recommended resources, as a single list. Those are sent, with comments, through weekly course emails. I did not find the time to write a short reading list, so I wrote a 22-page one.
 
 __Introductions to how the material is organised →__ [Handbooks](#handbooks) · [Videos](#videos) · [Optional](#optional)
 
@@ -16,35 +14,35 @@ __Note on availability:__ almost all resources below are free to read online, in
 
 # Handbooks
 
-Early in the course, we will rely on R-focused handbooks, all of which are readable online, and with a single, short introductory statistics textbook:
+Early in the course, we rely on R-focused handbooks, all of which are readable online, and on a single, short introductory statistics textbook:
 
 - Gerring and Christenson, _[Applied Social Science Methodology][assm]_ (Cambridge University Press, 2017)
 
-  This handbook does not contain any R code, but it provides the simplest and most concise introduction to all statistical topics up to linear regression. Cited in Session 5, 6, 7 and 8.
+  This handbook does not contain any R code, but it provides the simplest and most concise introduction to all statistical topics up to linear regression. Assigned to Sessions 5, 6, 7 and 8.
 
 - Irizarry, _[Introduction to Data Science][irizarry]_ (CRC Press, 2022)
 
-  This handbook will be our ‘primary’ R handbook in the first course sessions. Cited in Sessions 1, 2, 3, 4 and 5. Also available in Spanish.
+  This handbook is our ‘primary’ R handbook in the first course sessions. Assigned to Sessions 1, 2, 3, 4 and 5. Also available in Spanish.
 
 - Ismay and Kim, _[Statistical Inference via Data Science. A Modern Dive into R and the tidyverse][moderndive]_ (CRC Press, 2023)
 
-  This handbook will be our ‘secondary’ R handbook in the first course sessions. Cited in Sessions 1, 2, 3, 4 and 5 (both as compulsory and optional).
+  This handbook is our ‘secondary’ R handbook in the first course sessions. Assigned to Sessions 1, 2, 3, 4 and 5 (both as compulsory and optional).
 
 - Healy, _[Data Visualization. A Practical Introduction][socviz]_ (Princeton University Press, 2019)
 
-  This handbook will be cited when we will cover various aspects of plotting things with R and the {ggplot2} package. Cited in Session 4, 8 and 12.
+  This handbook covers various aspects of plotting things with R and the {ggplot2} package. Assigned to Sessions 4, 8 and 12.
 
 - Wickham _et al._, _[R for Data Science][r4ds]_ (2nd ed., O'Reilly, 2023)
 
-  This is the ‘master’ R handbook to use throughout the course whenever needed. Cited in Sessions 3 and 4.
+  This is the ‘master’ R handbook to use throughout the course whenever needed, as a reference for both the R language and the `{tidyverse}` functions. Assigned to Sessions 3 and 4, but meant to be used in all subsequent sessions too.
 
 [assm]: https://www.cambridge.org/highereducation/books/applied-social-science-methodology/368D78FE1CEE1E11E559CC5427676E04
-[irizarry]: http://rafalab.dfci.harvard.edu/dsbook/
+[irizarry]: https://rafalab.dfci.harvard.edu/dsbook/
 [moderndive]: https://moderndive.com/
 [r4ds]: https://r4ds.hadley.nz/
 [socviz]: https://socviz.co/
 
-Later in the course, we will continue with R handbooks, but will also refer to more research-focused ones for their statistical parts:
+Later in the course, we continue with R handbooks, but also turn to more research-focused ones for their statistical parts:
 
 - Baumer _et al._, _[Modern Data Science with R][mdsr]_ (2nd ed., CRC Press, 2021)
 
@@ -1106,7 +1104,7 @@ On going further with R:
 
 - Baumer _et al._, _[Modern Data Science with R](https://mdsr-book.github.io/mdsr2e/)_ (2nd ed., CRC Press, 2021)
 
-  Free to read online. A book that covers the same topics as the course, but pushes a bit deeper into each of them, with some bonus chapters on SQL databases, geospatial models and network data. If I had to recommend a single book to read after taking this course, it would likely be that one.
+  Free to read online. The book covers the same topics as the course (and was assigned to some of its sessions), but it pushes a bit deeper into each of them, with some bonus chapters on SQL databases, geospatial models and network data. If I had to recommend a single book to read in full after taking the course, it would be that one.
 
 - Boehmke and Greenwell, _[Hands-On Machine Learning with R][homl]_ (CRC Press, 2020)
 
@@ -1116,7 +1114,7 @@ On going further with R:
 
 - Kuhn and Silge, _[Tidy Modeling with R](https://www.tmwr.org/)_ (O'Reilly, 2023)
 
-  Free to read online. A book that introduces the `{tidymodels}` package bundle, which allows to fit many statistical and machine learning models (as also shown through Julia Silge's excellent videos). Free to read online.
+  Free to read online. A book that introduces the `{tidymodels}` package bundle, which allows to fit many statistical and machine learning models (as also shown through Julia Silge's excellent videos).
 
 ## Videos
 
@@ -1144,7 +1142,7 @@ On spatial analysis:
 
 - Various authors, [CRAN Task Views](https://cran.r-project.org/web/views/)
 
-  Lists of carefully selected R packages to perform lots of tasks. Check the ones on e.g. [econometrics][cran-tv-econ], [spatial analysis][cran-tv-spatial], and [Web technologies][cran-tv-web] (the latter being especially useful for e.g. Web scraping).
+  Lists of carefully selected R packages to perform lots of tasks. Check the ones on e.g. [econometrics][cran-tv-econ], [spatial analysis][cran-tv-spatial], and [Web technologies][cran-tv-web] (the latter being especially useful for e.g. advanced Web scraping).
 
 [cran-tv-econ]: https://cran.r-project.org/web/views/Econometrics.html
 [cran-tv-spatial]: https://cran.r-project.org/web/views/Spatial.html
