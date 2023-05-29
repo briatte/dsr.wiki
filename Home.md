@@ -2,6 +2,7 @@
 
 - __[[Readings]]__ (handbooks, videos, cheatsheets, tutorials)
 - [[Stuff in French]]
+- [[Going with Julia]]
 - [[Going with Python]]
 - [[Going Bayesian]]
 - [[Advanced topics]] for one or two more difficult courses
