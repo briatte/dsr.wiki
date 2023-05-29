@@ -37,6 +37,7 @@ See 'problems' at the end.
   - Simple features with `{sf}`
 - Databases
   - SQL etc. with `{dbplyr}` and friends
+  - SQL from the command line, e.g. Postgres -- see [this book](https://github.com/anthonydb/practical-sql-2)
   - Passing mentions of big data technology
 
 ## 4. APIs and Web scraping
