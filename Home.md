@@ -9,6 +9,9 @@
 # Other courses
 
 - [[Elsewhere]] (data science, machine learning, quantitative methods)
+- [Introduction to Programming][oswald23] (Sciences Po, 2023)
+
+[oswald23]: https://floswald.github.io/ScPoProgramming/
 
 # Personal notes
 
