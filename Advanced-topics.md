@@ -29,7 +29,7 @@ See 'problems' at the end.
 - Wrangling
   - More merging and pivoting
   - Row-wise operations
-  - [New `{dplyr}` 1.1.0 functions](https://pinboard.in/u:phnk/b:c2a846defb62)
+  - [New `{dplyr}` 1.1.0 functions](https://pinboard.in/u:phnk/b:c2a846defb62) ([new `{tidyverse}` stuff](https://github.com/mine-cetinkaya-rundel/whats-new-in-tidyverse-2023/blob/main/outline.md) in general)
   - [Vectorization, iteration, mapping onto lists](https://mdsr-book.github.io/mdsr2e/ch-iteration.html)
 - Special data types
   - Factors and labelled data with `{labelled}`
