@@ -4,6 +4,10 @@ For a more exhaustive review of similar material, see the [Awesome Computational
 
 # Data science
 
+Roger Beecham, [Computational Methods for Social Data Science](https://www.roger-beecham.com/comp-sds/) (University of Essex, 2022)
+
+> An excellent short summer school, especially for its interesting examples of ecological and spatial models.
+
 Jenny Bryan, [Data Wrangling, Exploration, and Analysis with R](https://stat545.com/) (fml. University of British Columbia, c. 2019)
 
 > A course that covers the same basic topics as ours, with a few more things: Git/GitHub, R Markdown, Shiny, and Web scraping.
