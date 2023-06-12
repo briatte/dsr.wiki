@@ -65,6 +65,13 @@ Thomas J. Sargent and John Stachurski, [Quantitative Economics with Python](http
 
 > Three courses for ~~the price of one~~ free.
 
+To be added (Urjasvi's list of courses with certificates):
+
+- https://www.coursera.org/specializations/python
+- https://www.coursera.org/learn/python-basics
+- https://www.edx.org/course/data-science-r-basics?index=product
+- https://www.edx.org/professional-certificate/harvardx-data-science
+
 ### In French
 
 - Kim Antunez, [Python pour la data science](https://www.pythonds.linogaliana.fr/), 2022
