@@ -71,6 +71,10 @@ Fixed and random effects, standard error clustering, and other [Wooldrige-type e
 - FE with `{fixest}`
 - RE with `{plm}`
 
+Teachable example: Swiss et al., ["Does Critical Mass Matter? Women’s Political Representation and Child Health in Developing Countries"][swiss12], 2012
+
+[swiss12]: http://www.ucs.mun.ca/~lswiss/pdf/swissfallonburgos2012.pdf
+
 ## 7. Natural experiments, causal inference etc.
 
 [Natural experiments][dunning12] and [causal inference][varian15]. [This course](https://github.com/UChicago-pol-methods/plsc-30600-causal-inference) has excellent slides and lots of interesting examples in the labs (and assignments). [This other one](https://github.com/UChicago-pol-methods/plsc-40502-statistical-models) might also have more.
@@ -133,6 +137,8 @@ Topics:
 Nothing on many interesting models:
 
 - Event/duration data through event history/survival analysis, using [Mills 2010][mills10] or something more recent
+  - Possible example: Swiss, Fallon - Women’s Transnational Activism, Norm Cascades, and Quota Adoption in The Developing World (2017)
+  - Possible example: Hughes - Windows of Political Opportunity- Institutional Instability and Gender Inequality in the World's National Legislatures (2007)
 - PCA-style stuff -- CA, MCA, etc.
 
 [mills10]: https://www.melindacmills.com/teaching-materials
