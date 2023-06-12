@@ -65,7 +65,7 @@ OLS and logit, plus ordinal, multinomial and count data, à la [Long and Freese]
 
 ## 6. Panel data, clustered standard errors, fixed and random effects
 
-Fixed and random effects, standard error clustering, and other [Wooldrige-type econometrics][heiss20]. Use [Heiss 2020][heiss20] again.
+Fixed and random effects, standard error clustering, and other [Wooldrige-type econometrics][heiss20]. Use [Heiss 2020][heiss20] again, and [Zorn 2023](https://github.com/PrisonRodeo/GSERM-Panel-2023/).
 
 - [Linear sandwiches](https://vgherard.github.io/posts/2023-05-14-model-misspecification-and-linear-sandwiches/) and the like.
 - FE with `{fixest}`
