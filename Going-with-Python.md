@@ -1,4 +1,4 @@
-As a useR, you will at least hear about Python from time to time, and _sometimes_ (not always) with good reason: there are things that are worth being done in Python rather than in R. Here is a list of resources to get you started. (It does not cover setting up your [Python environment](https://xkcd.com/1987/)).
+As a useR, you will at least hear about [Python](https://www.python.org/) from time to time, and _sometimes_ (not always) with good reason: there are things that are worth being done in Python rather than in R. Here is a list of resources to get you started. (It does not cover setting up your [Python environment](https://xkcd.com/1987/)).
 
 ## Handbooks
 
