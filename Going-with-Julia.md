@@ -13,23 +13,24 @@ _A list of resources to learn the [Julia](https://julialang.org/) language, v0.0
 - [StatFiles.jl](https://github.com/queryverse/StatFiles.jl)
 - [ExcelFiles.jl](https://github.com/queryverse/ExcelFiles.jl) (or XLSX.jl?)
 
-- [Tables.jl](https://github.com/JuliaData/Tables.jl)
+Models:
 
 - [MultivariateStats.jl](https://github.com/JuliaStats/MultivariateStats.jl)
 - [StatsModels.jl](https://github.com/JuliaStats/StatsModels.jl)
 - [GLM.jl](https://github.com/JuliaStats/GLM.jl)
 - [MixedModels.jl](https://github.com/JuliaStats/MixedModels.jl)
-
 - [RegressionTables.jl](https://github.com/jmboehm/RegressionTables.jl)
-
 - [FixedEffectModels.jl](https://github.com/FixedEffects/FixedEffectModels.jl)
 - [InteractiveFixedEffectModels.jl](https://github.com/FixedEffects/InteractiveFixedEffectModels.jl)
 - [Vcov.jl](https://github.com/FixedEffects/Vcov.jl)
 
-- [TextAnalysis.jl[(https://github.com/JuliaText/TextAnalysis.jl)
+Varia:
+
+- [TextAnalysis.jl](https://github.com/JuliaText/TextAnalysis.jl)
 
 ### Tables -- take a look at
 
+- [Tables.jl](https://github.com/JuliaData/Tables.jl)
 - DataKnots.jl
 - FreqTables.jl
 - Mustache.jl
