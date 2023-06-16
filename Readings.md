@@ -1181,7 +1181,8 @@ Interested in learning more R, either through courses or by self-teaching it to 
 
 - There are lots of online courses that use R to teach data science or quantitative methods applied to various disciplines. For a list of examples, go to the course wiki and check the [other similar courses](https://github.com/briatte/dsr/wiki/elsewhere) listed there. Many of them have detailed examples and lecture notes.
 
-- Additional online data science course are offered through commercial providers, which can deliver course completion certificates. Take a look, for instance, at the [Google Data Analytics course at Coursera](https://www.coursera.org/professional-certificates/google-data-analytics), and at Jeff Leek's Advanced Data Science course, formerly offered [at DataCamp](http://jtleek.com/advdatasci/), now offered [at Coursera](https://www.coursera.org/specializations/data-science-foundations-r).
+- Additional online data science course are offered through commercial providers, which can deliver course completion certificates. Take a look, for instance, at Rafael Irizarry's [Professional Certificate in
+Data Science at edX](https://www.edx.org/professional-certificate/harvardx-data-science), at the [Google Data Analytics course at Coursera](https://www.coursera.org/professional-certificates/google-data-analytics), and at Jeff Leek's Advanced Data Science course, formerly offered [at DataCamp](http://jtleek.com/advdatasci/), now offered [at Coursera](https://www.coursera.org/specializations/data-science-foundations-r).
 
 - For very focused/specific learning, and if you are comfortable with code, head over to [GitHub](https://github.com/), which I mentioned in class, and search for example R code using specific packages. The trick is to use the [`language:r`](https://github.com/search?q=language%3Ar) search term. This is a more advanced way to find real-world examples of how to use very specific functions/models.
 
