@@ -68,9 +68,9 @@ Chris Adolph, [Visualizing Data and Models](https://faculty.washington.edu/cadol
 
 > An advanced data visualization course, using base R, `{ggplot2}` and `{tile}`, a package coded by the main course instructor.
 
-Andrew Heiss, [Data Visualization](https://datavizs22.classes.andrewheiss.com/) (Georgia State University, 2022)
+Andrew Heiss, [Data Visualization](https://datavizs23.classes.andrewheiss.com/) (Georgia State University, 2023)
 
-> A wide-ranging course on the principles of data visualization, with videos of the lectures and many, many interesting examples of how to visualize e.g. [uncertainty](https://datavizs22.classes.andrewheiss.com/example/06-example/) or [spatial data](https://datavizs22.classes.andrewheiss.com/example/12-example/).
+> A wide-ranging course on the principles of data visualization, with videos of the lectures and many, many interesting examples of how to visualize e.g. [uncertainty](https://datavizs23.classes.andrewheiss.com/example/06-example.html) or [spatial data](https://datavizs23.classes.andrewheiss.com/example/12-example.html).
 
 Gaston Sanchez, [Data Visualization](https://www.gastonsanchez.com/#tutorials) (University of California, Berkeley, n.d.)
 
