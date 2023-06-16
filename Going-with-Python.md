@@ -20,7 +20,7 @@ Allen B. Downey, [Think Stats. Exploratory Data Analysis in Python](https://gree
 
 Jacqueline Kazil and Katharine Jarmul, _[Data Wrangling with Python](https://www.oreilly.com/library/view/data-wrangling-with/9781491948804/)_, 2016
 
-> ...
+> A book that covers data import, data wrangling, and Web scraping using the `Scrapy` library, as well as APIs. The list of appendices looks very useful.
 
 Sam Lau, Joey Gonzalez, and Deb Nolan, _[Learning Data Science](https://learningds.org/intro.html)_, f. 2023
 
@@ -66,7 +66,7 @@ Jake VanderPlas, _[A Whirlwind Tour of Python](https://jakevdp.github.io/Whirlwi
 
 ## Courses
 
-[Intro to Python for Data Science Workshop](https://github.com/uc-python/intro-python-datasci), c. 2022
+Ethan Swan and Bradley Boehmke, [Intro to Python for Data Science Workshop](https://github.com/uc-python/intro-python-datasci), c. 2022
 
 > Very easy to follow. View it [as Binder notebooks](https://mybinder.org/v2/gh/uc-python/intro-python-datasci/master?urlpath=lab), or follow [the slides](https://uc-python.github.io/intro-python-datasci/).
 
@@ -89,6 +89,8 @@ The following list was sent by a student (thanks Urjasvi) who was looking for Py
 
 - Coursera: Charles Russell Severance, [Python for Everybody Specialization](https://www.coursera.org/specializations/python)
 - Coursera: Paul Resnick and Steve Oney, [Python Basics](https://www.coursera.org/learn/python-basics)
+
+More might be available via e.g. DataCamp and edX.
 
 ---
 
