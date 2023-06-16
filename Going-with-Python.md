@@ -1,5 +1,9 @@
 As a useR, you will at least hear about [Python](https://www.python.org/) from time to time, and _sometimes_ (not always) with good reason: there are things that are worth being done in Python rather than in R. Here is a list of resources to get you started. (It does not cover setting up your [Python environment](https://xkcd.com/1987/)).
 
+Also currently missing:
+
+- An introduction to Web scraping with BeautifulSoup, lxml, requests etc.
+
 ## Handbooks
 
 Ani Adhikari, John DeNero and David Wagner, _[Computational and Inferential Thinking: The Foundations of Data Science](https://inferentialthinking.com/)_, 2022
@@ -36,20 +40,29 @@ Jake VanderPlas, _[Python Data Science Handbook](https://jakevdp.github.io/Pytho
 
 ## Tutorials
 
-Jake VanderPlas, _[A Whirlwind Tour of Python](https://jakevdp.github.io/WhirlwindTourOfPython/)_, 2016
+Tim Hopper, [Python Plotting for Exploratory Data Analysis](https://pythonplot.com/), 2020
 
-> This tutorial will show the Python language essentials. It is intended at people familiar with another language.
+> Basic plots, using `matplotlib` or other libraries built on top of it.
+
+Rafe Kettler, [A Guide to Python's Magic Methods](https://rszalski.github.io/magicmethods/), 2012
+
+> Python has this `__thing__` called magic methods. Check out how they work.
 
 Lev Maximov, [Pandas Illustrated: The Definitive Visual Guide to Pandas](https://betterprogramming.pub/pandas-illustrated-the-definitive-visual-guide-to-pandas-c31fa921a43)
 
 > Data wrangling with the Pandas package. If you are coming from R, see also Conor MM's [R to Python [pandas] useful data wrangling snippets](https://gist.github.com/briatte/ad24bb323d2603dbdd3af35086147c83).
 
-To be added:
+Ines Montani, [Advanced NLP with spaCy](https://course.spacy.io/) (n.d.)
 
-- Text mining: [Advanced NLP with spaCy](https://course.spacy.io/)
-- Web scraping: ...
-- Plotting: Tim Hopper, [Python Plotting for Exploratory Data Analysis](https://pythonplot.com/), 2020
-- Rafe Kettler, [A Guide to Python's Magic Methods](https://rszalski.github.io/magicmethods/), 2012
+> A full course on text mining and natural language processing with one of the best Python libraries around.
+
+Guillaume Plique _et al._, [minet: Web Mining Library and Command Line Tool Written in Python](https://medialab.sciencespo.fr/en/tools/minet/)
+
+> A tool made by the médialab at Sciences Po, Paris. Check the [Github repository](https://github.com/medialab/minet) for the full documentation.
+
+Jake VanderPlas, _[A Whirlwind Tour of Python](https://jakevdp.github.io/WhirlwindTourOfPython/)_, 2016
+
+> This tutorial will show the Python language essentials. It is intended at people familiar with another language.
 
 ## Courses
 
@@ -59,23 +72,23 @@ To be added:
 
 Stefan McCabe, [Programming with Data](https://sdmccabe.github.io/ds2001/)
 
-> ...
+> Harder to follow, but lists many interesting examples for replication.
 
 Thomas J. Sargent and John Stachurski, [Quantitative Economics with Python](https://quantecon.org/lectures/index.html)
 
 > Three courses for ~~the price of one~~ free.
 
-To be added (Urjasvi's list of courses with certificates):
-
-- https://www.coursera.org/specializations/python
-- https://www.coursera.org/learn/python-basics
-- https://www.edx.org/course/data-science-r-basics?index=product
-- https://www.edx.org/professional-certificate/harvardx-data-science
-
-### In French
+### Courses in French
 
 - Kim Antunez, [Python pour la data science](https://www.pythonds.linogaliana.fr/), 2022
 - Ewen Gallic, [Python pour les économistes](http://egallic.fr/Enseignement/Python/propos-liminaires.html), 2018
+
+### Courses with certificates
+
+The following list was sent by a student (thanks Urjasvi) who was looking for Python courses from providers that deliver completion certificates:
+
+- Coursera: Charles Russell Severance, [Python for Everybody Specialization](https://www.coursera.org/specializations/python)
+- Coursera: Paul Resnick and Steve Oney, [Python Basics](https://www.coursera.org/learn/python-basics)
 
 ---
 
