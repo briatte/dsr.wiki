@@ -493,6 +493,10 @@ Last, note that there is also an entire [‘Visualize’](https://r4ds.hadley.nz
 
   A gallery of `{ggplot2}` extensions, that is, R packages that have been built on top of `{ggplot2}` to facilitate various types of plots. See also Erik Gahner Larsen's [awesome `{ggplot2}`](https://github.com/erikgahner/awesome-ggplot2) list for a nice selection of [`{ggplot2}` themes and color palettes](https://github.com/erikgahner/awesome-ggplot2#themes-and-aesthetics).
 
+- Heiss, [Data Visualization with R](https://datavizs23.classes.andrewheiss.com/) (2023)
+
+  An entire course that covers the core principles of graphic design, and how to apply them with `{ggplot2}`. I do not usually recommend courses in this section, because there is [a special wiki page](https://github.com/briatte/dsr/wiki/elsewhere) for that, but this course is exceptionally good, with highly informative slides, video-recorded examples, and lots of good code and other resources.
+
 - Holtz, [R Graph Gallery](https://r-graph-gallery.com/) (c. 2023)
 
   Many different types of plots, all coded in R, mostly with the `{ggplot2}` package. Cited in the slides.
