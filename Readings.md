@@ -368,6 +368,12 @@ Some cheatsheets will come in handy when you face special data formats, such as:
 [ellis-leek17]: https://doi.org/10.7287/peerj.preprints.3139v5
 [peerj-ds]: https://peerj.com/collections/50-practicaldatascistats
 
+- Weidmann, _[Data Management for Social Scientists][weidmann23]_ (Cambridge University Press, 2023)
+
+  Free to read online (open access). A book that touches all bases, from using spreadsheets to relational databases, with chapters on special (spatial, text, network) data types. Uses R, of course.
+
+[weidmann23]: https://www.cambridge.org/core/books/data-management-for-social-scientists/33356BF6DE034B25239DCF7C436CBFCD
+
 - Wickham, [‘Tidy Data’][wickham14] (_Journal of Statistical Software_, 2014)
 
   Free to read online. A paper that explains why it makes sense to strive for ‘tidy’ data, which we will cover in class. (A related argument is that ‘tidy’ data allows for [‘split-apply-combine’][wickham11-doi] operations, but that's less central to our goals right now.)
