@@ -6,7 +6,11 @@ Below is a short list of the most useful resources that I have stumbled upon in 
 
 - Vincent Arel-Bundock, _[Analyse Causale et Méthodes Quantitatives](https://arelbundock.com/acmq.html)_, 2021 (readable online)
 
-The first part of the book covers Weeks 1-8 of the course quite well.
+  The first part of the book covers Weeks 1-8 of the course quite well.
+
+- Pierre-Yves Berrard, Lino Galiana and Olivier Meslin, [`utilitR` : une documentation utile pour R](https://www.book.utilitr.org/#contributeurs-du-projet), n.d.
+
+  "Le projet `utilitR` vise à produire une documentation collaborative et open source sur R, destinée en premier lieu aux agents de l’Insee."
 
 ## Online tutorials
 
