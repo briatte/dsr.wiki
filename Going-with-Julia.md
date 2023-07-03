@@ -12,6 +12,7 @@ _A list of resources to learn the [Julia](https://julialang.org/) language, v0.0
 - [CSV.jl](https://github.com/JuliaData/CSV.jl)
 - [StatFiles.jl](https://github.com/queryverse/StatFiles.jl)
 - [ExcelFiles.jl](https://github.com/queryverse/ExcelFiles.jl) (or XLSX.jl?)
+- [Tidier.jl and TidierPlots.jl](https://nrennie.rbind.io/blog/learning-julia-with-tidytuesday-tidier/)
 
 Models:
 
