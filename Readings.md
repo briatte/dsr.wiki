@@ -1095,6 +1095,10 @@ On spatial analysis:
 
   An online tutorial that covers every aspect of manipulating spatial data in R, through the `{sf}` package.
 
+- Moraga, _[Spatial Statistics for Data Science: Theory and Practice with R][jung23]_ (2023)
+
+  Free to read online. Yet another online book that covers all of the basics, from using `{sf}` data to drawing maps to estimating spatial models with areal data. Includes a chapter on plotting raster and vector data with the `{terra}` package.
+
 On text analysis:
 
 - Ornstein, _[Text as Data][ornstein22]_ (2022)
