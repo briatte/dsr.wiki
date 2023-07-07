@@ -495,9 +495,9 @@ Last, note that there is also an entire [‘Visualize’](https://r4ds.hadley.nz
 
 [chang23]: https://r-graphics.org/
 
-- Emaasit, [`ggplot2` extensions](https://exts.ggplot2.tidyverse.org/gallery/) (c. 2023)
+- Emaasit, [`{ggplot2}` extensions](https://exts.ggplot2.tidyverse.org/gallery/) (c. 2023)
 
-  A gallery of `{ggplot2}` extensions, that is, R packages that have been built on top of `{ggplot2}` to facilitate various types of plots. See also Erik Gahner Larsen's [awesome `{ggplot2}`](https://github.com/erikgahner/awesome-ggplot2) list for a nice selection of [`{ggplot2}` themes and color palettes](https://github.com/erikgahner/awesome-ggplot2#themes-and-aesthetics).
+  A gallery of `{ggplot2}` extensions, that is, R packages that have been built on top of the package to facilitate various types of plots. See also Erik Gahner Larsen's [awesome `{ggplot2}`](https://github.com/erikgahner/awesome-ggplot2) list for a nice selection of [themes and color palettes](https://github.com/erikgahner/awesome-ggplot2#themes-and-aesthetics) to use with it.
 
 - Heiss, [Data Visualization with R](https://datavizs23.classes.andrewheiss.com/) (2023)
 
