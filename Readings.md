@@ -513,7 +513,7 @@ Last, note that there is also an entire [‘Visualize’](https://r4ds.hadley.nz
 
 [munzner14]: https://www.cs.ubc.ca/~tmm/vadbook/
 
-- Tufte, _The Visual Display of Quantitative Information_ (2nd ed., Graphics Press, 2001)
+- Tufte, _[The Visual Display of Quantitative Information](https://www.edwardtufte.com/tufte/books_vdqi)_ (2nd ed., Graphics Press, 2001)
 
   A beautiful treaty on data visualization. ‘VDQI’ is the kind of book that you will make you fall in love with a topic, and that you will keep mentioning over the years on every possible occasion. Tangential to the course, but highly recommended.
 
@@ -1095,7 +1095,7 @@ On spatial analysis:
 
   An online tutorial that covers every aspect of manipulating spatial data in R, through the `{sf}` package.
 
-- Moraga, _[Spatial Statistics for Data Science: Theory and Practice with R][jung23]_ (2023)
+- Moraga, _[Spatial Statistics for Data Science: Theory and Practice with R](https://www.paulamoraga.com/book-spatial/)_ (2023)
 
   Free to read online. Yet another online book that covers all of the basics, from using `{sf}` data to drawing maps to estimating spatial models with areal data. Includes a chapter on plotting raster and vector data with the `{terra}` package.
 
