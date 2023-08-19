@@ -1,10 +1,10 @@
-For those who are interested in going that direction, which I only vaguely allude to in class due to lack of time.
+For those of you who are interested in going in that direction, which I only vaguely allude to in class due to lack of time.
 
 First, an excellent video introduction by Rasmus Bååth (2017):
 
-- Introduction to Bayesian data analysis - part 1: [What is Bayes?](https://youtu.be/3OJEae7Qb_o)
-- Introduction to Bayesian data analysis - Part 2: [Why use Bayes?](https://youtu.be/mAUwjSo5TJE)
-- Introduction to Bayesian data analysis - part 3: [How to do Bayes?](https://youtu.be/Ie-6H_r7I5A)
+- Introduction to Bayesian Data Analysis - part 1: [What is Bayes?](https://youtu.be/3OJEae7Qb_o)
+- Introduction to Bayesian Data Analysis - part 2: [Why use Bayes?](https://youtu.be/mAUwjSo5TJE)
+- Introduction to Bayesian Data Analysis - part 3: [How to do Bayes?](https://youtu.be/Ie-6H_r7I5A)
 
 ## Courses and handbooks
 
