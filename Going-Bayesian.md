@@ -1,4 +1,4 @@
-For those of you who are interested in going in that direction, which I only vaguely allude to in class due to lack of time.
+For those of you who are interested in going in that direction, which I only vaguely allude to in class due to lack of time and very limited personal practice with Bayesian models.
 
 First, an excellent video introduction by Rasmus Bååth (2017):
 
@@ -16,19 +16,19 @@ Alicia A. Johnson, Miles Q. Ott and Mine Dogucu, _[Bayes Rules! An Introduction 
 
 > Pretty much everything you need to know to fit Bayesian models. Free online.
 
-Gelman, Hill and Vehtari, _[Regression and Other Stories](https://avehtari.github.io/ROS-Examples/)_ (Cambridge University Press, 2020)
+Andrew Gelman, Jennifer Hill and Aki Vehtari, _[Regression and Other Stories](https://avehtari.github.io/ROS-Examples/)_ (Cambridge University Press, 2020)
 
-> Authoritative treatment of regression models, using Bayes, R and Stan.
+> Authoritative treatment of regression models, using Bayes, R and [Stan][stan].
 
-A. Solomon Kurz, _[Doing Bayesian Data Analysis in `brms` and the tidyverse](https://bookdown.org/content/3686)_
+A. Solomon Kurz, _[Doing Bayesian Data Analysis in `brms` and the tidyverse](https://bookdown.org/content/3686)_ (2023)
 
 > Translation of the code from the second edition of John K. Kruschke’s _Doing Bayesian Data Analysis_. Free online.
 
-A. Solomon Kurz, _[Statistical Rethinking with `brms`, `ggplot2`, and the tidyverse: Second edition](https://bookdown.org/content/4857)
+A. Solomon Kurz, _[Statistical Rethinking with `brms`, `ggplot2`, and the tidyverse: Second edition](https://bookdown.org/content/4857)_ (2023)
 
 > Translation of the code from the second edition of Richard McElreath’s _Statistical Rethinking_. Free online.
 
-A. Solomon Kurz, _[Applied Longitudinal Data Analysis in `brms` and the tidyverse](https://bookdown.org/content/4253/)_
+A. Solomon Kurz, _[Applied Longitudinal Data Analysis in `brms` and the tidyverse](https://bookdown.org/content/4253/)_ (2023)
 
 > Translation of the examples and figures from Singer and Willett’s classic _Applied longitudinal data analysis: Modeling change and event occurrence_. Free online.
 
