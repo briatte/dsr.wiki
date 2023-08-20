@@ -32,11 +32,19 @@ A. Solomon Kurz, _[Applied Longitudinal Data Analysis in `brms` and the tidyvers
 
 > Translation of the examples and figures from Singer and Willett’s classic _Applied longitudinal data analysis: Modeling change and event occurrence_. Free online.
 
+## Guides
+
+Andrew Gelman _et al._, "[Bayesian Workflow](https://arxiv.org/abs/2011.01808)", 2020
+
+> A very detailed 77-page guide on what it means to fit Bayesian models, from model selection to comparing models (and, occasionally, giving up because of computational issues).
+
 ## Packages
 
-- [`rstanarm`](https://cran.r-project.org/package=rstanarm) (interface for Stan)
-- [`brms`](https://cran.r-project.org/package=brms)
-- [`tidybayes`](https://cran.r-project.org/package=tidybayes)
+- [`rstanarm`](https://cran.r-project.org/package=rstanarm) (interface for [Stan][stan])
+- [`brms`](https://cran.r-project.org/package=brms) (also uses [Stan][stan] under the hood)
+- [`tidybayes`](https://cran.r-project.org/package=tidybayes) (helpers for models fitted with [Stan][stan] and other solutions)
+
+[stan]: https://mc-stan.org/
 
 ---
 
