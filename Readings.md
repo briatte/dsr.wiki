@@ -1030,11 +1030,11 @@ Note that some of the ‘handbook’ readings below are not from the course hand
 
 - Hastie and Tibshirani, [‘In-depth introduction to machine learning in 15 hours of expert videos’][islr-course]
 
-  The James _et al._ book that I recommended earlier (_[An Introduction to Statistical Learning][islr-book]_) actually comes with an entire [online course][islr-course], from which it emerged. Here's an index for the videos, which might possibly be better than the one [on the original website](https://www.statlearning.com/online-course), or the one [from YouTube](https://www.youtube.com/playlist?list=PLoROMvodv4rOzrYsAxzQyHb8n_RWNuS1e).
+  The James _et al._ book that I recommended earlier (_[An Introduction to Statistical Learning][islr-book]_) actually comes with an entire [online course][islr-course], from which it emerged. Here's an [index for the videos][islr-course-index], which might possibly be better than the one on the original website, or the one [from YouTube](https://www.youtube.com/playlist?list=PLoROMvodv4rOzrYsAxzQyHb8n_RWNuS1e).
 
 [islr-book]: https://statlearning.com/
 [islr-course]: https://www.statlearning.com/online-course
-[islr-course]: https://www.dataschool.io/15-hours-of-expert-machine-learning-videos/
+[islr-course-index]: https://www.dataschool.io/15-hours-of-expert-machine-learning-videos/
 
 ## Optional
 
