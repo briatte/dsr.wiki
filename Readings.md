@@ -12,7 +12,7 @@ __Special bonus sections:__
 
 __Note on availability:__ almost all resources below are free to read online, in one form or another. In a few exceptional cases, I will supply the readings on Google Drive.
 
-# Handbooks
+## Handbooks
 
 Early in the course, we rely on R-focused handbooks, all of which are readable online, and on a single, short introductory statistics textbook:
 
