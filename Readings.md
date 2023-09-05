@@ -37,7 +37,7 @@ Early in the course, we rely on R-focused handbooks, all of which are readable o
   This is the ‘master’ R handbook to use throughout the course whenever needed, as a reference for both the R language and the `{tidyverse}` functions. Assigned to Sessions 3 and 4, but meant to be used in all subsequent sessions too.
 
 [assm]: https://www.cambridge.org/highereducation/books/applied-social-science-methodology/368D78FE1CEE1E11E559CC5427676E04
-[irizarry]: https://rafalab.dfci.harvard.edu/dsbook/
+[irizarry]: https://rafalab.dfci.harvard.edu/dsbook-part-1/
 [moderndive]: https://moderndive.com/
 [r4ds]: https://r4ds.hadley.nz/
 [socviz]: https://socviz.co/
@@ -143,8 +143,8 @@ The chapters below cover essentially the same topics. Read at least one of them,
 - Rodrigues, ch. 1: [‘Getting to know RStudio’][mrt-1]
 
 [moderndive-1]: https://moderndive.com/1-getting-started.html
-[ids-1]: https://rafalab.dfci.harvard.edu/dsbook/getting-started.html
-[ids-2]: https://rafalab.dfci.harvard.edu/dsbook/r-basics.html
+[ids-1]: https://rafalab.dfci.harvard.edu/dsbook-part-1/R/getting-started.html
+[ids-2]: https://rafalab.dfci.harvard.edu/dsbook-part-1/R/R-basics.html
 [mrt-1]: https://modern-rstats.eu/getting-to-know-rstudio.html
 
 ## Videos
@@ -217,23 +217,23 @@ This course is 100% in English, but its wiki has a page with [stuff in French](h
 
 ## Handbooks
 
-- Irizarry, ch. 2: [‘R basics’][ids-2] (again)
+- Irizarry, ch. 2: [‘R basics’][ids-2-again] (again)
 
   This chapter covers basic R syntax, with all its oddities. Treat R as a language: do not expect to learn it in a single week!
 
-[ids-2]: https://rafalab.dfci.harvard.edu/dsbook/r-basics.html
+[ids-2-again]: https://rafalab.dfci.harvard.edu/dsbook-part-1/R/R-basics.html
 
 - Irizarry, ch. 4: [‘The tidyverse’][ids-4] (up to Section 4.8)
 
   This chapter introduces the main bundle of packages that we will be using throughout the course.
 
-[ids-4]: https://rafalab.dfci.harvard.edu/dsbook/tidyverse.html
+[ids-4]: https://rafalab.dfci.harvard.edu/dsbook-part-1/R/tidyverse.html
 
 - Irizarry, ch. 5: [‘Importing data’][ids-5]
 
   This chapter anticipates on our next session. The essential concept that you should take out of it at that stage is that of setting the working directory, which is essential in order for R to find your files (your datasets).
 
-[ids-5]: https://rafalab.dfci.harvard.edu/dsbook/importing-data.html
+[ids-5]: https://rafalab.dfci.harvard.edu/dsbook-part-1/R/importing-data.html
 
 ## Videos
 
