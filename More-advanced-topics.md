@@ -1,26 +1,38 @@
-_Draft notes for an advanced version of the course. The syllabus already mentions some of the topics that were excluded due to time constraints._
+Here are some of the topics that the course does _not_ cover due to time constraints.
 
-- 2 'intro' sessions to get started again
+## Models
+
+1. __Regression models for ordinal, multinomial and count data__, à la [Long and Freese 2014][long-freese14], but using R instead of Stata
+2. __Regression models for panel data__ (fixed and random effects, standard error clustering) and other [Wooldrige-type econometrics][heiss20]
+3. __Regression models for hierarchical data__ (a.k.a. mixed/multilevel models), using [Gelman _et al._ 2022][raos] and Bayesian estimators
+4. __Event/duration data through event history/survival analysis__, using [Mills 2010][mills10] or something more recent
+5. [Natural experiments][dunning12] and [causal inference][varian15] via RDD, DiD and IV designs
+6. Time series and forecasting, à la [Hyndman and Athanasopoulos 2021][fpp21]
+
+[dunning12]: https://www.cambridge.org/gb/academic/subjects/social-science-research-methods/qualitative-methods/natural-experiments-social-sciences-design-based-approach
+[fpp21]: https://otexts.com/fpp3/
+[heiss20]: http://www.urfie.net/
+[long-freese14]: https://www.stata.com/bookstore/regression-models-categorical-dependent-variables/
+[mills10]: https://www.melindacmills.com/teaching-materials
+[raos]: https://avehtari.github.io/ROS-Examples/
+[varian15]: https://people.ischool.berkeley.edu/~hal/Papers/2015/cause03.pdf
+
+## Tools
+
+1. Dynamic documents a.k.a. notebooks (R Markdown, Quarto, Jupyter)
+2. Versioning via Git/GitHub
+3. APIs and Web scraping (featured as bonus in the readings)
+4. SQL and databases (featured as bonus in the readings)
+5. Shell scripting
+
+# Draft notes for an advanced course
+
+- 2 intro sessions, basics + more advanced stuff (notebooks, shell)
 - 2 more sessions on data
 - 5 more sessions on models (with refreshers in the first one)
 - 3 'extra' session on text, networks and space
 
 See 'problems' at the end.
-
-## 1. Setup
-
-- R (IDE: RStudio)
-- Python (IDE: Jupyter notebooks)
-- Shell scripting in RStudio
-
-## 2. Workflow
-
-- Dynamic documents with R
-  - R Markdown
-  - Quarto
-- Versioning
-  - Git within RStudio
-  - GitHub
 
 # Part 1. Data
 
