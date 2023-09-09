@@ -5,7 +5,7 @@
 - [[Going with Julia]]
 - [[Going with Python]]
 - [[Going Bayesian]]
-- [[Advanced topics]] for one or two more difficult courses
+- [[More advanced topics]] for one or two more difficult courses
 
 # Other courses
 
