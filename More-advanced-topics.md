@@ -53,7 +53,7 @@ OLS and logit, plus ordinal, multinomial and count data, à la [Long and Freese]
 - Count models, Beta regression
 - Reminder on survey weights
 
-## 6. Panel data
+## 6. Panel models
 
 Fixed and random effects, standard error clustering, and other [Wooldrige-type econometrics][heiss20]. Use [Heiss 2020][heiss20] again, and [Zorn 2023](https://github.com/PrisonRodeo/GSERM-Panel-2023/).
 
@@ -65,29 +65,28 @@ Teachable example: Swiss et al., ["Does Critical Mass Matter? Women’s Politica
 
 [swiss12]: http://www.ucs.mun.ca/~lswiss/pdf/swissfallonburgos2012.pdf
 
-## 7. Synthetic controls
+## 7. Multilevel models
 
-A session on [natural experiments][dunning12] and [causal inference][varian15], but focused on a single technique in the workshop hour.
-
-[This course](https://github.com/UChicago-pol-methods/plsc-30600-causal-inference) has excellent slides and lots of interesting examples in the labs (and assignments). [This other one](https://github.com/UChicago-pol-methods/plsc-40502-statistical-models) might also have more.
-
-[dunning12]: https://www.cambridge.org/gb/academic/subjects/social-science-research-methods/qualitative-methods/natural-experiments-social-sciences-design-based-approach
-[varian15]: https://people.ischool.berkeley.edu/~hal/Papers/2015/cause03.pdf
-
-- Regression-discontinuity (RDD)
-- Differences-in-differences ('diff-in-diff')
-- Instrumental-variables designs
-- Synthetic controls ([`{gsynth}`](https://cran.r-project.org/package=gsynth))
-
-## 8. Mixed models
-
-Hierarchical data (mixed/multilevel models), using [Gelman _et al._ 2022][raos] and Bayesian estimators
+Hierarchical data and mixed models, using [Gelman _et al._ 2022][raos] and Bayesian estimators.
 
 - How it works
 - Estimation with `{lme4}`
 - Bayesian estimation with `{brms}`
 
 [raos]: https://avehtari.github.io/ROS-Examples/
+
+## 8. Natural experiments
+
+A session on [natural experiments][dunning12] and [causal inference][varian15], but focused on a single technique in the workshop hour.
+
+[This course](https://github.com/UChicago-pol-methods/plsc-30600-causal-inference) has excellent slides and lots of interesting examples in the labs (and assignments). [This other one](https://github.com/UChicago-pol-methods/plsc-40502-statistical-models) might also have more.
+
+[dunning12]: https://www.cambridge.org/gb/academic/subjects/social-science-research-methods/qualitative-methods/natural-experiments-social-sciences-design-based-approach
+[varian15]: https://www.pnas.org/doi/pdf/10.1073/pnas.1510479113
+
+- Notes on causal inference, DAGs, ‘natural’ experiments, survey experiments
+- Overview of RDD, DiD, IV designs
+- Demo: synthetic controls ([`{gsynth}`](https://cran.r-project.org/package=gsynth))
 
 ## 9. Time series
 
@@ -118,7 +117,7 @@ Topics:
 ## 11. Text
 
 - Data
-- Models (topic models)
+- Models (LDA, topic models)
 
 ## 12. Space
 
@@ -162,13 +161,9 @@ Could be its own course. In almost random order:
 11. ...
 12. ...
 
-## 15. DAGs
+## 15. JavaScript libraries
 
-Causal inference, the serious version.
-
-## 16. JavaScript libraries
-
-- interactive graphics
+- interactive graphics, d3.js, Observable
 - Shiny ([cool example](https://github.com/gastonstat/wellness-correspondence-analysis/blob/main/app.R))
 - maps with Leaflet
 - 3D renderers
