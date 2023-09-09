@@ -1,40 +1,19 @@
 Here are some of the topics that the course does _not_ cover due to time constraints.
 
-## Models
+# Part 1. Introduction 
 
-1. __Regression models for ordinal, multinomial and count data__, à la [Long and Freese 2014][long-freese14], but using R instead of Stata
-2. __Regression models for panel data__ (fixed and random effects, standard error clustering) and other [Wooldrige-type econometrics][heiss20]
-3. __Regression models for hierarchical data__ (a.k.a. mixed/multilevel models), using [Gelman _et al._ 2022][raos] and Bayesian estimators
-4. __Event/duration data through event history/survival analysis__, using [Mills 2010][mills10] or something more recent
-5. [Natural experiments][dunning12] and [causal inference][varian15] via RDD, DiD and IV designs
-6. Time series and forecasting, à la [Hyndman and Athanasopoulos 2021][fpp21]
+## 1. Software
 
-[dunning12]: https://www.cambridge.org/gb/academic/subjects/social-science-research-methods/qualitative-methods/natural-experiments-social-sciences-design-based-approach
-[fpp21]: https://otexts.com/fpp3/
-[heiss20]: http://www.urfie.net/
-[long-freese14]: https://www.stata.com/bookstore/regression-models-categorical-dependent-variables/
-[mills10]: https://www.melindacmills.com/teaching-materials
-[raos]: https://avehtari.github.io/ROS-Examples/
-[varian15]: https://people.ischool.berkeley.edu/~hal/Papers/2015/cause03.pdf
+- R, RStudio
+- Python
+- Shell scripting
 
-## Tools
+## 2. Workflow
 
-1. Dynamic documents a.k.a. notebooks (R Markdown, Quarto, Jupyter)
-2. Versioning via Git/GitHub
-3. APIs and Web scraping (featured as bonus in the readings)
-4. SQL and databases (featured as bonus in the readings)
-5. Shell scripting
+- Dynamic documents a.k.a. notebooks (R Markdown, Quarto, Jupyter)
+- Versioning via Git/GitHub
 
-# Draft notes for an advanced course
-
-- 2 intro sessions, basics + more advanced stuff (notebooks, shell)
-- 2 more sessions on data
-- 5 more sessions on models (with refreshers in the first one)
-- 3 'extra' session on text, networks and space
-
-See 'problems' at the end.
-
-# Part 1. Data
+# Part 2. Data
 
 ## 3. Advanced data manipulation
 
@@ -57,7 +36,7 @@ See 'problems' at the end.
 - Example APIs with `{httr}`
 - Web scraping with `{rvest}`
 
-# Part 2. Models
+# Part 3. Models
 
 ## 5. Linear and nonlinear models
 
@@ -117,6 +96,8 @@ References:
 - Hanck _et al._, _[Introduction to Econometrics with R][hanck23]_ (2023)
 - Hyndman and Athanasopoulos, _[Forecasting: Principles and Practice](https://otexts.com/fpp3/)_ (2021)
 
+[hanck23]: https://www.econometrics-with-r.org/
+
 Topics:
 
 - Basics, serial correlation and autoregression
@@ -124,7 +105,7 @@ Topics:
 - GAMs with [`{gratia}`](https://cran.r-project.org/package=gratia)
 - Changepoint detection
 
-# Part 3. Extras
+# Part 4. Extras
 
 ## 10. Networks
 
@@ -144,23 +125,37 @@ Topics:
 
 ---
 
-# Problems
+# Unlisted stuff
 
-Nothing on many interesting models:
+## X1. Event/duration data
 
-- Event/duration data through event history/survival analysis, using [Mills 2010][mills10] or something more recent
-  - Possible example: Swiss, Fallon - Women’s Transnational Activism, Norm Cascades, and Quota Adoption in The Developing World (2017)
-  - Possible example: Hughes - Windows of Political Opportunity- Institutional Instability and Gender Inequality in the World's National Legislatures (2007)
-- PCA-style stuff -- CA, MCA, etc.
+Event history/survival analysis, using [Mills 2010][mills10] or something more recent.
+
+Possible examples:
+
+- Swiss and Fallon, "Women’s Transnational Activism, Norm Cascades, and Quota Adoption in The Developing World" (2017).
+- Hughes, "Windows of Political Opportunity: Institutional Instability and Gender Inequality in the World's National Legislatures" (2007)
 
 [mills10]: https://www.melindacmills.com/teaching-materials
 
-Nothing on ML (should probably be its own project, centred on `tidymodels`)
+## X2. Time series and forecasting
+
+À la [Hyndman and Athanasopoulos 2021][fpp21].
+
+[fpp21]: https://otexts.com/fpp3/
+
+## X3. PCA-style stuff
+
+CA, MCA, etc.
+
+## X4. Machine learning
+
+… with `tidymodels`.
 
 - https://bradleyboehmke.github.io/HOML/
 - https://www.tmwr.org/
 
-In almost random order:
+Could be its own course. In almost random order:
 
 1. Setup
 2. Workflow: training, CV
@@ -175,7 +170,7 @@ In almost random order:
 11. ...
 12. ...
 
-~~Nothing on JS libraries~~ (fair enough):
+## X5. JavaScript libraries
 
 - interactive graphics
 - Shiny ([cool example](https://github.com/gastonstat/wellness-correspondence-analysis/blob/main/app.R))
