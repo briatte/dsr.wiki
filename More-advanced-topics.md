@@ -4,9 +4,9 @@ Here are some of the topics that the course does _not_ cover due to time constra
 
 ## 1. Software
 
-- R, RStudio
 - Python
 - Shell scripting
+- Compiled languages, with passing mention of `{Rcpp}`
 
 ## 2. Workflow
 
@@ -33,6 +33,7 @@ Here are some of the topics that the course does _not_ cover due to time constra
 
 ## 4. APIs and Web scraping
 
+- HTTP, `GET` and `POST`, user agents
 - Example APIs with `{httr}`
 - Web scraping with `{rvest}`
 
@@ -40,12 +41,9 @@ Here are some of the topics that the course does _not_ cover due to time constra
 
 ## 5. Linear and nonlinear models
 
-OLS and logit, plus ordinal, multinomial and count data, à la [Long and Freese][long-freese14], but using R instead of Stata.
+OLS and logit, plus ordinal, multinomial and count data, à la [Long and Freese][long-freese14], but using R instead of Stata. [Heiss 2020][heiss20] covers everything.
 
 [long-freese14]: https://www.stata.com/bookstore/regression-models-categorical-dependent-variables/
-
-[Heiss 2020][heiss20] covers everything.
-
 [heiss20]: http://www.urfie.net/
 
 - Refresher on linear models
@@ -53,12 +51,13 @@ OLS and logit, plus ordinal, multinomial and count data, à la [Long and Freese]
 - Ordered logit with `MASS::polr`
 - Multinomial logit with `nnet::multinom` and `{mlogit}`
 - Count models, Beta regression
+- Reminder on survey weights
 
 ## 6. Panel data
 
 Fixed and random effects, standard error clustering, and other [Wooldrige-type econometrics][heiss20]. Use [Heiss 2020][heiss20] again, and [Zorn 2023](https://github.com/PrisonRodeo/GSERM-Panel-2023/).
 
-- [Linear sandwiches](https://vgherard.github.io/posts/2023-05-14-model-misspecification-and-linear-sandwiches/) and the like.
+- [Linear sandwiches](https://vgherard.github.io/posts/2023-05-14-model-misspecification-and-linear-sandwiches/) and the like
 - FE with `{fixest}`
 - RE with `{plm}`
 
@@ -66,9 +65,11 @@ Teachable example: Swiss et al., ["Does Critical Mass Matter? Women’s Politica
 
 [swiss12]: http://www.ucs.mun.ca/~lswiss/pdf/swissfallonburgos2012.pdf
 
-## 7. Causal inference
+## 7. Synthetic controls
 
-[Natural experiments][dunning12] and [causal inference][varian15]. [This course](https://github.com/UChicago-pol-methods/plsc-30600-causal-inference) has excellent slides and lots of interesting examples in the labs (and assignments). [This other one](https://github.com/UChicago-pol-methods/plsc-40502-statistical-models) might also have more.
+A session on [natural experiments][dunning12] and [causal inference][varian15], but focused on a single technique in the workshop hour.
+
+[This course](https://github.com/UChicago-pol-methods/plsc-30600-causal-inference) has excellent slides and lots of interesting examples in the labs (and assignments). [This other one](https://github.com/UChicago-pol-methods/plsc-40502-statistical-models) might also have more.
 
 [dunning12]: https://www.cambridge.org/gb/academic/subjects/social-science-research-methods/qualitative-methods/natural-experiments-social-sciences-design-based-approach
 [varian15]: https://people.ischool.berkeley.edu/~hal/Papers/2015/cause03.pdf
