@@ -298,16 +298,16 @@ Optional:
 
 The next handbook readings come from the _[R for Data Science](https://r4ds.hadley.nz/)_ handbook, by some of the authors of the `{tidyverse}` package bundle. I am listing them here primarily for future reference, by which I mean, know that those chapters exist if you need (or rather, when you will need) help later with data management:
 
-- Wickham _et al._, ch. 4: [‘Data transformation’](https://r4ds.hadley.nz/data-transform.html)
-- Wickham and Grolemund, ch. 10: [‘Tibbles’](https://r4ds.had.co.nz/tibbles.html) (from the 1st edition of the handbook)
-- Wickham _et al._, ch. 8: [‘Data import’](https://r4ds.hadley.nz/data-import.html)
-- Wickham _et al._, ch. 21: [‘Joins’](https://r4ds.hadley.nz/joins.html) (on joining/merging)
+- Wickham _et al._, ch. 4: [‘Data transformation’](https://r4ds.hadley.nz/data-transform)
+<!-- - Wickham and Grolemund, ch. 10: [‘Tibbles’](https://r4ds.had.co.nz/tibbles.html) (from the 1st edition of the handbook) -->
+- Wickham _et al._, ch. 8: [‘Data import’](https://r4ds.hadley.nz/data-import)
+- Wickham _et al._, ch. 20: [‘Joins’](https://r4ds.hadley.nz/joins) (on joining/merging datasets)
 
 Furthermore, the following chapters might also be useful, for dealing with specific aspects of data management. All of them come from the [‘Transform’](https://r4ds.hadley.nz/transform.html) section of the handbook, which has even more to offer:
 
-- Wickham _et al._, ch. 6: [‘Data tidying’](https://r4ds.hadley.nz/data-tidy.html) (on pivoting/reshaping)
-- Wickham _et al._, ch. 16: [‘Strings’](https://r4ds.hadley.nz/strings.html)
-- Wickham _et al._, ch. 18: [‘Factors’](https://r4ds.hadley.nz/factors.html)
+- Wickham _et al._, ch. 6: [‘Data tidying’](https://r4ds.hadley.nz/data-tidy) (on pivoting/reshaping datasets)
+- Wickham _et al._, ch. 15: [‘Strings’](https://r4ds.hadley.nz/strings)
+- Wickham _et al._, ch. 17: [‘Factors’](https://r4ds.hadley.nz/factors)
 
 ## Cheatsheets
 
@@ -407,7 +407,7 @@ Special section for those of you who want to understand how to use SQL, within R
 [weidmann23-website]: https://dmbook.org/
 [weidmann23]: https://www.cambridge.org/core/books/data-management-for-social-scientists/33356BF6DE034B25239DCF7C436CBFCD
 
-- Wickham _et al._, ch. 23: [‘Databases’](https://r4ds.hadley.nz/databases.html)
+- Wickham _et al._, ch. 22: [‘Databases’](https://r4ds.hadley.nz/databases)
 
   From the handbook that you have already started reading a lot from. Introduces the two key packages beyond `{dplyr}` to work with databases in R, the `{DBI}` package, which contains ‘drivers’ to handle database connections, and the `{dbplyr}` package.
 
@@ -458,11 +458,11 @@ The Healy handbook even has a chapter on maps, which we only touched upon and wi
 
 - Healy, ch. 7: [‘Draw maps’](https://socviz.co/maps.html#maps)
 
-Last, note that there is also an entire [‘Visualize’](https://r4ds.hadley.nz/visualize.html) section in the Wickham and Grolemund handbook:
+Last, note that there is also an entire [‘Visualize’](https://r4ds.hadley.nz/visualize) section in the Wickham _et al._ handbook:
 
-- Wickham _et al._, ch. 11: [‘Layers’](https://r4ds.hadley.nz/layers.html)
-- Wickham _et al._, ch. 12: [‘Exploratory data analysis’](https://r4ds.hadley.nz/eda)
-- Wickham _et al._, ch. 13: [‘Communication’](https://r4ds.hadley.nz/communication.html)
+- Wickham _et al._, ch. 10: [‘Layers’](https://r4ds.hadley.nz/layers)
+- Wickham _et al._, ch. 11: [‘Exploratory data analysis’](https://r4ds.hadley.nz/eda)
+- Wickham _et al._, ch. 12: [‘Communication’](https://r4ds.hadley.nz/communication)
 
 ## Cheatsheets
 
