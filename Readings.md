@@ -299,15 +299,17 @@ Optional:
 The next handbook readings come from the _[R for Data Science](https://r4ds.hadley.nz/)_ handbook, by some of the authors of the `{tidyverse}` package bundle. I am listing them here primarily for future reference, by which I mean, know that those chapters exist if you need (or rather, when you will need) help later with data management:
 
 - Wickham _et al._, ch. 4: [‘Data transformation’](https://r4ds.hadley.nz/data-transform)
-<!-- - Wickham and Grolemund, ch. 10: [‘Tibbles’](https://r4ds.had.co.nz/tibbles.html) (from the 1st edition of the handbook) -->
 - Wickham _et al._, ch. 8: [‘Data import’](https://r4ds.hadley.nz/data-import)
 - Wickham _et al._, ch. 20: [‘Joins’](https://r4ds.hadley.nz/joins) (on joining/merging datasets)
 
-Furthermore, the following chapters might also be useful, for dealing with specific aspects of data management. All of them come from the [‘Transform’](https://r4ds.hadley.nz/transform.html) section of the handbook, which has even more to offer:
+<!-- - Wickham and Grolemund, ch. 10: [‘Tibbles’](https://r4ds.had.co.nz/tibbles.html) (from the 1st edition of the handbook) -->
+
+Furthermore, the following chapters might also be useful, for dealing with specific aspects of data management. All of them come from the [‘Transform’](https://r4ds.hadley.nz/transform) section of the handbook, which has even more to offer:
 
 - Wickham _et al._, ch. 6: [‘Data tidying’](https://r4ds.hadley.nz/data-tidy) (on pivoting/reshaping datasets)
 - Wickham _et al._, ch. 15: [‘Strings’](https://r4ds.hadley.nz/strings)
 - Wickham _et al._, ch. 17: [‘Factors’](https://r4ds.hadley.nz/factors)
+- Wickham _et al._, ch. 18: [‘Dates and times’](https://r4ds.hadley.nz/datetimes)
 
 ## Cheatsheets
 
@@ -332,7 +334,7 @@ Some cheatsheets will come in handy when you face special data formats, such as:
 
 - Bail: [‘Data visualization’](https://youtu.be/G2lMBNkbggg)
 
-  You might have noticed that I have slipped a few plots in the course material. Usually, I build my plots with the `{ggplot2}` package. This video provides a good example of how to use this package to produce nice plots.
+  You might have noticed that I have slipped a few plots in the course material. I usually build those with the `{ggplot2}` package, which comes with its own visualization syntax. This video provides a good example of how to use this package.
 
   As said in the previous section, visualization will be covered more at length in our next workshop.
 
