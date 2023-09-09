@@ -15,10 +15,10 @@ Here are some of the topics that the course does _not_ cover due to time constra
 
 # Part 2. Data
 
-## 3. Advanced data manipulation
+## 3. Data manipulation
 
 - Wrangling
-  - More merging and pivoting
+  - Advanced merging and pivoting
   - Row-wise operations
   - [New `{dplyr}` 1.1.0 functions](https://pinboard.in/u:phnk/b:c2a846defb62) ([new `{tidyverse}` stuff](https://github.com/mine-cetinkaya-rundel/whats-new-in-tidyverse-2023/blob/main/outline.md) in general)
   - [Vectorization, iteration, mapping onto lists](https://mdsr-book.github.io/mdsr2e/ch-iteration.html)
@@ -54,7 +54,7 @@ OLS and logit, plus ordinal, multinomial and count data, à la [Long and Freese]
 - Multinomial logit with `nnet::multinom` and `{mlogit}`
 - Count models, Beta regression
 
-## 6. Panel data, clustered standard errors, fixed and random effects
+## 6. Panel data
 
 Fixed and random effects, standard error clustering, and other [Wooldrige-type econometrics][heiss20]. Use [Heiss 2020][heiss20] again, and [Zorn 2023](https://github.com/PrisonRodeo/GSERM-Panel-2023/).
 
@@ -66,7 +66,7 @@ Teachable example: Swiss et al., ["Does Critical Mass Matter? Women’s Politica
 
 [swiss12]: http://www.ucs.mun.ca/~lswiss/pdf/swissfallonburgos2012.pdf
 
-## 7. Natural experiments, causal inference etc.
+## 7. Causal inference
 
 [Natural experiments][dunning12] and [causal inference][varian15]. [This course](https://github.com/UChicago-pol-methods/plsc-30600-causal-inference) has excellent slides and lots of interesting examples in the labs (and assignments). [This other one](https://github.com/UChicago-pol-methods/plsc-40502-statistical-models) might also have more.
 
@@ -94,8 +94,9 @@ References:
 
 - Use [Heiss 2020][heiss20] again.
 - Hanck _et al._, _[Introduction to Econometrics with R][hanck23]_ (2023)
-- Hyndman and Athanasopoulos, _[Forecasting: Principles and Practice](https://otexts.com/fpp3/)_ (2021)
+- Hyndman and Athanasopoulos, _[Forecasting: Principles and Practice][fpp21]_ (2021)
 
+[fpp21]: https://otexts.com/fpp3/
 [hanck23]: https://www.econometrics-with-r.org/
 
 Topics:
@@ -127,7 +128,7 @@ Topics:
 
 # Unlisted stuff
 
-## X1. Event/duration data
+## 13. Event/duration data
 
 Event history/survival analysis, using [Mills 2010][mills10] or something more recent.
 
@@ -138,17 +139,7 @@ Possible examples:
 
 [mills10]: https://www.melindacmills.com/teaching-materials
 
-## X2. Time series and forecasting
-
-À la [Hyndman and Athanasopoulos 2021][fpp21].
-
-[fpp21]: https://otexts.com/fpp3/
-
-## X3. PCA-style stuff
-
-CA, MCA, etc.
-
-## X4. Machine learning
+## 14. Machine learning
 
 … with `tidymodels`.
 
@@ -160,17 +151,21 @@ Could be its own course. In almost random order:
 1. Setup
 2. Workflow: training, CV
 3. Learning via [L1/L2 regularization](https://mdsr-book.github.io/mdsr2e/ch-learningI.html#sec:regularization)
-4. Random forests
-5. CART, gradient-boosted trees
-6. KNN
-7. SVM
-8. PCA
-9. ...
+4. [SVD and PCA](https://mdsr-book.github.io/mdsr2e/ch-learningII.html#dimension-reduction)
+5. Correspondence analysis (CA, MCA)
+6. Random forests
+7. CART, gradient-boosted trees
+8. KNN
+9. SVM
 10. ...
 11. ...
 12. ...
 
-## X5. JavaScript libraries
+## 15. DAGs
+
+Causal inference, the serious version.
+
+## 16. JavaScript libraries
 
 - interactive graphics
 - Shiny ([cool example](https://github.com/gastonstat/wellness-correspondence-analysis/blob/main/app.R))
