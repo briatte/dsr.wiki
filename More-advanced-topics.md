@@ -6,7 +6,7 @@ Here are some of the topics that the course does _not_ cover due to time constra
 
 - Python
 - Shell scripting
-- Compiled languages, with passing mention of `{Rcpp}`
+- ~~Compiled languages, with passing mention of `{Rcpp}`~~
 
 ## 2. Workflow
 
@@ -18,9 +18,8 @@ Here are some of the topics that the course does _not_ cover due to time constra
 ## 3. Data manipulation
 
 - Wrangling
-  - Advanced merging and pivoting
-  - Row-wise operations
-  - [New `{dplyr}` 1.1.0 functions](https://pinboard.in/u:phnk/b:c2a846defb62) ([new `{tidyverse}` stuff](https://github.com/mine-cetinkaya-rundel/whats-new-in-tidyverse-2023/blob/main/outline.md) in general)
+  - Pivoting
+  - [New `{dplyr}` functions](https://pinboard.in/u:phnk/b:c2a846defb62), incl. complex joins and row-wise operations
   - [Vectorization, iteration, mapping onto lists](https://mdsr-book.github.io/mdsr2e/ch-iteration.html)
 - Special data types
   - Factors and labelled data with `{labelled}`
@@ -29,7 +28,7 @@ Here are some of the topics that the course does _not_ cover due to time constra
 - Databases
   - SQL etc. with `{dbplyr}` and friends
   - SQL from the command line, e.g. Postgres -- see [this book](https://github.com/anthonydb/practical-sql-2)
-  - Passing mentions of big data technology
+  - Passing mentions of big data packages
 
 ## 4. APIs and Web scraping
 
