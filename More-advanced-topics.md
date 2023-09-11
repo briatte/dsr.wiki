@@ -130,11 +130,11 @@ Topics:
 
 ## 13. Event/duration data
 
-Event history/survival analysis, using [Mills 2010][mills10] or something more recent.
+Event history/survival analysis, using [Mills 2010][mills10] or something more recent, like this [forthcoming handbook chapter](https://github.com/mimshiran/survival-analysis-R) that comes with its own example(s).
 
 Possible examples:
 
-- Swiss and Fallon, "Women’s Transnational Activism, Norm Cascades, and Quota Adoption in The Developing World" (2017).
+- Swiss and Fallon, "Women’s Transnational Activism, Norm Cascades, and Quota Adoption in The Developing World" (2017)
 - Hughes, "Windows of Political Opportunity: Institutional Instability and Gender Inequality in the World's National Legislatures" (2007)
 
 [mills10]: https://www.melindacmills.com/teaching-materials
