@@ -1,6 +1,8 @@
 As a useR, you will at least hear about [Python](https://www.python.org/) from time to time, and _sometimes_ (not always) with good reason: there are things that are worth being done in Python rather than in R. Here is a list of resources to get you started. (It does not cover setting up your [Python environment](https://xkcd.com/1987/)).
 
-Also currently missing:
+For an overview of functions that achieve the same thing as the tidyverse ones, see this [conversion guide](https://github.com/pdwaggoner/python-to-tidy-R).
+
+Currently missing:
 
 - An introduction to Web scraping with BeautifulSoup, lxml, requests etc.
 
