@@ -22,7 +22,7 @@ Early in the course, we rely on R-focused handbooks, all of which are readable o
 
 - Irizarry, _[Introduction to Data Science][irizarry]_ (CRC Press, 2022)
 
-  This handbook is our ‘primary’ R handbook in the first course sessions. Assigned to Sessions 1, 2, 3, 4 and 5. Also available in Spanish.
+  This handbook is our ‘primary’ R handbook in the first course sessions. The book has been split into two online books, _Introduction to Data Science_ and _Advanced Data Science_, which we will both use. Assigned to Sessions 1, 2, 3, 4 and 5. First edition also [available in Spanish](https://rafalab.dfci.harvard.edu/dslibro/).
 
 - Ismay and Kim, _[Statistical Inference via Data Science. A Modern Dive into R and the tidyverse][moderndive]_ (CRC Press, 2023)
 
@@ -285,13 +285,13 @@ Optional:
 
   This chapter was already assigned last week -- if you have not yet read it, do so now! It covers the `{tidyverse}` package bundle and shows how to subset (`filter`), aggregate (`group_by`) and summarise (`summarise`) your data, using functions from the `{dplyr}` package.
 
-[ids-4]: https://rafalab.dfci.harvard.edu/dsbook/tidyverse.html
+[ids-4]: https://rafalab.dfci.harvard.edu/dsbook-part-1/R/tidyverse.html
   
-- Irizarry, ch. 22: [‘Joining tables’][ids-22]
+- Irizarry, ch. 13: [‘Joining tables’][ids-13]
 
   Read this chapter to learn everything you need to know about a very common data operation: merging – or ’joining’ – datasets. This will be very helpful, very soon. The chapter also uses the `{dplyr}` package and its 'join' functions, which are inspired by the [SQL](https://en.wikipedia.org/wiki/SQL) language.
 
-[ids-22]: https://rafalab.dfci.harvard.edu/dsbook/joining-tables.html
+[ids-13]: https://rafalab.dfci.harvard.edu/dsbook-part-1/wrangling/joining-tables.html
 
 <!-- - Rodrigues, ch. 3: [‘Reading and writing data’][mrt-3] -->
 <!-- [mrt-3]: https://modern-rstats.eu/reading-and-writing-data.html -->
@@ -440,14 +440,16 @@ If you hear or read about Web scraping during this class and are interested in l
 
 ## Handbooks
 
-- Irizarry, ch. 7: [‘Introduction to data visualization’][ids-7]
-- Irizarry, ch. 10: [‘Data visualization in practice’][ids-10]
-- Irizarry, ch. 11: [‘Data visualization principles’][ids-11]
+- Irizarry, ch. 7: [‘ggplot2’][ids-7]
+- Irizarry, ch. 8: [‘Visualizing data distributions’][ids-8]
+- Irizarry, ch. 9: [‘Data visualization in practice’][ids-9]
+- Irizarry, ch. 10: [‘Data visualization principles’][ids-10]
 - Ismay and Kim, ch. 2: [‘Data visualization’][moderndive-2]
 
-[ids-7]: https://rafalab.dfci.harvard.edu/dsbook/introduction-to-data-visualization.html
-[ids-10]: https://rafalab.dfci.harvard.edu/dsbook/gapminder.html
-[ids-11]: https://rafalab.dfci.harvard.edu/dsbook/data-visualization-principles.html
+[ids-7]: https://rafalab.dfci.harvard.edu/dsbook-part-1/dataviz/ggplot2.html
+[ids-8]: https://rafalab.dfci.harvard.edu/dsbook-part-1/dataviz/distributions.html
+[ids-9]: https://rafalab.dfci.harvard.edu/dsbook-part-1/dataviz/gapminder.html
+[ids-10]: https://rafalab.dfci.harvard.edu/dsbook-part-1/dataviz/dataviz-principles.html
 [moderndive-2]: https://moderndive.com/2-viz.html
 
 An alternative to the chapters above is Healy's _[Data Visualization](https://socviz.co/)_ handbook, which goes a bit further into how to use `{ggplot2}` effectively:
@@ -552,23 +554,24 @@ Last, note that there is also an entire [‘Visualize’](https://r4ds.hadley.nz
 
 The next sessions will feature more handbook readings than the previous ones. Here are a few relevant chapters from the handbooks that we have already used:
 
-- Irizarry, ch. 12: [‘Summary statistics’][ids-12]
+- Irizarry, _Advanced Data Science_, ch. 1: [‘Summary statistics’][ads-1]
 
-  This chapter covers summary statistics (mean, median, percentiles etc.) and their relationship to density curves, boxplots, and the normal distribution. It also explains methods to identify outliers.
+  This chapter covers summary statistics (mean, median, percentiles etc.) and their relationship to density curves, boxplots, and the normal distribution. The [next chapter][ads-2] also explains methods to identify outliers.
 
-[ids-12]: https://rafalab.dfci.harvard.edu/dsbook/summary-statistics.html
+[ads-1]: https://rafalab.dfci.harvard.edu/dsbook-part-2/summaries/distributions.html
+[ads-2]: https://rafalab.dfci.harvard.edu/dsbook-part-2/summaries/robust-summaries.html
 
-- Irizarry, ch. 14: [‘Random variables’][ids-14]
+- Irizarry, _Advanced Data Science_, ch. 5: [‘Random variables’][ads-5]
 
   This chapter explains how the theoretical properties of random variables and probability distributions can be leveraged to estimate population statistics from samples. The key concept that connects them is the standard error (SE). The chapter covers the Central Limit Theorem (CLT) and the Law of Large Numbers (LLN), which explain why we strive for large sample sizes (large ‘N’) when we collect data.
 
-[ids-14]: https://rafalab.dfci.harvard.edu/dsbook/random-variables.html
+[ads-5]: https://rafalab.dfci.harvard.edu/dsbook-part-2/prob/random-variables-sampling-models-clt.html
 
-- Irizarry, ch. 15: [‘Statistical inference’][ids-15] (up to Section 15.7)
+- Irizarry, _Advanced Data Science_, section on [‘Statistical inference’][ids-inf]
 
-  This chapter covers estimation (going from ‘sample’ to ’population’), confidence intervals, _p_-values, and two association tests: the Chi-square test, and odds ratios.
+  This is a series of chapters that cover estimation (going from ‘sample’ to ’population’), confidence intervals, _p_-values, and much more. Read whatever you need to catch up on the topics mentioned in class.
 
-[ids-15]: https://rafalab.dfci.harvard.edu/dsbook/inference.html
+[ids-inf]: https://rafalab.dfci.harvard.edu/dsbook-part-2/inference/intro-inference.html
 
 - Ismay and Kim, Appendix A: [‘Statistical Background’][moderndive-a]
 
