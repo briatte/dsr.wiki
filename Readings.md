@@ -661,7 +661,11 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 
 - Gelman et al. _[Regression and Other Stories](https://avehtari.github.io/ROS-Examples/)_ (Cambridge University Press, 2020), ch. 3 (‘Some basic methods in mathematics and probability’) and 4 (‘Statistical inference’)
 
-  A fuller treatment of the basics: weighted averages, logarithms, probability distributions, standard errors, statistical significance and hypothesis testing. The authors are rightfully hostile to a lot of the language used to describe _p_-values and errors: read the second chapter to understand why. The rest of the book covers regression modelling in depth, using Bayesian inference: I will recommend it again (as an optional reading) in due time.
+  A fuller treatment of the basics: weighted averages, logarithms, probability distributions, standard errors, statistical significance and hypothesis testing. The authors are rightfully hostile to a lot of the language used to describe _p_-values and errors: read the second chapter to understand why (or read this [4-page article on the same topic](https://stat.columbia.edu/~gelman/research/published/pvalues3.pdf)). The rest of the book covers regression modelling in depth, using Bayesian inference: I will recommend it again (as an optional reading) in due time.
+
+- Greenland, [‘Connecting Simple and Precise _p_-values to Complex and Ambiguous Realities’](https://doi.org/10.1111/sjos.12645) (_Scandinavian Journal of Statistics_, 2023)
+
+  The truth about the misuse of _p_-values. Another good treatment of the issue is Imbens, [‘Statistical Significance, 𝑝-Values, and the Reporting of Uncertainty’](https://www.jstor.org/stable/27041219) (_Journal of Economic Perspectives_, 2021). And although you probably do not need an entire book on the matter, [it exists](https://www.jstor.org/stable/10.3998/mpub.186351).
 
 - Ismay and Kim, ch. 9: [‘Hypothesis testing’][moderndive-9]
 
@@ -718,6 +722,10 @@ I am going to assume that you have some late readings to do from the past few we
 - Hirschman, [‘Stylized Facts in the Social Sciences’][hirschman16] (_Sociological Science_, 2016)
 
   Free to read online. Let’s pause at that stage of the course: why are we interested in relationships between things, and what are we actually looking to extract from those relationships? Read the article, and possibly [this comment][gelman-sf] on the text (and its [related article][gelman-imbens11]), to get some answers. Trigger warning: contains causal language and some implicit philosophy of science (as do my slides for this session).
+
+- Rohrer, ‘Thinking Clearly About Correlations and Causation: Graphical Causal Models for Observational Data’ (_Advances in Methods and Practices in Psychological Science_, 2018)
+
+  Free to read online. For those who are seriously interested in what it means to formulate causal statements from statistical models. The technique ([Judea Pearl](http://bayes.cs.ucla.edu/jp_home.html)'s direct acyclic graphs, a.k.a. DAGs) is not difficult to understand, but they do require a bit more intellectual effort than just checking _p_-values after dumping every covariate in the formula.
 
 [hirschman16]: https://doi.org/10.15195/v3.a26
 [gelman-sf]: https://statmodeling.stat.columbia.edu/2022/05/24/stylized-facts-in-the-social-sciences/
