@@ -44,6 +44,10 @@ Katherine Ognyanova, [Computational Social Science](https://kateto.net/computati
 
 > An introductory course with a very interesting reading list, and many sessions on network analysis and text mining. The other two topics that this course touches upon and that I would like to spend more time on myself are APIs and machine learning.
 
+Albert Rapp, [Yet Again: R + Data Science](https://yards.albert-rapp.de/) (Ulm University, 2021)
+
+A course that covers the same bases as we do, with a few more things on classification (random forests) and managing R projects.
+
 Cosma R. Shalizi, [Statistical Computing](https://www.stat.cmu.edu/~cshalizi/statcomp/14/) (Carnegie Mellon University, 2014)
 
 > Statistical computing, i.e. data science before it was called data science. For a more recent version of the course, see [this version](https://www.stat.cmu.edu/~ryantibs/statcomp/), by [Ryan Tibshirani](https://www.stat.cmu.edu/~ryantibs/).
