@@ -20,6 +20,10 @@ Allen B. Downey, [Think Stats. Exploratory Data Analysis in Python](https://gree
 
 > Free book. Almost ten years old, but still useful.
 
+Dirk Hovy, _[Text Analysis in Python for Social Scientists. Prediction and Classification](https://www.cambridge.org/core/elements/abs/text-analysis-in-python-for-social-scientists/54B82AEA3FB586919A2265E6799ACB11)_, 2022
+
+> A recent book that should help with the specific areas of text mining and text analysis with Python, although I am adding it to this list without having had a chance to take a proper look at its actual contents.
+
 Jacqueline Kazil and Katharine Jarmul, _[Data Wrangling with Python](https://www.oreilly.com/library/view/data-wrangling-with/9781491948804/)_, 2016
 
 > A book that covers data import, data wrangling, and Web scraping using the `Scrapy` library, as well as APIs. The list of appendices looks very useful.
