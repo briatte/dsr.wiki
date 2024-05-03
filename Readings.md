@@ -1009,7 +1009,7 @@ Note that some of the ‘handbook’ readings below are not from the course hand
 
 - Waggoner, _[Unsupervised Machine Learning for Clustering in Political and Social Research][waggoner20]_ (Cambridge University Press, 2020)
 
-  Another book with lots of well-coded examples: see ch. 2—4 (on clustering, _k_means, and hierarchical clustering) in particular. Cited in the slides.
+  Another book with lots of well-coded examples: see ch. 2—4 (on clustering, _k_-means, and hierarchical clustering) in particular. Cited in the slides.
 
 [waggoner20]: https://www.cambridge.org/core/elements/unsupervised-machine-learning-for-clustering-in-political-and-social-research/BF62D1E8F6DB3237D5CE524FBFCBA33A
 
