@@ -86,7 +86,7 @@ Thomas J. Sargent and John Stachurski, [Quantitative Economics with Python](http
 
 ### Courses in French
 
-- Kim Antunez, [Python pour la data science](https://www.pythonds.linogaliana.fr/), 2022
+- ~~Kim Antunez~~ Lino Galiana, [Python pour la data science](https://pythonds.linogaliana.fr/), 2023
 - Ewen Gallic, [Python pour les économistes](http://egallic.fr/Enseignement/Python/propos-liminaires.html), 2018
 
 ### Courses with certificates
