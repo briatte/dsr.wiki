@@ -2,9 +2,18 @@ As a useR, you will at least hear about [Python](https://www.python.org/) from t
 
 For an overview of functions that achieve the same thing as the tidyverse ones, see this [conversion guide](https://github.com/pdwaggoner/python-to-tidy-R).
 
+If you need a very short list of Python libraries to focus on, there you go:
+
+- `pandas` for data wrangling
+- `numpy` for all sorts of mathematical operations
+- `matplotlib` and `seaborn` for plots
+- `statsmodels` and `linearmodels` for statistical models
+- `sklearn` for machine learning algorithms
+
 Currently missing:
 
 - An introduction to Web scraping with BeautifulSoup, lxml, requests etc.
+- A clear separation between the free-to-read resources and the rest
 
 ## Handbooks
 
@@ -23,6 +32,10 @@ Allen B. Downey, [Think Stats. Exploratory Data Analysis in Python](https://gree
 Dirk Hovy, _[Text Analysis in Python for Social Scientists. Prediction and Classification](https://www.cambridge.org/core/elements/abs/text-analysis-in-python-for-social-scientists/54B82AEA3FB586919A2265E6799ACB11)_, 2022
 
 > A recent book that should help with the specific areas of text mining and text analysis with Python, although I am adding it to this list without having had a chance to take a proper look at its actual contents.
+
+Matheus Facure Alves, _[Causal Inference for The Brave and True](https://matheusfacure.github.io/python-causality-handbook/landing-page.html)_, 2023
+
+> A book that covers linear models, panel data, diff-in-diff, regression discontinuity designs, and more, all in Python. A good guide to using the relevant packages that allow to use these methods, i.e. `statsmodels` and `linearmodels`. Not a book for those who want to learn Python, despite the fact that it contains lots of useful code to learn e.g. plots with `matplotlib` and `seaborn`.
 
 Jacqueline Kazil and Katharine Jarmul, _[Data Wrangling with Python](https://www.oreilly.com/library/view/data-wrangling-with/9781491948804/)_, 2016
 
