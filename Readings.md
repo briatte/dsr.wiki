@@ -723,13 +723,19 @@ I am going to assume that you have some late readings to do from the past few we
 
   Free to read online. Let’s pause at that stage of the course: why are we interested in relationships between things, and what are we actually looking to extract from those relationships? Read the article, and possibly [this comment][gelman-sf] on the text (and its [related article][gelman-imbens11]), to get some answers. Trigger warning: contains causal language and some implicit philosophy of science (as do my slides for this session).
 
-- Rohrer, ‘Thinking Clearly About Correlations and Causation: Graphical Causal Models for Observational Data’ (_Advances in Methods and Practices in Psychological Science_, 2018)
+- Rohrer, ‘[Thinking Clearly About Correlations and Causation: Graphical Causal Models for Observational Data][rohrer18]’ (_Advances in Methods and Practices in Psychological Science_, 2018)
 
   Free to read online. For those who are seriously interested in what it means to formulate causal statements from statistical models. The technique ([Judea Pearl](http://bayes.cs.ucla.edu/jp_home.html)'s direct acyclic graphs, a.k.a. DAGs) is not difficult to understand, but they do require a bit more intellectual effort than just checking _p_-values after dumping every covariate in the formula.
 
-[hirschman16]: https://doi.org/10.15195/v3.a26
+- Clark and Berry, _[Models Demystified. A Practical Guide from t-tests to Deep Learning][clark-berry]_, 2024
+
+  Free to read online. For those who are _very_ seriously interested in what it means to formulate causal statements from statistical models -- which you should! A very nice introduction to what is to come in the next sessions, and in more advanced courses.
+
+[clark-berry]: https://m-clark.github.io/book-of-models/
 [gelman-sf]: https://statmodeling.stat.columbia.edu/2022/05/24/stylized-facts-in-the-social-sciences/
 [gelman-imbens11]: http://www.stat.columbia.edu/~gelman/research/unpublished/reversecausal_13oct05.pdf
+[hirschman16]: https://doi.org/10.15195/v3.a26
+[rohrer18]: https://doi.org/10.1177/2515245917745629
 
 # 8 (Regression)
 
