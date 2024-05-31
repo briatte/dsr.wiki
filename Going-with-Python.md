@@ -9,8 +9,9 @@ If you need a very short list of Python libraries to focus on, there you go:
 - `matplotlib` and `seaborn` for plots
 - `statsmodels` and `linearmodels` for statistical models
 - `sklearn` for machine learning algorithms
+  - [`scikit-plot`](https://github.com/reiinakano/scikit-plot) for plots of the above
 
-Currently missing:
+Currently missing from the list below:
 
 - An introduction to Web scraping with BeautifulSoup, lxml, requests etc.
 - A clear separation between the free-to-read resources and the rest
