@@ -86,6 +86,10 @@ Jake VanderPlas, _[A Whirlwind Tour of Python](https://jakevdp.github.io/Whirlwi
 
 ## Courses
 
+Tomas Beuzen, [Python Programming for Data Science](https://www.tomasbeuzen.com/python-programming-for-data-science/README.html), 2021
+
+> The basics of Python and Pandas, with a few more things on NumPy.
+
 Ethan Swan and Bradley Boehmke, [Intro to Python for Data Science Workshop](https://github.com/uc-python/intro-python-datasci), c. 2022
 
 > Very easy to follow. View it [as Binder notebooks](https://mybinder.org/v2/gh/uc-python/intro-python-datasci/master?urlpath=lab), or follow [the slides](https://uc-python.github.io/intro-python-datasci/).
