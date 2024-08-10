@@ -422,6 +422,12 @@ If you hear or read about Web scraping during this class and are interested in l
 
   Two short videos that introduce their respective topics very well, in case you just want a very quick overview of what lies ahead.
 
+- Gruber, [Introduction to Web Scraping and Data Management for Social Scientists][gruber24] (2024)
+
+  An excellent two-day workshop that covers every aspect of Wb scraping, including headless browsing.
+
+[gruber24]: https://github.com/JBGruber/ess-v2-web-scraping-data-management
+
 - McCrain, [RSelenium Tutorial][mccrain] (2020)
 
   An online tutorial on how to use the `{rvest}` package to scrape complex Web pages, where the user needs to click on elements of the Web page to access some of its content. This aspect of Web scraping relies on ‘headless browsing’ (see the description of the resource below).
