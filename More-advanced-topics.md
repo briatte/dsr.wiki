@@ -1,4 +1,4 @@
-Here are some of the topics that the course does _not_ cover due to time constraints.
+Here are some of the topics that the course does _not_ cover due to time constraints. Most of them (though not _all_ of them) are covered in [More Data Science with R](https://github.com/briatte/mdsr), the natural follow-up to this course, which takes place next semester.
 
 # Part 1. Introduction 
 
