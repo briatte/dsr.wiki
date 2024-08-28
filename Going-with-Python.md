@@ -90,6 +90,10 @@ Tomas Beuzen, [Python Programming for Data Science](https://www.tomasbeuzen.com/
 
 > The basics of Python and Pandas, with a few more things on NumPy.
 
+DataCamp, [Python Data Science Track](https://github.com/AmoDinho/datacamp-python-data-science-track), n.d.
+
+> All slides and code from a popular online learning platform.
+
 Ethan Swan and Bradley Boehmke, [Intro to Python for Data Science Workshop](https://github.com/uc-python/intro-python-datasci), c. 2022
 
 > Very easy to follow. View it [as Binder notebooks](https://mybinder.org/v2/gh/uc-python/intro-python-datasci/master?urlpath=lab), or follow [the slides](https://uc-python.github.io/intro-python-datasci/).
