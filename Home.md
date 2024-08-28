@@ -9,8 +9,8 @@
 
 # Other courses
 
-- [More Data Science with R](https://github.com/briatte/mdsr) -- a natural follow-up to this course
-- [[Elsewhere]] (data science, machine learning, quantitative methods)
+- [More Data Science with R](https://github.com/briatte/mdsr) -- a natural follow-up to this course (Sciences Po, 2024)
+- [[Elsewhere]] (other courses in data science, machine learning, quantitative methods)
 - [Introduction to Programming][oswald23] (Sciences Po, 2023)
 - [Introduction to Econometrics with R][oswald20] (Sciences Po, 2020)
 
