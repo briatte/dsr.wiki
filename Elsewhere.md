@@ -40,6 +40,10 @@ Grant McDermott, [Data Science for Economists](https://github.com/uo-ec607/) (Un
 
 > Another course to check if you want to get introduced to more data science technology than just 'basic' R. Included: using the shell, data wrangling with `{data.table}`, Web scraping and APIs, R programming (functions and parallelisation), Docker, big data with the Google Compute Engine (GCE), databases with SQL and BigQuery, and Apache Spark.
 
+Steven V. Miller, [Quantitative Methods in the Study of International Relations](https://ir3-2.svmiller.com/)
+
+> A course that covers the very essentials of statistical modelling. As the title indicates, it was designed for social science students. Check the footnote on [this page](https://ir3-2.svmiller.com/course-materials/) from more courses by the same author.
+
 Katherine Ognyanova, [Computational Social Science](https://kateto.net/computational-social-science-r-code/) (Rutgers University, 2023)
 
 > An introductory course with a very interesting reading list, and many sessions on network analysis and text mining. The other two topics that this course touches upon and that I would like to spend more time on myself are APIs and machine learning.
