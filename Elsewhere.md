@@ -12,6 +12,10 @@ Jenny Bryan, [Data Wrangling, Exploration, and Analysis with R](https://stat545.
 
 > A course that covers the same basic topics as ours, with a few more things: Git/GitHub, R Markdown, Shiny, and Web scraping.
 
+Mine Çetinkaya-Rundel _et al._, [Data Science in a Box](https://datasciencebox.org/) (2024)
+
+> A free online course that covers all the basics of data science with R and the tidyverse, complete with videos, slides, lab sessions and more. Very much recommended as a complement to this course.
+
 Mine Çetinkaya-Rundel, [Intro to Data Science](http://www2.stat.duke.edu/courses/Spring18/Sta199/) (Duke University, 2018)
 
 > A [fairly extensive course](http://www2.stat.duke.edu/courses/Spring18/Sta199/syllabus/) that covers the basics and also spends a bit some time on inference by explaining Simpson's paradox, bootstrapping, the CLT and simulation by sampling from distributions, and Bayesian inference. Also covers Web scraping, Shiny, and a quick tour of tidy text analysis.
