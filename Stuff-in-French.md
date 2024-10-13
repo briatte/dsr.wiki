@@ -1,6 +1,6 @@
 This course was not designed with a Francophone audience in mind, but there is a vibrant community of French-speaking useRs, and some packages, such as [FactoMineR](http://factominer.free.fr/) or some [cartography packages](https://rgeomatic.hypotheses.org/author/rgeomatic), have excellent French documentation.
 
-Below is a short list of the most useful resources that I have stumbled upon in that language. Much more are available if needed: for an overview, go to the [Rzine](https://rzine.fr/publication/) website, and filter by language.
+Below is a short list of the most useful resources that I have stumbled upon in that language. Much more are available if needed: for an overview, go to the [Rzine](https://rzine.fr/) website, and filter by language.
 
 ## Handbooks
 
