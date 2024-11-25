@@ -8,6 +8,8 @@ If you need a very short list of Python libraries to focus on, there you go:
 - `numpy` for all sorts of mathematical operations
 - `matplotlib` and `seaborn` for plots
 - `statsmodels` and `linearmodels` for statistical models
+  - [`pyfixest`](https://github.com/py-econometrics/pyfixest) for fixed-effects estimation
+  - see [py-econometrics](https://github.com/py-econometrics) for more
 - `sklearn` for machine learning algorithms
   - [`scikit-plot`](https://github.com/reiinakano/scikit-plot) for plots of the above
 
@@ -53,6 +55,10 @@ Andreas C. Müller, Sarah Guido, _[Introduction to Machine Learning with Python]
 Sebastian Raschka and Vahid Mirjalili, _[Python Machine Learning](https://github.com/rasbt/python-machine-learning-book-3rd-edition)_, 2019
 
 > Extensive book. The first author also has a full course for you: [Machine Learning](https://github.com/rasbt/stat479-machine-learning-fs18) (University Wisconsin-Madison, 2018).
+
+Arthur Turrell _et al._, _[Python for Data Science](https://aeturrell.github.io/python4DS/welcome.html)_, 2022
+
+> A Python equivalent of the same book for R. Free to read online, and like its R equivalent, pretty extensive.
 
 Jake VanderPlas, _[Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/)_, 2016
 
