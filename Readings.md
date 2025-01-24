@@ -779,18 +779,24 @@ Note that regression models are a _vast_ topic, and that the handbook chapters b
 
   From the _Visually Explained_ YouTube channel, which is more focused on machine learning than statistics, hence the language used in the video (e.g. ‘features’ instead of ‘variables’). Ignore the language: start with this, to get the ‘geometry’ behind linear regression.
 
+- NCRM: [‘Multiple Linear Regression’][ncrm-mlr-video]
+
+  A very good 5-minute summary of what linear models will do for you, what they assume, and why you can actually safely break these assumptions in various contexts. The [related Web page on the NCRM website][ncrm-mlr] has much more information, including a very useful glossary.
+
 - Rooduijn _et al._, Inferential Statistics Module 3: [‘Simple regression’][rooduijn-i3]
 - Rooduijn _et al._, Inferential Statistics Module 4: [‘Multiple regression’][rooduijn-i4]
 
   These modules cover simple regression, with a single predictor (independent variable), and multiple regression, with multiple ones. They cover all the basics you need to know (outside of the R code) on the topic.
 
+[vexpl-ols]: https://youtu.be/CtsRRUddV2s
+[ncrm-mlr-video]: https://youtu.be/9h77viejtn4
+[ncrm-mlr]: https://www.ncrm.ac.uk/resources/online/all/?id=20848
 [rooduijn-i3]: https://www.youtube.com/playlist?list=PLyLpEs0x9BnmZFXpKpWgEUMmu1Fv-n_O9
 [rooduijn-i4]: https://www.youtube.com/playlist?list=PLyLpEs0x9BnnDik99xLBH1yxkUCL4E7jk
-[vexpl-ols]: https://youtu.be/CtsRRUddV2s
 
 - Silge: [‘Resampling to understand gender in art history textbooks’](https://youtu.be/Ac7V848uBuo)
 
-  A screencast example of how to use bootstrapped statistics in the context of a linear model. Recommended if you dug deep enough into the previous links to read on that topic.
+  A screencast example of how to use bootstrapped statistics in the context of a linear model. Recommended if you dug deep enough into previous resources on regression and bootstrap sampling to want to learn more on both topics, by watchng it in action.
 
 ## Optional
 
