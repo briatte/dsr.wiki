@@ -779,7 +779,7 @@ Note that regression models are a _vast_ topic, and that the handbook chapters b
 
   From the _Visually Explained_ YouTube channel, which is more focused on machine learning than statistics, hence the language used in the video (e.g. ‘features’ instead of ‘variables’). Ignore the language: start with this, to get the ‘geometry’ behind linear regression.
 
-- NCRM: [‘Multiple Linear Regression’][ncrm-mlr-video]
+- U.K. National Centre for Research Methods (NCRM): [‘Multiple Linear Regression’][ncrm-mlr-video]
 
   A very good 5-minute summary of what linear models will do for you, what they assume, and why you can actually safely break these assumptions in various contexts. The [related Web page on the NCRM website][ncrm-mlr] has much more information, including a very useful glossary.
 
