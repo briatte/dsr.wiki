@@ -951,9 +951,9 @@ There are a lot of optional readings for this session, but they each cover diffe
 [vegetti18]: https://federicovegetti.github.io/teaching/heidelberg_2018/
 [vegetti18-lab2]: https://federicovegetti.github.io/teaching/heidelberg_2018/lab/sst_lab_day2.html
 
-- Zimmer _et al._, _[Tidy Survey Book][zimmer]_ (forthcoming)
+- Zimmer _et al._, _[Exploring Complex Survey Data Analysis Using R][zimmer]_ (2024)
 
-  An online handbook on survey analysis with the `{survey}` and `{srvyr}` packages. Not yet finished, but already very helpful in its current form.
+  A brand new online handbook on survey analysis with the `{survey}` and `{srvyr}` packages. Free to read online.
 
 [zimmer]: https://tidy-survey-r.github.io/tidy-survey-book/
 
@@ -974,6 +974,12 @@ There are a lot of optional readings for this session, but they each cover diffe
   A more detailed series of excellent, very understandable videos, with many more details on survey methodology. From an institute that has extensive experience with running worldwide cross-country surveys.
 
 ## Optional
+
+- Damico, [Analyze Survey Data for Free. Forty-Nine Public Microdatasets, One Easy To Type Website][damico]
+
+  The best ever survey data analysis repository.
+
+[damico]: https://asdfree.com/
 
 - Damico, [’Transitioning to R: Replicating SAS, Stata, and SUDAAN Analysis Techniques in Health Policy Data’][damico09-doi] (_R Journal_, 2009)
 
