@@ -6,7 +6,7 @@ Below is a short list of the most useful resources that I have stumbled upon in 
 
 - Vincent Arel-Bundock, _[Analyse Causale et Méthodes Quantitatives](https://arelbundock.com/acmq.html)_, 2021 (readable online)
 
-The first part of the book covers Weeks 1-8 of the course quite well.
+The first part of the book covers Weeks 1-8 of the course quite well. Comes with very good slides as well as a [13-hour video course](https://www.youtube.com/playlist?list=PLwV5Cyu4EJ1BviLt-nWJFSTjW30Tawv2R), also in French.
 
 ## Online tutorials
 
