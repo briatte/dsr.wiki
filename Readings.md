@@ -651,6 +651,18 @@ For this week, I want to recommend fewer readings, from two handbooks that I hav
 
 ## Videos
 
+- Blackwell, Data Analysis and Politics, [Video 27: Confidence Intervals][gov51-27]
+- Blackwell, Data Analysis and Politics, [Video 29: What Are Hypothesis Tests?][gov51-29]
+- Blackwell, Data Analysis and Politics, [Video 30: Tests of a Single Mean][gov51-30]
+- Blackwell, Data Analysis and Politics, [Video 31: Two-sample Tests][gov51-31]
+
+[gov51-27]: https://gov51.mattblackwell.org/weeks/10-estimation/#lecture-video-27-confidence-intervals-1
+[gov51-27]: https://gov51.mattblackwell.org/weeks/11-hypothesis-tests/#lecture-video-29-what-are-hypothesis-tests-1
+[gov51-30]: https://gov51.mattblackwell.org/weeks/11-hypothesis-tests/#lecture-video-30-tests-of-a-single-mean-1
+[gov51-31]: https://gov51.mattblackwell.org/weeks/11-hypothesis-tests/#lecture-video-31-two-sample-tests-1
+
+  An alternative to the Roodjuin _et al._ videos listed below. The videos are possibly a bit longer to watch, but are also more focused on the specific aspects of null hypothesis significance testing that you should be concentrating on. The [rest of the course](https://gov51.mattblackwell.org/schedule/) will give you an idea of how Harvard University approaches the same topics that we cover in class.
+
 - Rooduijn _et al._, Basic Statistics Module 7: [‘Significance tests’][rooduijn-b7]
 - Rooduijn _et al._, Inferential Statistics Module 1: [‘Comparing two groups’][rooduijn-i1]
 - Rooduijn _et al._, Inferential Statistics Module 2: [‘Categorical association’][rooduijn-i2]
