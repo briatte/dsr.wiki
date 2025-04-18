@@ -1070,6 +1070,7 @@ Note that some of the ‘handbook’ readings below are not from the course hand
 
 - El Khadir, _Visually Explained_: [Principal Component Analysis (PCA)](https://www.youtube.com/watch?v=FD4DeN81ODY) (in 6 minutes)
 - El Khadir, _Visually Explained_: [Support Vector Machine (SVM) in 2 minutes](https://www.youtube.com/watch?v=_YPScrckx28)
+- El Khadir, _Visually Explained_: [K-nearest Neighbors (KNN) in 3 min](https://youtu.be/gs9E7E0qOIc)
 
   Shorter treatments of two common topics in dimensionality reduction and machine learning. The [rest of the channel](https://www.youtube.com/@VisuallyExplained/videos) has more to offer in the same vein.
 
